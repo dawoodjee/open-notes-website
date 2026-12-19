@@ -13,7 +13,7 @@
  "is_standard": 1,
  "is_template": 0,
  "meta_description": "The terms for the open-notes sync service and this website.",
- "modified": "2026-10-16 20:19:05.525506",
+ "modified": "2026-12-19 15:03:12.022491",
  "modified_by": "Administrator",
  "name": "terms",
  "owner": "Administrator",
@@ -117,7 +117,7 @@
        "mobileStyles": {},
        "tabletStyles": {},
        "children": [],
-       "innerHTML": "Last updated 16 October 2026"
+       "innerHTML": "Last updated 19 December 2026"
       }
      ],
      "blockName": "Heading"
@@ -359,7 +359,7 @@
        },
        "tabletStyles": {},
        "children": [],
-       "innerHTML": "Your recovery code is the only way to open your notes on a new device. If you lose it <strong>and</strong> every signed-in device, the notes are gone, and nobody can restore them. That's the cost of encryption no one else can open. If your notes matter, export them regularly."
+       "innerHTML": "To open your notes on a new device, you need your recovery code or another device that's already signed in. If you lose the code <strong>and</strong> every signed-in device, the notes are gone, and nobody can restore them. That's the cost of encryption no one else can open. If your notes matter, export them regularly."
       }
      ],
      "blockName": "Keeping your notes safe"
@@ -425,7 +425,7 @@
        },
        "tabletStyles": {},
        "children": [],
-       "innerHTML": "This is version 0.1, a personal project. The app and the service are provided as they are, without warranty of any kind. The service may go down, change or end. If I shut it down, I'll aim to give notice so you can export."
+       "innerHTML": "This is an early version of a personal project. The app and the service are provided as they are, without warranty of any kind. The service may go down, change or end. If I shut it down, I'll aim to give notice so you can export."
       }
      ],
      "blockName": "No guarantees"

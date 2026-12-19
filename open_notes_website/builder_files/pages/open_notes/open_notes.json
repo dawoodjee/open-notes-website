@@ -44,7 +44,7 @@
        "children": [],
        "classes": [],
        "element": "p",
-       "innerHTML": "open-notes · v0.1",
+       "innerHTML": "open-notes · v0.2",
        "mobileStyles": {},
        "tabletStyles": {}
       },
@@ -83,7 +83,7 @@
        "children": [],
        "classes": [],
        "element": "p",
-       "innerHTML": "A local-first notes app that works offline with no account, encrypts every note on your device, and syncs across your devices only when you switch it on. Open source, and yours to self-host.",
+       "innerHTML": "A notes app that works offline with no account and encrypts every note on your device. Sync is something you switch on. Open source, and yours to self-host.",
        "mobileStyles": {
         "fontSize": "17px"
        },
@@ -236,7 +236,7 @@
            "children": [],
            "classes": [],
            "element": "p",
-           "innerHTML": "It opens straight into a note and works fully offline. Your notes live on your device first; sync happens quietly in the background.",
+           "innerHTML": "It opens straight into a note and works fully offline. With sync on, your devices keep up quietly in the background.",
            "mobileStyles": {},
            "tabletStyles": {}
           }
@@ -291,7 +291,7 @@
            "children": [],
            "classes": [],
            "element": "p",
-           "innerHTML": "Titles, bodies and folder names are encrypted before they leave the device. The server — including one you run yourself — only ever holds ciphertext.",
+           "innerHTML": "Titles, text and folder names are encrypted before they leave your device. The server only ever holds ciphertext, even one you run yourself.",
            "mobileStyles": {},
            "tabletStyles": {}
           }
@@ -346,7 +346,7 @@
            "children": [],
            "classes": [],
            "element": "p",
-           "innerHTML": "Start writing the moment it opens. Signing in is how you turn on sync between devices, never a condition for using the app.",
+           "innerHTML": "Start writing the moment it opens. You only sign in to sync between devices.",
            "mobileStyles": {},
            "tabletStyles": {}
           }
@@ -401,7 +401,7 @@
            "children": [],
            "classes": [],
            "element": "p",
-           "innerHTML": "MIT licensed. The whole backend runs from one docker compose file, and the encryption guarantee doesn't depend on who runs the server.",
+           "innerHTML": "MIT licensed. The whole backend runs from one docker compose file, with the same encryption.",
            "mobileStyles": {},
            "tabletStyles": {}
           }
@@ -479,7 +479,7 @@
        "children": [],
        "classes": [],
        "element": "p",
-       "innerHTML": "Every note has a <em>Visible to Apps</em> switch, and it starts off. Anything that wants a note's words has to go through a broker on your device: consent for each destination, access that expires, and a record of every disclosure. A tool that doesn't ask gets titles and dates, not your writing.",
+       "innerHTML": "Access for other apps is off until you turn it on. Even then, an app needs your consent to read a note, its access expires, and every disclosure is recorded. Without consent it gets dates, never titles or text. Switch off <em>Visible to Apps</em> on a note and it doesn't show up at all.",
        "mobileStyles": {
         "fontSize": "17px"
        },
@@ -498,7 +498,7 @@
        "children": [],
        "classes": [],
        "element": "p",
-       "innerHTML": "That is also the line for AI. Because the key already lives on your device, on-device features can work inside it. Anything that would send your words to a server would be a separate choice — explicit, and off unless you turn it on. AI features are on the roadmap, built to that rule.",
+       "innerHTML": "The same goes for AI, which is on the roadmap. Your key lives on your device, so AI features can work there. Anything that would send your words to a server stays off unless you turn it on.",
        "mobileStyles": {
         "fontSize": "17px"
        },
@@ -599,7 +599,7 @@
            "children": [],
            "classes": [],
            "element": "p",
-           "innerHTML": "Download the app below and install it directly.",
+           "innerHTML": "Download the APK below and open it on your phone.",
            "mobileStyles": {},
            "tabletStyles": {},
            "visibilityCondition": {
@@ -693,7 +693,7 @@
            "children": [],
            "classes": [],
            "element": "p",
-           "innerHTML": "Built, and installs like an app. Public hosting is coming.",
+           "innerHTML": "Built, and installs like an app. A public launch is coming.",
            "mobileStyles": {},
            "tabletStyles": {},
            "visibilityCondition": {
@@ -776,7 +776,7 @@
        "children": [],
        "classes": [],
        "element": "p",
-       "innerHTML": "This is v0.1 — a personal project built in the open. Expect rough edges.",
+       "innerHTML": "This is v0.2, a personal project built in the open. Expect rough edges.",
        "mobileStyles": {
         "fontSize": "17px"
        },
@@ -887,7 +887,7 @@
        },
        "tabletStyles": {},
        "children": [],
-       "innerHTML": "It worked, but my ideas lived in someone else's database. open-notes is what I wanted instead: the same habit of writing everything down, in an app that keeps notes encrypted on my own devices, works without an account, and shares nothing I haven't allowed. So it's free, and the code is open."
+       "innerHTML": "It worked, but my ideas lived in someone else's database. open-notes keeps the habit and fixes that: my notes stay encrypted on my own devices, I don't need an account, and nothing is shared unless I allow it. It's free, and the code is open."
       },
       {
        "attributes": {},
@@ -1093,7 +1093,7 @@
           }
          ],
          "element": "a",
-         "innerHTML": "Android",
+         "innerHTML": "Download for Android",
          "mobileStyles": {},
          "tabletStyles": {},
          "visibilityCondition": {
@@ -1245,7 +1245,7 @@
  "is_standard": 1,
  "is_template": 0,
  "meta_description": "A local-first, end-to-end encrypted notes app. Works offline with no account; sync is something you switch on. Open source and self-hostable.",
- "modified": "2026-10-16 20:19:05.525506",
+ "modified": "2026-12-19 15:03:12.022491",
  "modified_by": "Administrator",
  "name": "open-notes",
  "owner": "Administrator",
