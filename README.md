@@ -37,7 +37,7 @@ take over an existing site's home page): Builder Settings → Home Page →
 ### Settings
 
 Desk → **Open Notes Website Settings**. Both links stay hidden until set, so the
-page never ships a dead link, and the "Pick a screen" cards change with
+page never ships a dead link, and the cards in the hero change with
 them:
 
 - **Web App URL**: wherever the hosted web app lives (e.g. `https://web.notes.casa`).
@@ -78,8 +78,8 @@ Colours are Builder Tokens (`on-bg`, `on-text`, `on-muted`, `on-accent`, …),
 each with a light and a dark value, so dark mode follows the visitor's system.
 
 The page's head HTML holds the only CSS blocks can't express: the system font
-stack (Builder treats a block's font as a Google Font to download), smooth
-scrolling, and the code blocks on `/apple`.
+stack (Builder treats a block's font as a Google Font to download), and
+the code blocks on `/apple`.
 
 ### Known Builder behaviour
 
