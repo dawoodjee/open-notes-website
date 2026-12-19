@@ -83,7 +83,7 @@
        "children": [],
        "classes": [],
        "element": "p",
-       "innerHTML": "A notes app that works offline with no account and encrypts every note on your device. Sync is something you switch on. Open source, and yours to self-host.",
+       "innerHTML": "As simple as Apple Notes, on every device you use, and private enough for your secrets. Made to become the knowledge base for your own AI companion.",
        "mobileStyles": {
         "fontSize": "17px"
        },
@@ -101,9 +101,7 @@
        "children": [
         {
          "attributes": {
-          "href": "https://github.com/dawoodjee/open-notes",
-          "rel": "noopener",
-          "target": "_blank"
+          "href": "#get-started"
          },
          "baseStyles": {
           "alignItems": "center",
@@ -112,6 +110,38 @@
           "borderRadius": "980px",
           "boxSizing": "border-box",
           "color": "var(--on-on-accent)",
+          "display": "inline-flex",
+          "fontSize": "17px",
+          "fontWeight": "600",
+          "hover:opacity": "0.75",
+          "justifyContent": "center",
+          "minHeight": "44px",
+          "padding": "14px 28px",
+          "textDecoration": "none",
+          "transition": "opacity 0.2s cubic-bezier(0.4, 0, 0.2, 1)"
+         },
+         "blockId": "e4ed8e1726",
+         "blockName": "Get started",
+         "children": [],
+         "classes": [],
+         "element": "a",
+         "innerHTML": "Get started",
+         "mobileStyles": {},
+         "tabletStyles": {}
+        },
+        {
+         "attributes": {
+          "href": "https://github.com/dawoodjee/open-notes",
+          "rel": "noopener",
+          "target": "_blank"
+         },
+         "baseStyles": {
+          "alignItems": "center",
+          "background": "var(--on-surface)",
+          "border": "1px solid var(--on-border)",
+          "borderRadius": "980px",
+          "boxSizing": "border-box",
+          "color": "var(--on-text)",
           "display": "inline-flex",
           "fontSize": "17px",
           "fontWeight": "600",
@@ -220,7 +250,7 @@
            "children": [],
            "classes": [],
            "element": "h3",
-           "innerHTML": "Local-first",
+           "innerHTML": "Simple, like Apple Notes",
            "mobileStyles": {},
            "tabletStyles": {}
           },
@@ -236,7 +266,7 @@
            "children": [],
            "classes": [],
            "element": "p",
-           "innerHTML": "It opens straight into a note and works fully offline. With sync on, your devices keep up quietly in the background.",
+           "innerHTML": "Open it and write. Folders, checklists and formatting are there when you want them, and out of the way when you don't.",
            "mobileStyles": {},
            "tabletStyles": {}
           }
@@ -275,7 +305,7 @@
            "children": [],
            "classes": [],
            "element": "h3",
-           "innerHTML": "Encrypted on your device",
+           "innerHTML": "Safe with your secrets",
            "mobileStyles": {},
            "tabletStyles": {}
           },
@@ -291,7 +321,7 @@
            "children": [],
            "classes": [],
            "element": "p",
-           "innerHTML": "Titles, text and folder names are encrypted before they leave your device. The server only ever holds ciphertext, even one you run yourself.",
+           "innerHTML": "Titles, text and folder names are encrypted before they leave your device. Not even the server can read them.",
            "mobileStyles": {},
            "tabletStyles": {}
           }
@@ -330,7 +360,7 @@
            "children": [],
            "classes": [],
            "element": "h3",
-           "innerHTML": "No account required",
+           "innerHTML": "On all your devices",
            "mobileStyles": {},
            "tabletStyles": {}
           },
@@ -346,7 +376,7 @@
            "children": [],
            "classes": [],
            "element": "p",
-           "innerHTML": "Start writing the moment it opens. You only sign in to sync between devices.",
+           "innerHTML": "iPhone, iPad, Android and the web. Start a note on one, finish it on another, and keep writing when you're offline.",
            "mobileStyles": {},
            "tabletStyles": {}
           }
@@ -385,7 +415,7 @@
            "children": [],
            "classes": [],
            "element": "h3",
-           "innerHTML": "Open source, self-hostable",
+           "innerHTML": "Open source",
            "mobileStyles": {},
            "tabletStyles": {}
           },
@@ -401,7 +431,7 @@
            "children": [],
            "classes": [],
            "element": "p",
-           "innerHTML": "MIT licensed. The whole backend runs from one docker compose file, with the same encryption.",
+           "innerHTML": "MIT licensed. Run the whole backend yourself from one docker compose file, with the same encryption.",
            "mobileStyles": {},
            "tabletStyles": {}
           }
@@ -420,6 +450,454 @@
         "gridTemplateColumns": "1fr"
        },
        "tabletStyles": {}
+      }
+     ],
+     "classes": [],
+     "element": "section",
+     "mobileStyles": {
+      "padding": "64px 16px"
+     },
+     "tabletStyles": {}
+    },
+    {
+     "attributes": {
+      "id": "get-started"
+     },
+     "baseStyles": {
+      "alignItems": "flex-start",
+      "boxSizing": "border-box",
+      "display": "flex",
+      "flexDirection": "column",
+      "gap": "20px",
+      "maxWidth": "960px",
+      "padding": "96px 24px",
+      "width": "100%"
+     },
+     "blockId": "c7e248b553",
+     "blockName": "Get started",
+     "children": [
+      {
+       "attributes": {},
+       "baseStyles": {
+        "color": "var(--on-text)",
+        "fontSize": "40px",
+        "fontWeight": "700",
+        "letterSpacing": "-0.01em",
+        "lineHeight": "1.15",
+        "margin": "0"
+       },
+       "blockId": "2abea2e600",
+       "children": [],
+       "classes": [],
+       "element": "h2",
+       "innerHTML": "Pick a screen, start writing",
+       "mobileStyles": {
+        "fontSize": "28px"
+       },
+       "tabletStyles": {
+        "fontSize": "34px"
+       }
+      },
+      {
+       "attributes": {},
+       "baseStyles": {
+        "color": "var(--on-muted)",
+        "fontSize": "19px",
+        "lineHeight": "1.6",
+        "margin": "0",
+        "maxWidth": "680px"
+       },
+       "blockId": "77cbe54ec9",
+       "classes": [],
+       "element": "p",
+       "mobileStyles": {
+        "fontSize": "17px"
+       },
+       "tabletStyles": {},
+       "children": [],
+       "innerHTML": "Turn on sync and your notes follow you from one to the next."
+      },
+      {
+       "attributes": {},
+       "baseStyles": {
+        "display": "grid",
+        "gap": "16px",
+        "gridTemplateColumns": "1fr 1fr 1fr",
+        "marginTop": "8px",
+        "width": "100%"
+       },
+       "blockId": "01d0cd8999",
+       "children": [
+        {
+         "attributes": {},
+         "baseStyles": {
+          "background": "var(--on-surface)",
+          "border": "1px solid var(--on-border)",
+          "borderRadius": "20px",
+          "boxSizing": "border-box",
+          "display": "flex",
+          "flexDirection": "column",
+          "gap": "14px",
+          "padding": "28px"
+         },
+         "blockId": "7d95781d1c",
+         "children": [
+          {
+           "attributes": {},
+           "baseStyles": {
+            "color": "var(--on-text)",
+            "fontSize": "21px",
+            "fontWeight": "600",
+            "lineHeight": "1.3",
+            "margin": "0"
+           },
+           "blockId": "e7b17f7209",
+           "children": [],
+           "classes": [],
+           "element": "h3",
+           "innerHTML": "Web",
+           "mobileStyles": {},
+           "tabletStyles": {}
+          },
+          {
+           "attributes": {},
+           "baseStyles": {
+            "color": "var(--on-muted)",
+            "fontSize": "17px",
+            "lineHeight": "1.55",
+            "margin": "0"
+           },
+           "blockId": "9e6e7eb845",
+           "children": [],
+           "classes": [],
+           "element": "p",
+           "innerHTML": "Nothing to install. Open a tab and write.",
+           "mobileStyles": {},
+           "tabletStyles": {},
+           "visibilityCondition": {
+            "comesFrom": "dataScript",
+            "key": "web_url"
+           }
+          },
+          {
+           "attributes": {},
+           "baseStyles": {
+            "color": "var(--on-muted)",
+            "fontSize": "17px",
+            "lineHeight": "1.55",
+            "margin": "0"
+           },
+           "blockId": "0cc4888931",
+           "children": [],
+           "classes": [],
+           "element": "p",
+           "innerHTML": "Built, and opening soon.",
+           "mobileStyles": {},
+           "tabletStyles": {},
+           "visibilityCondition": {
+            "comesFrom": "dataScript",
+            "key": "web_pending"
+           }
+          },
+          {
+           "attributes": {
+            "href": "#",
+            "rel": "noopener",
+            "target": "_blank"
+           },
+           "baseStyles": {
+            "alignItems": "center",
+            "background": "var(--on-bg)",
+            "border": "1px solid var(--on-border)",
+            "borderRadius": "980px",
+            "boxSizing": "border-box",
+            "color": "var(--on-text)",
+            "display": "inline-flex",
+            "fontSize": "17px",
+            "fontWeight": "500",
+            "hover:opacity": "0.75",
+            "justifyContent": "center",
+            "minHeight": "44px",
+            "padding": "12px 22px",
+            "textDecoration": "none",
+            "transition": "opacity 0.2s cubic-bezier(0.4, 0, 0.2, 1)",
+            "marginTop": "auto",
+            "alignSelf": "flex-start"
+           },
+           "blockId": "84bffe4fc0",
+           "blockName": "Open the web app",
+           "children": [],
+           "classes": [],
+           "element": "a",
+           "innerHTML": "Open the web app",
+           "mobileStyles": {},
+           "tabletStyles": {},
+           "visibilityCondition": {
+            "comesFrom": "dataScript",
+            "key": "web_url"
+           },
+           "dynamicValues": [
+            {
+             "comesFrom": "dataScript",
+             "key": "web_url",
+             "property": "href",
+             "type": "attribute"
+            }
+           ]
+          }
+         ],
+         "classes": [],
+         "element": "div",
+         "mobileStyles": {
+          "padding": "22px"
+         },
+         "tabletStyles": {},
+         "blockName": "Web"
+        },
+        {
+         "attributes": {},
+         "baseStyles": {
+          "background": "var(--on-surface)",
+          "border": "1px solid var(--on-border)",
+          "borderRadius": "20px",
+          "boxSizing": "border-box",
+          "display": "flex",
+          "flexDirection": "column",
+          "gap": "14px",
+          "padding": "28px"
+         },
+         "blockId": "d2a391f703",
+         "children": [
+          {
+           "attributes": {},
+           "baseStyles": {
+            "color": "var(--on-text)",
+            "fontSize": "21px",
+            "fontWeight": "600",
+            "lineHeight": "1.3",
+            "margin": "0"
+           },
+           "blockId": "c6a08d813c",
+           "children": [],
+           "classes": [],
+           "element": "h3",
+           "innerHTML": "Android",
+           "mobileStyles": {},
+           "tabletStyles": {}
+          },
+          {
+           "attributes": {},
+           "baseStyles": {
+            "color": "var(--on-muted)",
+            "fontSize": "17px",
+            "lineHeight": "1.55",
+            "margin": "0"
+           },
+           "blockId": "05798478bc",
+           "children": [],
+           "classes": [],
+           "element": "p",
+           "innerHTML": "Download it, tap it, done.",
+           "mobileStyles": {},
+           "tabletStyles": {},
+           "visibilityCondition": {
+            "comesFrom": "dataScript",
+            "key": "android_url"
+           }
+          },
+          {
+           "attributes": {},
+           "baseStyles": {
+            "color": "var(--on-muted)",
+            "fontSize": "17px",
+            "lineHeight": "1.55",
+            "margin": "0"
+           },
+           "blockId": "098d12bb70",
+           "children": [],
+           "classes": [],
+           "element": "p",
+           "innerHTML": "Built. A public download is coming.",
+           "mobileStyles": {},
+           "tabletStyles": {},
+           "visibilityCondition": {
+            "comesFrom": "dataScript",
+            "key": "android_pending"
+           }
+          },
+          {
+           "attributes": {
+            "href": "#",
+            "rel": "noopener",
+            "target": "_blank"
+           },
+           "baseStyles": {
+            "alignItems": "center",
+            "background": "var(--on-bg)",
+            "border": "1px solid var(--on-border)",
+            "borderRadius": "980px",
+            "boxSizing": "border-box",
+            "color": "var(--on-text)",
+            "display": "inline-flex",
+            "fontSize": "17px",
+            "fontWeight": "500",
+            "hover:opacity": "0.75",
+            "justifyContent": "center",
+            "minHeight": "44px",
+            "padding": "12px 22px",
+            "textDecoration": "none",
+            "transition": "opacity 0.2s cubic-bezier(0.4, 0, 0.2, 1)",
+            "marginTop": "auto",
+            "alignSelf": "flex-start"
+           },
+           "blockId": "2492a132b2",
+           "blockName": "Download the APK",
+           "children": [],
+           "classes": [],
+           "element": "a",
+           "innerHTML": "Download the APK",
+           "mobileStyles": {},
+           "tabletStyles": {},
+           "visibilityCondition": {
+            "comesFrom": "dataScript",
+            "key": "android_url"
+           },
+           "dynamicValues": [
+            {
+             "comesFrom": "dataScript",
+             "key": "android_url",
+             "property": "href",
+             "type": "attribute"
+            }
+           ]
+          }
+         ],
+         "classes": [],
+         "element": "div",
+         "mobileStyles": {
+          "padding": "22px"
+         },
+         "tabletStyles": {},
+         "blockName": "Android"
+        },
+        {
+         "attributes": {},
+         "baseStyles": {
+          "background": "var(--on-surface)",
+          "border": "1px solid var(--on-border)",
+          "borderRadius": "20px",
+          "boxSizing": "border-box",
+          "display": "flex",
+          "flexDirection": "column",
+          "gap": "14px",
+          "padding": "28px"
+         },
+         "blockId": "b4db214f54",
+         "children": [
+          {
+           "attributes": {},
+           "baseStyles": {
+            "color": "var(--on-text)",
+            "fontSize": "21px",
+            "fontWeight": "600",
+            "lineHeight": "1.3",
+            "margin": "0"
+           },
+           "blockId": "0da9f62b53",
+           "children": [],
+           "classes": [],
+           "element": "h3",
+           "innerHTML": "iPhone and iPad",
+           "mobileStyles": {},
+           "tabletStyles": {}
+          },
+          {
+           "attributes": {},
+           "baseStyles": {
+            "color": "var(--on-muted)",
+            "fontSize": "17px",
+            "lineHeight": "1.55",
+            "margin": "0"
+           },
+           "blockId": "71a349e5f4",
+           "children": [],
+           "classes": [],
+           "element": "p",
+           "innerHTML": "Got a Mac and a cable? Build your own while the App Store version is on its way.",
+           "mobileStyles": {},
+           "tabletStyles": {}
+          },
+          {
+           "attributes": {
+            "href": "/apple"
+           },
+           "baseStyles": {
+            "alignItems": "center",
+            "background": "var(--on-bg)",
+            "border": "1px solid var(--on-border)",
+            "borderRadius": "980px",
+            "boxSizing": "border-box",
+            "color": "var(--on-text)",
+            "display": "inline-flex",
+            "fontSize": "17px",
+            "fontWeight": "500",
+            "hover:opacity": "0.75",
+            "justifyContent": "center",
+            "minHeight": "44px",
+            "padding": "12px 22px",
+            "textDecoration": "none",
+            "transition": "opacity 0.2s cubic-bezier(0.4, 0, 0.2, 1)",
+            "marginTop": "auto",
+            "alignSelf": "flex-start"
+           },
+           "blockId": "ccde40a440",
+           "blockName": "Show me how",
+           "children": [],
+           "classes": [],
+           "element": "a",
+           "innerHTML": "Show me how",
+           "mobileStyles": {},
+           "tabletStyles": {}
+          }
+         ],
+         "classes": [],
+         "element": "div",
+         "mobileStyles": {
+          "padding": "22px"
+         },
+         "tabletStyles": {},
+         "blockName": "iPhone and iPad"
+        }
+       ],
+       "classes": [],
+       "element": "div",
+       "mobileStyles": {
+        "gridTemplateColumns": "1fr"
+       },
+       "tabletStyles": {
+        "gridTemplateColumns": "1fr"
+       }
+      },
+      {
+       "attributes": {},
+       "baseStyles": {
+        "borderTop": "1px solid var(--on-border)",
+        "boxSizing": "border-box",
+        "color": "var(--on-muted)",
+        "fontSize": "13px",
+        "lineHeight": "1.5",
+        "margin": "28px 0 0",
+        "paddingTop": "14px",
+        "width": "100%"
+       },
+       "blockId": "46ec132f84",
+       "children": [],
+       "classes": [],
+       "element": "p",
+       "innerHTML": "This is v0.2, a personal project built in the open. Expect rough edges.",
+       "mobileStyles": {},
+       "tabletStyles": {},
+       "blockName": "Footnote"
       }
      ],
      "classes": [],
@@ -524,284 +1002,6 @@
       "padding": "96px 24px",
       "width": "100%"
      },
-     "blockId": "c7e248b553",
-     "blockName": "Where it runs",
-     "children": [
-      {
-       "attributes": {},
-       "baseStyles": {
-        "color": "var(--on-text)",
-        "fontSize": "40px",
-        "fontWeight": "700",
-        "letterSpacing": "-0.01em",
-        "lineHeight": "1.15",
-        "margin": "0"
-       },
-       "blockId": "2abea2e600",
-       "children": [],
-       "classes": [],
-       "element": "h2",
-       "innerHTML": "Where it runs today",
-       "mobileStyles": {
-        "fontSize": "28px"
-       },
-       "tabletStyles": {
-        "fontSize": "34px"
-       }
-      },
-      {
-       "attributes": {},
-       "baseStyles": {
-        "display": "flex",
-        "flexDirection": "column",
-        "maxWidth": "680px",
-        "width": "100%"
-       },
-       "blockId": "e3d634cddd",
-       "children": [
-        {
-         "attributes": {},
-         "baseStyles": {
-          "borderTop": "1px solid var(--on-border)",
-          "display": "flex",
-          "flexDirection": "column",
-          "gap": "4px",
-          "padding": "18px 0",
-          "width": "100%"
-         },
-         "blockId": "ecd1fe1d9e",
-         "children": [
-          {
-           "attributes": {},
-           "baseStyles": {
-            "color": "var(--on-text)",
-            "fontSize": "17px",
-            "fontWeight": "600",
-            "margin": "0"
-           },
-           "blockId": "e1726b405c",
-           "children": [],
-           "classes": [],
-           "element": "p",
-           "innerHTML": "Android",
-           "mobileStyles": {},
-           "tabletStyles": {}
-          },
-          {
-           "attributes": {},
-           "baseStyles": {
-            "color": "var(--on-muted)",
-            "fontSize": "17px",
-            "lineHeight": "1.5",
-            "margin": "0"
-           },
-           "blockId": "008385b807",
-           "children": [],
-           "classes": [],
-           "element": "p",
-           "innerHTML": "Download the APK below and open it on your phone.",
-           "mobileStyles": {},
-           "tabletStyles": {},
-           "visibilityCondition": {
-            "comesFrom": "dataScript",
-            "key": "android_url"
-           }
-          },
-          {
-           "attributes": {},
-           "baseStyles": {
-            "color": "var(--on-muted)",
-            "fontSize": "17px",
-            "lineHeight": "1.5",
-            "margin": "0"
-           },
-           "blockId": "1731c522a3",
-           "children": [],
-           "classes": [],
-           "element": "p",
-           "innerHTML": "Runs today. A public download is coming.",
-           "mobileStyles": {},
-           "tabletStyles": {},
-           "visibilityCondition": {
-            "comesFrom": "dataScript",
-            "key": "android_pending"
-           }
-          }
-         ],
-         "classes": [],
-         "element": "div",
-         "mobileStyles": {},
-         "tabletStyles": {}
-        },
-        {
-         "attributes": {},
-         "baseStyles": {
-          "borderTop": "1px solid var(--on-border)",
-          "display": "flex",
-          "flexDirection": "column",
-          "gap": "4px",
-          "padding": "18px 0",
-          "width": "100%"
-         },
-         "blockId": "341801d91a",
-         "children": [
-          {
-           "attributes": {},
-           "baseStyles": {
-            "color": "var(--on-text)",
-            "fontSize": "17px",
-            "fontWeight": "600",
-            "margin": "0"
-           },
-           "blockId": "3c50e18646",
-           "children": [],
-           "classes": [],
-           "element": "p",
-           "innerHTML": "Web",
-           "mobileStyles": {},
-           "tabletStyles": {}
-          },
-          {
-           "attributes": {},
-           "baseStyles": {
-            "color": "var(--on-muted)",
-            "fontSize": "17px",
-            "lineHeight": "1.5",
-            "margin": "0"
-           },
-           "blockId": "8eecf15380",
-           "children": [],
-           "classes": [],
-           "element": "p",
-           "innerHTML": "Runs in your browser, and installs like an app.",
-           "mobileStyles": {},
-           "tabletStyles": {},
-           "visibilityCondition": {
-            "comesFrom": "dataScript",
-            "key": "web_url"
-           }
-          },
-          {
-           "attributes": {},
-           "baseStyles": {
-            "color": "var(--on-muted)",
-            "fontSize": "17px",
-            "lineHeight": "1.5",
-            "margin": "0"
-           },
-           "blockId": "4ab657cab5",
-           "children": [],
-           "classes": [],
-           "element": "p",
-           "innerHTML": "Built, and installs like an app. A public launch is coming.",
-           "mobileStyles": {},
-           "tabletStyles": {},
-           "visibilityCondition": {
-            "comesFrom": "dataScript",
-            "key": "web_pending"
-           }
-          }
-         ],
-         "classes": [],
-         "element": "div",
-         "mobileStyles": {},
-         "tabletStyles": {}
-        },
-        {
-         "attributes": {},
-         "baseStyles": {
-          "borderTop": "1px solid var(--on-border)",
-          "display": "flex",
-          "flexDirection": "column",
-          "gap": "4px",
-          "padding": "18px 0",
-          "width": "100%"
-         },
-         "blockId": "fa98e762ce",
-         "children": [
-          {
-           "attributes": {},
-           "baseStyles": {
-            "color": "var(--on-text)",
-            "fontSize": "17px",
-            "fontWeight": "600",
-            "margin": "0"
-           },
-           "blockId": "cc880b8b7b",
-           "children": [],
-           "classes": [],
-           "element": "p",
-           "innerHTML": "iPhone and iPad",
-           "mobileStyles": {},
-           "tabletStyles": {}
-          },
-          {
-           "attributes": {},
-           "baseStyles": {
-            "color": "var(--on-muted)",
-            "fontSize": "17px",
-            "lineHeight": "1.5",
-            "margin": "0"
-           },
-           "blockId": "71ea909964",
-           "children": [],
-           "classes": [],
-           "element": "p",
-           "innerHTML": "Runs today if you build it yourself. The App Store listing is coming.",
-           "mobileStyles": {},
-           "tabletStyles": {}
-          }
-         ],
-         "classes": [],
-         "element": "div",
-         "mobileStyles": {},
-         "tabletStyles": {}
-        }
-       ],
-       "classes": [],
-       "element": "div",
-       "mobileStyles": {},
-       "tabletStyles": {}
-      },
-      {
-       "attributes": {},
-       "baseStyles": {
-        "color": "var(--on-muted)",
-        "fontSize": "17px",
-        "lineHeight": "1.6",
-        "margin": "0",
-        "maxWidth": "680px"
-       },
-       "blockId": "46ec132f84",
-       "children": [],
-       "classes": [],
-       "element": "p",
-       "innerHTML": "This is v0.2, a personal project built in the open. Expect rough edges.",
-       "mobileStyles": {
-        "fontSize": "17px"
-       },
-       "tabletStyles": {}
-      }
-     ],
-     "classes": [],
-     "element": "section",
-     "mobileStyles": {
-      "padding": "64px 16px"
-     },
-     "tabletStyles": {}
-    },
-    {
-     "attributes": {},
-     "baseStyles": {
-      "alignItems": "flex-start",
-      "boxSizing": "border-box",
-      "display": "flex",
-      "flexDirection": "column",
-      "gap": "20px",
-      "maxWidth": "960px",
-      "padding": "96px 24px",
-      "width": "100%"
-     },
      "blockId": "0f7e762539",
      "classes": [],
      "element": "section",
@@ -849,7 +1049,7 @@
        },
        "tabletStyles": {},
        "children": [],
-       "innerHTML": "For years I had more ideas than I knew what to do with. I'd jump from one project to the next, or hang on to ones that weren't working."
+       "innerHTML": "I wanted one notes app I could use on any device and trust with my secrets. Apple Notes is great, and its simple beauty is what I modelled this on, but it isn't cross-platform."
       },
       {
        "attributes": {},
@@ -868,7 +1068,7 @@
        },
        "tabletStyles": {},
        "children": [],
-       "innerHTML": "Pieter Levels' book <em>MAKE</em> changed how I worked: write everything down, ship small, let go fast. I built IDEAS around that, a Notion template I sold for a few dollars."
+       "innerHTML": "There's a bigger reason too. A personal AI companion is only as useful as what it knows about you. open-notes is the basis for one: your own knowledge base, in your hands, shared only when you say so."
       },
       {
        "attributes": {},
@@ -887,7 +1087,7 @@
        },
        "tabletStyles": {},
        "children": [],
-       "innerHTML": "It worked, but my ideas lived in someone else's database. open-notes keeps the habit and fixes that: my notes stay encrypted on my own devices, I don't need an account, and nothing is shared unless I allow it. It's free, and the code is open."
+       "innerHTML": "The companion is still on the roadmap. The notes had to come first."
       },
       {
        "attributes": {},
@@ -940,13 +1140,32 @@
        "children": [],
        "classes": [],
        "element": "h2",
-       "innerHTML": "Get it",
+       "innerHTML": "Built in the open",
        "mobileStyles": {
         "fontSize": "28px"
        },
        "tabletStyles": {
         "fontSize": "34px"
        }
+      },
+      {
+       "attributes": {},
+       "baseStyles": {
+        "color": "var(--on-muted)",
+        "fontSize": "19px",
+        "lineHeight": "1.6",
+        "margin": "0",
+        "maxWidth": "680px"
+       },
+       "blockId": "e743dcd1b1",
+       "classes": [],
+       "element": "p",
+       "mobileStyles": {
+        "fontSize": "17px"
+       },
+       "tabletStyles": {},
+       "children": [],
+       "innerHTML": "Read the code, report a bug, or just say hello."
       },
       {
        "attributes": {},
@@ -958,73 +1177,6 @@
        },
        "blockId": "4f18a09ac2",
        "children": [
-        {
-         "attributes": {
-          "aria-disabled": "true",
-          "aria-label": "App Store — coming soon",
-          "role": "link",
-          "tabindex": "0",
-          "title": "Coming soon"
-         },
-         "baseStyles": {
-          "alignItems": "center",
-          "background": "var(--on-surface)",
-          "border": "1px solid var(--on-border)",
-          "borderRadius": "980px",
-          "boxSizing": "border-box",
-          "color": "var(--on-text)",
-          "cursor": "not-allowed",
-          "display": "inline-flex",
-          "fontSize": "17px",
-          "fontWeight": "500",
-          "justifyContent": "center",
-          "minHeight": "44px",
-          "opacity": "0.55",
-          "padding": "12px 22px",
-          "textDecoration": "none",
-          "transition": "opacity 0.2s cubic-bezier(0.4, 0, 0.2, 1)"
-         },
-         "blockId": "f4e354f23f",
-         "blockName": "App Store (disabled)",
-         "children": [
-          {
-           "attributes": {},
-           "baseStyles": {
-            "margin": "0"
-           },
-           "blockId": "934d5b0665",
-           "children": [],
-           "classes": [
-            "on-label"
-           ],
-           "element": "span",
-           "innerHTML": "App Store",
-           "mobileStyles": {},
-           "tabletStyles": {}
-          },
-          {
-           "attributes": {},
-           "baseStyles": {
-            "margin": "0"
-           },
-           "blockId": "833fec24be",
-           "children": [],
-           "classes": [
-            "on-soon"
-           ],
-           "element": "span",
-           "innerHTML": "Coming soon",
-           "mobileStyles": {},
-           "tabletStyles": {}
-          }
-         ],
-         "classes": [
-          "on-appstore"
-         ],
-         "element": "span",
-         "mobileStyles": {},
-         "tabletStyles": {}
-        },
         {
          "attributes": {
           "href": "https://github.com/dawoodjee/open-notes",
@@ -1056,94 +1208,6 @@
          "innerHTML": "GitHub",
          "mobileStyles": {},
          "tabletStyles": {}
-        },
-        {
-         "attributes": {
-          "href": "#",
-          "rel": "noopener",
-          "target": "_blank"
-         },
-         "baseStyles": {
-          "alignItems": "center",
-          "background": "var(--on-surface)",
-          "border": "1px solid var(--on-border)",
-          "borderRadius": "980px",
-          "boxSizing": "border-box",
-          "color": "var(--on-text)",
-          "display": "inline-flex",
-          "fontSize": "17px",
-          "fontWeight": "500",
-          "hover:opacity": "0.75",
-          "justifyContent": "center",
-          "minHeight": "44px",
-          "padding": "12px 22px",
-          "textDecoration": "none",
-          "transition": "opacity 0.2s cubic-bezier(0.4, 0, 0.2, 1)"
-         },
-         "blockId": "0d43338bce",
-         "blockName": "Android (from settings)",
-         "children": [],
-         "classes": [],
-         "dynamicValues": [
-          {
-           "comesFrom": "dataScript",
-           "key": "android_url",
-           "property": "href",
-           "type": "attribute"
-          }
-         ],
-         "element": "a",
-         "innerHTML": "Download for Android",
-         "mobileStyles": {},
-         "tabletStyles": {},
-         "visibilityCondition": {
-          "comesFrom": "dataScript",
-          "key": "android_url"
-         }
-        },
-        {
-         "attributes": {
-          "href": "#",
-          "rel": "noopener",
-          "target": "_blank"
-         },
-         "baseStyles": {
-          "alignItems": "center",
-          "background": "var(--on-surface)",
-          "border": "1px solid var(--on-border)",
-          "borderRadius": "980px",
-          "boxSizing": "border-box",
-          "color": "var(--on-text)",
-          "display": "inline-flex",
-          "fontSize": "17px",
-          "fontWeight": "500",
-          "hover:opacity": "0.75",
-          "justifyContent": "center",
-          "minHeight": "44px",
-          "padding": "12px 22px",
-          "textDecoration": "none",
-          "transition": "opacity 0.2s cubic-bezier(0.4, 0, 0.2, 1)"
-         },
-         "blockId": "6825f645db",
-         "blockName": "Web app (from settings)",
-         "children": [],
-         "classes": [],
-         "dynamicValues": [
-          {
-           "comesFrom": "dataScript",
-           "key": "web_url",
-           "property": "href",
-           "type": "attribute"
-          }
-         ],
-         "element": "a",
-         "innerHTML": "Open in your browser",
-         "mobileStyles": {},
-         "tabletStyles": {},
-         "visibilityCondition": {
-          "comesFrom": "dataScript",
-          "key": "web_url"
-         }
         },
         {
          "attributes": {
@@ -1240,12 +1304,12 @@
  "doctype": "Builder Page",
  "draft_blocks": null,
  "dynamic_route": 0,
- "head_html": "<style>\nhtml:root { font-family: -apple-system, BlinkMacSystemFont, \"SF Pro Text\", \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif; }\n.on-appstore .on-soon { display: none; }\n.on-appstore:hover .on-label, .on-appstore:focus .on-label { display: none; }\n.on-appstore:hover .on-soon, .on-appstore:focus .on-soon { display: inline; }\nhtml, body { margin: 0; background: var(--on-bg); }\na:focus-visible, .on-appstore:focus-visible { outline: 2px solid var(--on-accent); outline-offset: 3px; }\n@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }\nfooter a, .on-legal a:not(.on-choices) { color: inherit; text-decoration: underline; text-underline-offset: 2px; }\n.on-legal ul { margin: 0; padding-left: 1.25em; }\n.on-legal li + li { margin-top: 10px; }\n.on-legal strong { color: var(--on-text); font-weight: 600; }\n.on-choices { display: inline-flex; align-items: center; min-height: 44px; padding: 0 22px; border-radius: 980px; border: 1px solid var(--on-border); color: var(--on-text); text-decoration: none; font-weight: 600; }\n</style>\n{% include \"open_notes_website/templates/includes/on_analytics.html\" %}",
+ "head_html": "<style>\nhtml:root { font-family: -apple-system, BlinkMacSystemFont, \"SF Pro Text\", \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif; }\nhtml { scroll-behavior: smooth; }\nhtml, body { margin: 0; background: var(--on-bg); }\na:focus-visible { outline: 2px solid var(--on-accent); outline-offset: 3px; }\n@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }\nfooter a, .on-legal a:not(.on-choices) { color: inherit; text-decoration: underline; text-underline-offset: 2px; }\n.on-legal ul { margin: 0; padding-left: 1.25em; }\n.on-legal li + li { margin-top: 10px; }\n.on-legal strong { color: var(--on-text); font-weight: 600; }\n.on-choices { display: inline-flex; align-items: center; min-height: 44px; padding: 0 22px; border-radius: 980px; border: 1px solid var(--on-border); color: var(--on-text); text-decoration: none; font-weight: 600; }\n</style>\n{% include \"open_notes_website/templates/includes/on_analytics.html\" %}",
  "idx": 0,
  "is_standard": 1,
  "is_template": 0,
- "meta_description": "A local-first, end-to-end encrypted notes app. Works offline with no account; sync is something you switch on. Open source and self-hostable.",
- "modified": "2026-12-19 15:03:12.022491",
+ "meta_description": "A simple, private notes app for every device: iPhone, iPad, Android and the web. End-to-end encrypted, open source and self-hostable.",
+ "modified": "2026-12-19 15:18:57.844496",
  "modified_by": "Administrator",
  "name": "open-notes",
  "owner": "Administrator",
