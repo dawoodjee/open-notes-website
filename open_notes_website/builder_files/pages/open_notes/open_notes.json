@@ -46,7 +46,7 @@
        "children": [],
        "classes": [],
        "element": "p",
-       "innerHTML": "open-notes · free and open source · v0.2",
+       "innerHTML": "open-notes · free and open source",
        "mobileStyles": {},
        "tabletStyles": {}
       },
@@ -85,58 +85,10 @@
        "children": [],
        "classes": [],
        "element": "p",
-       "innerHTML": "As simple as Apple Notes, on every device you use, and private enough for your secrets. Open source, and made to become the knowledge base for your own AI companion.",
+       "innerHTML": "As simple as Apple Notes. On every device you use. Private enough for your secrets.",
        "mobileStyles": {
         "fontSize": "17px"
        },
-       "tabletStyles": {}
-      },
-      {
-       "attributes": {},
-       "baseStyles": {
-        "display": "flex",
-        "flexWrap": "wrap",
-        "gap": "12px",
-        "marginTop": "12px"
-       },
-       "blockId": "2a7bb1ce96",
-       "children": [
-        {
-         "attributes": {
-          "href": "https://github.com/dawoodjee/open-notes",
-          "rel": "noopener",
-          "target": "_blank"
-         },
-         "baseStyles": {
-          "alignItems": "center",
-          "background": "var(--on-surface)",
-          "border": "1px solid var(--on-border)",
-          "borderRadius": "980px",
-          "boxSizing": "border-box",
-          "color": "var(--on-text)",
-          "display": "inline-flex",
-          "fontSize": "17px",
-          "fontWeight": "600",
-          "hover:opacity": "0.75",
-          "justifyContent": "center",
-          "minHeight": "44px",
-          "padding": "14px 28px",
-          "textDecoration": "none",
-          "transition": "opacity 0.2s cubic-bezier(0.4, 0, 0.2, 1)"
-         },
-         "blockId": "4016fda5fd",
-         "blockName": "GitHub (hero)",
-         "children": [],
-         "classes": [],
-         "element": "a",
-         "innerHTML": "See the code on GitHub",
-         "mobileStyles": {},
-         "tabletStyles": {}
-        }
-       ],
-       "classes": [],
-       "element": "div",
-       "mobileStyles": {},
        "tabletStyles": {}
       },
       {
@@ -193,7 +145,7 @@
            "children": [],
            "classes": [],
            "element": "p",
-           "innerHTML": "Nothing to install. Open a tab and write.",
+           "innerHTML": "Nothing to install. Just open it and write.",
            "mobileStyles": {},
            "tabletStyles": {},
            "visibilityCondition": {
@@ -319,7 +271,7 @@
            "children": [],
            "classes": [],
            "element": "p",
-           "innerHTML": "Download it, tap it, done.",
+           "innerHTML": "Download it, tap it, start writing.",
            "mobileStyles": {},
            "tabletStyles": {},
            "visibilityCondition": {
@@ -377,7 +329,7 @@
            "children": [],
            "classes": [],
            "element": "a",
-           "innerHTML": "Download the APK",
+           "innerHTML": "Download for Android",
            "mobileStyles": {},
            "tabletStyles": {},
            "visibilityCondition": {
@@ -445,7 +397,7 @@
            "children": [],
            "classes": [],
            "element": "p",
-           "innerHTML": "Got a Mac and a cable? Build your own while the App Store version is on its way.",
+           "innerHTML": "Coming to the App Store. Got a Mac? You can have it today.",
            "mobileStyles": {},
            "tabletStyles": {}
           },
@@ -528,6 +480,25 @@
       "padding": "64px 16px 40px"
      },
      "tabletStyles": {}
+    },
+    {
+     "attributes": {},
+     "baseStyles": {
+      "boxSizing": "border-box",
+      "maxWidth": "960px",
+      "padding": "0 24px",
+      "width": "100%"
+     },
+     "blockId": "0ddb3c580c",
+     "children": [],
+     "classes": [
+      "on-shot"
+     ],
+     "element": "div",
+     "innerHTML": "<picture class=\"on-desktop\"><source srcset=\"/assets/open_notes_website/images/app-desktop-dark-v02.webp\" media=\"(prefers-color-scheme: dark)\"><img src=\"/assets/open_notes_website/images/app-desktop-light-v02.webp\" width=\"1920\" height=\"1110\" alt=\"open-notes on a computer: folders, a list of notes, and a travel note open beside them\"></picture><picture class=\"on-phone\"><source srcset=\"/assets/open_notes_website/images/app-phone-dark-v02.webp\" media=\"(prefers-color-scheme: dark)\"><img src=\"/assets/open_notes_website/images/app-phone-light-v02.webp\" width=\"780\" height=\"1688\" alt=\"The same notes on a phone\"></picture>",
+     "mobileStyles": {},
+     "tabletStyles": {},
+     "blockName": "The app"
     },
     {
      "attributes": {},
@@ -620,7 +591,7 @@
            "children": [],
            "classes": [],
            "element": "p",
-           "innerHTML": "Open it and write. Folders, checklists and formatting are there when you want them, and out of the way when you don't.",
+           "innerHTML": "Open it and start writing. Everything else stays out of the way until you need it.",
            "mobileStyles": {},
            "tabletStyles": {}
           }
@@ -675,7 +646,7 @@
            "children": [],
            "classes": [],
            "element": "p",
-           "innerHTML": "Titles, text and folder names are encrypted before they leave your device. Not even the server can read them.",
+           "innerHTML": "Your notes are locked on your device before they go anywhere. Only you can open them. Even I can't.",
            "mobileStyles": {},
            "tabletStyles": {}
           }
@@ -730,7 +701,7 @@
            "children": [],
            "classes": [],
            "element": "p",
-           "innerHTML": "iPhone, iPad, Android and the web. Start a note on one, finish it on another, and keep writing when you're offline.",
+           "innerHTML": "Start a note on your phone. Finish it on your laptop. Keep writing when you're offline.",
            "mobileStyles": {},
            "tabletStyles": {}
           }
@@ -769,7 +740,7 @@
            "children": [],
            "classes": [],
            "element": "h3",
-           "innerHTML": "Run it yourself",
+           "innerHTML": "Nothing to hide",
            "mobileStyles": {},
            "tabletStyles": {}
           },
@@ -785,7 +756,7 @@
            "children": [],
            "classes": [],
            "element": "p",
-           "innerHTML": "Don't want to use my server? Run your own from one docker compose file, with the same encryption.",
+           "innerHTML": "It's free, and anyone can see exactly how it's made. You can even run your own.",
            "mobileStyles": {},
            "tabletStyles": {}
           }
@@ -863,7 +834,7 @@
        "children": [],
        "classes": [],
        "element": "p",
-       "innerHTML": "Access for other apps is off until you turn it on. Even then, an app needs your consent to read a note, its access expires, and every disclosure is recorded. Without consent it gets dates, never titles or text. Switch off <em>Visible to Apps</em> on a note and it doesn't show up at all.",
+       "innerHTML": "Your notes are private from the start. If you ever want another app, or an AI, to help with them, that's up to you.",
        "mobileStyles": {
         "fontSize": "17px"
        },
@@ -872,21 +843,188 @@
       {
        "attributes": {},
        "baseStyles": {
-        "color": "var(--on-muted)",
-        "fontSize": "19px",
-        "lineHeight": "1.6",
-        "margin": "0",
-        "maxWidth": "680px"
+        "display": "grid",
+        "gap": "16px",
+        "gridTemplateColumns": "1fr 1fr 1fr",
+        "marginTop": "8px",
+        "width": "100%"
        },
-       "blockId": "5ef15fcc8b",
-       "children": [],
+       "blockId": "bc96a6e878",
+       "children": [
+        {
+         "attributes": {},
+         "baseStyles": {
+          "background": "var(--on-surface)",
+          "border": "1px solid var(--on-border)",
+          "borderRadius": "20px",
+          "boxSizing": "border-box",
+          "display": "flex",
+          "flexDirection": "column",
+          "gap": "10px",
+          "padding": "28px"
+         },
+         "blockId": "4a498c3daf",
+         "children": [
+          {
+           "attributes": {},
+           "baseStyles": {
+            "color": "var(--on-text)",
+            "fontSize": "21px",
+            "fontWeight": "600",
+            "lineHeight": "1.3",
+            "margin": "0"
+           },
+           "blockId": "f2a03b1b98",
+           "children": [],
+           "classes": [],
+           "element": "h3",
+           "innerHTML": "Off until you say so",
+           "mobileStyles": {},
+           "tabletStyles": {}
+          },
+          {
+           "attributes": {},
+           "baseStyles": {
+            "color": "var(--on-muted)",
+            "fontSize": "17px",
+            "lineHeight": "1.55",
+            "margin": "0"
+           },
+           "blockId": "ad8587c047",
+           "children": [],
+           "classes": [],
+           "element": "p",
+           "innerHTML": "Nothing gets in unless you turn it on.",
+           "mobileStyles": {},
+           "tabletStyles": {}
+          }
+         ],
+         "classes": [],
+         "element": "div",
+         "mobileStyles": {
+          "padding": "22px"
+         },
+         "tabletStyles": {}
+        },
+        {
+         "attributes": {},
+         "baseStyles": {
+          "background": "var(--on-surface)",
+          "border": "1px solid var(--on-border)",
+          "borderRadius": "20px",
+          "boxSizing": "border-box",
+          "display": "flex",
+          "flexDirection": "column",
+          "gap": "10px",
+          "padding": "28px"
+         },
+         "blockId": "2abc188cf3",
+         "children": [
+          {
+           "attributes": {},
+           "baseStyles": {
+            "color": "var(--on-text)",
+            "fontSize": "21px",
+            "fontWeight": "600",
+            "lineHeight": "1.3",
+            "margin": "0"
+           },
+           "blockId": "4d2a62218e",
+           "children": [],
+           "classes": [],
+           "element": "h3",
+           "innerHTML": "One at a time",
+           "mobileStyles": {},
+           "tabletStyles": {}
+          },
+          {
+           "attributes": {},
+           "baseStyles": {
+            "color": "var(--on-muted)",
+            "fontSize": "17px",
+            "lineHeight": "1.55",
+            "margin": "0"
+           },
+           "blockId": "5f744d70d4",
+           "children": [],
+           "classes": [],
+           "element": "p",
+           "innerHTML": "Say yes to one app, not all of them. Change your mind whenever you like.",
+           "mobileStyles": {},
+           "tabletStyles": {}
+          }
+         ],
+         "classes": [],
+         "element": "div",
+         "mobileStyles": {
+          "padding": "22px"
+         },
+         "tabletStyles": {}
+        },
+        {
+         "attributes": {},
+         "baseStyles": {
+          "background": "var(--on-surface)",
+          "border": "1px solid var(--on-border)",
+          "borderRadius": "20px",
+          "boxSizing": "border-box",
+          "display": "flex",
+          "flexDirection": "column",
+          "gap": "10px",
+          "padding": "28px"
+         },
+         "blockId": "1e82716366",
+         "children": [
+          {
+           "attributes": {},
+           "baseStyles": {
+            "color": "var(--on-text)",
+            "fontSize": "21px",
+            "fontWeight": "600",
+            "lineHeight": "1.3",
+            "margin": "0"
+           },
+           "blockId": "36dc3b1857",
+           "children": [],
+           "classes": [],
+           "element": "h3",
+           "innerHTML": "No surprises",
+           "mobileStyles": {},
+           "tabletStyles": {}
+          },
+          {
+           "attributes": {},
+           "baseStyles": {
+            "color": "var(--on-muted)",
+            "fontSize": "17px",
+            "lineHeight": "1.55",
+            "margin": "0"
+           },
+           "blockId": "6eb156fa46",
+           "children": [],
+           "classes": [],
+           "element": "p",
+           "innerHTML": "See what was shared, and when.",
+           "mobileStyles": {},
+           "tabletStyles": {}
+          }
+         ],
+         "classes": [],
+         "element": "div",
+         "mobileStyles": {
+          "padding": "22px"
+         },
+         "tabletStyles": {}
+        }
+       ],
        "classes": [],
-       "element": "p",
-       "innerHTML": "The same goes for AI, which is on the roadmap. Your key lives on your device, so AI features can work there. Anything that would send your words to a server stays off unless you turn it on.",
+       "element": "div",
        "mobileStyles": {
-        "fontSize": "17px"
+        "gridTemplateColumns": "1fr"
        },
-       "tabletStyles": {}
+       "tabletStyles": {
+        "gridTemplateColumns": "1fr"
+       }
       }
      ],
      "classes": [],
@@ -974,7 +1112,7 @@
        },
        "tabletStyles": {},
        "children": [],
-       "innerHTML": "There's a bigger reason too. A personal AI companion is only as useful as what it knows about you. open-notes is the basis for one: your own knowledge base, in your hands, shared only when you say so."
+       "innerHTML": "There's a bigger reason too. A personal AI companion is only as useful as what it knows about you. open-notes is where that begins: everything you know, in one place that belongs to you."
       },
       {
        "attributes": {},
@@ -993,7 +1131,7 @@
        },
        "tabletStyles": {},
        "children": [],
-       "innerHTML": "The companion is still on the roadmap. The notes had to come first."
+       "innerHTML": "The companion is still to come. The notes had to come first."
       },
       {
        "attributes": {},
@@ -1071,7 +1209,7 @@
        },
        "tabletStyles": {},
        "children": [],
-       "innerHTML": "Read the code, report a bug, or just say hello."
+       "innerHTML": "See how it's made, report a problem, or just say hello."
       },
       {
        "attributes": {},
@@ -1141,7 +1279,7 @@
          "children": [],
          "classes": [],
          "element": "a",
-         "innerHTML": "Reach out",
+         "innerHTML": "Say hello",
          "mobileStyles": {},
          "tabletStyles": {}
         }
@@ -1210,12 +1348,12 @@
  "doctype": "Builder Page",
  "draft_blocks": null,
  "dynamic_route": 0,
- "head_html": "<style>\nhtml:root { font-family: -apple-system, BlinkMacSystemFont, \"SF Pro Text\", \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif; }\nhtml, body { margin: 0; background: var(--on-bg); }\na:focus-visible { outline: 2px solid var(--on-accent); outline-offset: 3px; }\n@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }\nfooter a, .on-legal a:not(.on-choices) { color: inherit; text-decoration: underline; text-underline-offset: 2px; }\n.on-legal ul { margin: 0; padding-left: 1.25em; }\n.on-legal li + li { margin-top: 10px; }\n.on-legal strong { color: var(--on-text); font-weight: 600; }\n.on-choices { display: inline-flex; align-items: center; min-height: 44px; padding: 0 22px; border-radius: 980px; border: 1px solid var(--on-border); color: var(--on-text); text-decoration: none; font-weight: 600; }\n</style>\n{% include \"open_notes_website/templates/includes/on_analytics.html\" %}",
+ "head_html": "<style>\nhtml:root { font-family: -apple-system, BlinkMacSystemFont, \"SF Pro Text\", \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif; }\nhtml, body { margin: 0; background: var(--on-bg); }\na:focus-visible { outline: 2px solid var(--on-accent); outline-offset: 3px; }\n@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }\nfooter a, .on-legal a:not(.on-choices) { color: inherit; text-decoration: underline; text-underline-offset: 2px; }\n.on-legal ul { margin: 0; padding-left: 1.25em; }\n.on-legal li + li { margin-top: 10px; }\n.on-legal strong { color: var(--on-text); font-weight: 600; }\n.on-choices { display: inline-flex; align-items: center; min-height: 44px; padding: 0 22px; border-radius: 980px; border: 1px solid var(--on-border); color: var(--on-text); text-decoration: none; font-weight: 600; }\n.on-shot > * { position: relative; }\n.on-shot { position: relative; line-height: 0; }\n.on-shot img { display: block; width: 100%; height: auto; border: 1px solid var(--on-border); box-sizing: border-box; }\n.on-desktop img { border-radius: 16px; }\n.on-phone { position: absolute; right: 44px; bottom: -36px; width: 22%; }\n.on-phone img { border-radius: 26px; box-shadow: 0 18px 50px rgba(0, 0, 0, 0.35); }\n@media (max-width: 640px) { .on-desktop { display: none; } .on-shot .on-phone { display: block; position: static; width: 74%; max-width: 300px; margin: 0 auto; } }\n</style>\n{% include \"open_notes_website/templates/includes/on_analytics.html\" %}",
  "idx": 0,
  "is_standard": 1,
  "is_template": 0,
- "meta_description": "A simple, private notes app for every device: iPhone, iPad, Android and the web. End-to-end encrypted, open source and self-hostable.",
- "modified": "2026-12-19 15:28:02.686427",
+ "meta_description": "A simple, private notes app for iPhone, iPad, Android and the web. Free and open source.",
+ "modified": "2026-12-19 15:41:05.920289",
  "modified_by": "Administrator",
  "name": "open-notes",
  "owner": "Administrator",
@@ -1225,5 +1363,7 @@
  "preview": "/assets/builder/images/fallback.png",
  "project_folder": "open_notes_website",
  "published": 1,
- "route": "open-notes"
+ "route": "open-notes",
+ "favicon": "/assets/open_notes_website/images/icon-192.png",
+ "meta_image": "/assets/open_notes_website/images/share-v02.jpg"
 }

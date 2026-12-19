@@ -12,12 +12,12 @@
  "idx": 0,
  "is_standard": 1,
  "is_template": 0,
- "meta_description": "What the open-notes app and this website collect: the app has no analytics; the website uses Google Analytics and Microsoft Clarity.",
- "modified": "2026-12-19 15:03:12.022491",
+ "meta_description": "What the open-notes app and this website collect, in plain language.",
+ "modified": "2026-12-19 15:41:05.920289",
  "modified_by": "Administrator",
  "name": "privacy",
  "owner": "Administrator",
- "page_data_script": "# The \"change your choice\" button only means something when analytics are set up.\ndata.analytics_on = bool(\n\tfrappe.db.get_single_value(\"Open Notes Website Settings\", \"ga_measurement_id\")\n\tor frappe.db.get_single_value(\"Open Notes Website Settings\", \"clarity_project_id\")\n)\n",
+ "page_data_script": "# The \"change your choice\" button only means something when analytics are set up.\ndata.analytics_on = bool(\n\tfrappe.db.get_single_value(\"Open Notes Website Settings\", \"ga_measurement_id\")\n\tor frappe.db.get_single_value(\"Open Notes Website Settings\", \"clarity_project_id\")\n)\n# Visibility conditions only test truthiness, so \"no analytics\" needs its own key.\ndata.analytics_off = not data.analytics_on\n",
  "page_name": "privacy",
  "page_title": "Privacy — open-notes",
  "preview": "/assets/builder/images/fallback.png",
@@ -161,7 +161,34 @@
        },
        "tabletStyles": {},
        "children": [],
-       "innerHTML": "The short version: <strong>the open-notes app has no analytics and no tracking</strong>, and your notes are encrypted on your device before they go anywhere. <strong>This website does use analytics</strong>, as described below. I'm Adam Dawoodjee, and I run both."
+       "innerHTML": "The short version: <strong>the open-notes app has no analytics and no tracking</strong>, and your notes are encrypted on your device before they go anywhere. <strong>This website does use analytics</strong>, as described below. I'm Adam Dawoodjee, and I run both.",
+       "visibilityCondition": {
+        "comesFrom": "dataScript",
+        "key": "analytics_on"
+       }
+      },
+      {
+       "attributes": {},
+       "baseStyles": {
+        "color": "var(--on-muted)",
+        "fontSize": "19px",
+        "lineHeight": "1.6",
+        "margin": "0",
+        "maxWidth": "680px"
+       },
+       "blockId": "5ea9913524",
+       "classes": [],
+       "element": "p",
+       "mobileStyles": {
+        "fontSize": "17px"
+       },
+       "tabletStyles": {},
+       "children": [],
+       "innerHTML": "The short version: <strong>neither the app nor this website uses analytics or tracking</strong>, and your notes are encrypted on your device before they go anywhere. I'm Adam Dawoodjee, and I run both.",
+       "visibilityCondition": {
+        "comesFrom": "dataScript",
+        "key": "analytics_off"
+       }
       }
      ],
      "blockName": "Intro"
@@ -293,7 +320,34 @@
        },
        "tabletStyles": {},
        "children": [],
-       "innerHTML": "This website uses <strong>Google Analytics</strong> (which pages people visit and how they got there) and <strong>Microsoft Clarity</strong> (heatmaps and recordings of clicks and scrolling). They collect your IP address, device and browser details, and how you use the pages. The site shows no ads, and Google's advertising features are never turned on."
+       "innerHTML": "This website uses <strong>Google Analytics</strong> (which pages people visit and how they got there) and <strong>Microsoft Clarity</strong> (heatmaps and recordings of clicks and scrolling). They collect your IP address, device and browser details, and how you use the pages. The site shows no ads, and Google's advertising features are never turned on.",
+       "visibilityCondition": {
+        "comesFrom": "dataScript",
+        "key": "analytics_on"
+       }
+      },
+      {
+       "attributes": {},
+       "baseStyles": {
+        "color": "var(--on-muted)",
+        "fontSize": "19px",
+        "lineHeight": "1.6",
+        "margin": "0",
+        "maxWidth": "680px"
+       },
+       "blockId": "0887ee22fd",
+       "classes": [],
+       "element": "p",
+       "mobileStyles": {
+        "fontSize": "17px"
+       },
+       "tabletStyles": {},
+       "children": [],
+       "innerHTML": "This website has no analytics and no ads. It sets a few basic cookies to work, and they don't identify you. Like most websites, its server also keeps a record of visits, including IP addresses, for about two weeks to keep things running safely.",
+       "visibilityCondition": {
+        "comesFrom": "dataScript",
+        "key": "analytics_off"
+       }
       },
       {
        "attributes": {},
@@ -312,7 +366,11 @@
        },
        "tabletStyles": {},
        "children": [],
-       "innerHTML": "<ul><li><strong>Who is asked.</strong> On your first visit, your browser asks ipapi.co to estimate your country from your IP address. If you're in the EU or California, or the estimate fails, you're asked before analytics run. Everywhere else, analytics are on by default and no banner appears.</li><li><strong>Before you answer, or if you refuse</strong>, Google Analytics runs with cookies denied: it sends cookieless pings without identifiers. Clarity doesn't load at all.</li><li><strong>Your choice</strong> is stored in your browser, not on a server. Clearing this site's data resets it.</li></ul>"
+       "innerHTML": "<ul><li><strong>Who is asked.</strong> On your first visit, your browser asks ipapi.co to estimate your country from your IP address. If you're in the EU or California, or the estimate fails, you're asked before analytics run. Everywhere else, analytics are on by default and no banner appears.</li><li><strong>Before you answer, or if you refuse</strong>, Google Analytics runs with cookies denied: it sends cookieless pings without identifiers. Clarity doesn't load at all.</li><li><strong>Your choice</strong> is stored in your browser, not on a server. Clearing this site's data resets it.</li></ul>",
+       "visibilityCondition": {
+        "comesFrom": "dataScript",
+        "key": "analytics_on"
+       }
       },
       {
        "attributes": {
@@ -398,7 +456,34 @@
        },
        "tabletStyles": {},
        "children": [],
-       "innerHTML": "I don't sell or rent anyone's data. These services process it for me, each under its own privacy policy: Supabase (the sync service), Google (sign-in, if you choose it, and analytics), Microsoft (Clarity), ipapi.co (the country estimate), and the company that hosts this website."
+       "innerHTML": "I don't sell or rent anyone's data. These services process it for me, each under its own privacy policy: Supabase (the sync service), Google (sign-in, if you choose it, and analytics), Microsoft (Clarity), ipapi.co (the country estimate), and the company that hosts this website.",
+       "visibilityCondition": {
+        "comesFrom": "dataScript",
+        "key": "analytics_on"
+       }
+      },
+      {
+       "attributes": {},
+       "baseStyles": {
+        "color": "var(--on-muted)",
+        "fontSize": "19px",
+        "lineHeight": "1.6",
+        "margin": "0",
+        "maxWidth": "680px"
+       },
+       "blockId": "66a5117e51",
+       "classes": [],
+       "element": "p",
+       "mobileStyles": {
+        "fontSize": "17px"
+       },
+       "tabletStyles": {},
+       "children": [],
+       "innerHTML": "I don't sell or rent anyone's data. These services process it for me, each under its own privacy policy: Supabase (the sync service), Google (only if you choose to sign in with it), and the company that hosts this website.",
+       "visibilityCondition": {
+        "comesFrom": "dataScript",
+        "key": "analytics_off"
+       }
       }
      ],
      "blockName": "Who else is involved"
@@ -639,5 +724,7 @@
     }
    ]
   }
- ]
+ ],
+ "favicon": "/assets/open_notes_website/images/icon-192.png",
+ "meta_image": "/assets/open_notes_website/images/share-v02.jpg"
 }
