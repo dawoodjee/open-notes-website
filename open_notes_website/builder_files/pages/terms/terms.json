@@ -13,7 +13,7 @@
  "is_standard": 1,
  "is_template": 0,
  "meta_description": "The terms for the open-notes sync service and this website.",
- "modified": "2026-12-19 15:41:05.920289",
+ "modified": "2026-12-20 10:43:41.000000",
  "modified_by": "Administrator",
  "name": "terms",
  "owner": "Administrator",
@@ -659,7 +659,7 @@
        "mobileStyles": {},
        "tabletStyles": {},
        "children": [],
-       "innerHTML": "MIT licensed · Built in the open by Adam Dawoodjee · <a href=\"/privacy\">Privacy</a> · <a href=\"/terms\">Terms</a>"
+       "innerHTML": "Open source · Built with love by Adam Dawoodjee · <a href=\"/privacy\">Privacy</a> · <a href=\"/terms\">Terms</a>"
       }
      ],
      "blockName": "Footer"

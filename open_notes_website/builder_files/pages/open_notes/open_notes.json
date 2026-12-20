@@ -1184,7 +1184,7 @@
        "children": [],
        "classes": [],
        "element": "h2",
-       "innerHTML": "Built in the open",
+       "innerHTML": "Open source. Built&nbsp;with&nbsp;love.",
        "mobileStyles": {
         "fontSize": "28px"
        },
@@ -1209,7 +1209,7 @@
        },
        "tabletStyles": {},
        "children": [],
-       "innerHTML": "See how it's made, report a problem, or just say hello."
+       "innerHTML": "open-notes is beautiful because it's generously built with love, and it's open to everyone. See how it's made, help make it better, or just say hello."
       },
       {
        "attributes": {},
@@ -1249,13 +1249,45 @@
          "children": [],
          "classes": [],
          "element": "a",
-         "innerHTML": "GitHub",
+         "innerHTML": "See how it's made",
          "mobileStyles": {},
          "tabletStyles": {}
         },
         {
          "attributes": {
-          "href": "mailto:adam.dawoodjee+notes@gmail.com"
+          "href": "https://github.com/dawoodjee/open-notes/blob/main/CONTRIBUTING.md",
+          "rel": "noopener",
+          "target": "_blank"
+         },
+         "baseStyles": {
+          "alignItems": "center",
+          "background": "var(--on-surface)",
+          "border": "1px solid var(--on-border)",
+          "borderRadius": "980px",
+          "boxSizing": "border-box",
+          "color": "var(--on-text)",
+          "display": "inline-flex",
+          "fontSize": "17px",
+          "fontWeight": "500",
+          "hover:opacity": "0.75",
+          "justifyContent": "center",
+          "minHeight": "44px",
+          "padding": "12px 22px",
+          "textDecoration": "none",
+          "transition": "opacity 0.2s cubic-bezier(0.4, 0, 0.2, 1)"
+         },
+         "blockId": "a3f17c90de",
+         "blockName": "Contribute",
+         "children": [],
+         "classes": [],
+         "element": "a",
+         "innerHTML": "Help make it better",
+         "mobileStyles": {},
+         "tabletStyles": {}
+        },
+        {
+         "attributes": {
+          "href": "mailto:adam.dawoodjee+notes@gmail.com?subject=Notes"
          },
          "baseStyles": {
           "alignItems": "center",
@@ -1328,7 +1360,7 @@
        "mobileStyles": {},
        "tabletStyles": {},
        "children": [],
-       "innerHTML": "MIT licensed · Built in the open by Adam Dawoodjee · <a href=\"/privacy\">Privacy</a> · <a href=\"/terms\">Terms</a>"
+       "innerHTML": "Open source · Built with love by Adam Dawoodjee · <a href=\"/privacy\">Privacy</a> · <a href=\"/terms\">Terms</a>"
       }
      ],
      "blockName": "Footer"
@@ -1353,7 +1385,7 @@
  "is_standard": 1,
  "is_template": 0,
  "meta_description": "A simple, private notes app for iPhone, iPad, Android and the web. Free and open source.",
- "modified": "2026-12-19 15:41:05.920289",
+ "modified": "2026-12-20 10:50:00.000000",
  "modified_by": "Administrator",
  "name": "open-notes",
  "owner": "Administrator",
