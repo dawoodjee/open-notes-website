@@ -13,7 +13,7 @@
  "is_standard": 1,
  "is_template": 0,
  "meta_description": "How to build open-notes and install it on your own iPhone or iPad with a Mac and a free Apple Account.",
- "modified": "2026-12-20 10:43:41.000000",
+ "modified": "2026-12-20 22:20:12.000000",
  "modified_by": "Administrator",
  "name": "apple",
  "owner": "Administrator",
@@ -693,5 +693,5 @@
   }
  ],
  "favicon": "/assets/open_notes_website/images/icon-192.png",
- "meta_image": "/assets/open_notes_website/images/share-v02.jpg"
+ "meta_image": "/assets/open_notes_website/images/share-v03.jpg"
 }

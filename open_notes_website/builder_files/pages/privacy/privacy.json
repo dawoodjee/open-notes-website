@@ -13,7 +13,7 @@
  "is_standard": 1,
  "is_template": 0,
  "meta_description": "What the open-notes app and this website collect, in plain language.",
- "modified": "2026-12-20 10:43:41.000000",
+ "modified": "2026-12-20 22:20:12.000000",
  "modified_by": "Administrator",
  "name": "privacy",
  "owner": "Administrator",
@@ -726,5 +726,5 @@
   }
  ],
  "favicon": "/assets/open_notes_website/images/icon-192.png",
- "meta_image": "/assets/open_notes_website/images/share-v02.jpg"
+ "meta_image": "/assets/open_notes_website/images/share-v03.jpg"
 }

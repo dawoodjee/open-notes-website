@@ -468,7 +468,7 @@
        "children": [],
        "classes": [],
        "element": "p",
-       "innerHTML": "This is v0.2, a personal project built in the open. Expect rough edges.",
+       "innerHTML": "This is v0.3, a personal project built in the open. Expect rough edges.",
        "mobileStyles": {},
        "tabletStyles": {},
        "blockName": "Footnote"
@@ -495,7 +495,7 @@
       "on-shot"
      ],
      "element": "div",
-     "innerHTML": "<picture class=\"on-desktop\"><source srcset=\"/assets/open_notes_website/images/app-desktop-dark-v02.webp\" media=\"(prefers-color-scheme: dark)\"><img src=\"/assets/open_notes_website/images/app-desktop-light-v02.webp\" width=\"1920\" height=\"1110\" alt=\"open-notes on a computer: folders, a list of notes, and a travel note open beside them\"></picture><picture class=\"on-phone\"><source srcset=\"/assets/open_notes_website/images/app-phone-dark-v02.webp\" media=\"(prefers-color-scheme: dark)\"><img src=\"/assets/open_notes_website/images/app-phone-light-v02.webp\" width=\"780\" height=\"1688\" alt=\"The same notes on a phone\"></picture>",
+     "innerHTML": "<picture class=\"on-desktop\"><source srcset=\"/assets/open_notes_website/images/app-desktop-dark-v03.webp\" media=\"(prefers-color-scheme: dark)\"><img src=\"/assets/open_notes_website/images/app-desktop-light-v03.webp\" width=\"1920\" height=\"1110\" alt=\"open-notes on a computer: folders, a list of notes, and a travel note open beside them\"></picture><picture class=\"on-phone\"><source srcset=\"/assets/open_notes_website/images/app-phone-dark-v03.webp\" media=\"(prefers-color-scheme: dark)\"><img src=\"/assets/open_notes_website/images/app-phone-light-v03.webp\" width=\"780\" height=\"1688\" alt=\"The same notes on a phone\"></picture>",
      "mobileStyles": {},
      "tabletStyles": {},
      "blockName": "The app"
@@ -1404,7 +1404,7 @@
  "is_standard": 1,
  "is_template": 0,
  "meta_description": "A simple, private notes app for iPhone, iPad, Android and the web. Free and open source.",
- "modified": "2026-12-20 11:10:00.000000",
+ "modified": "2026-12-20 22:20:12.000000",
  "modified_by": "Administrator",
  "name": "open-notes",
  "owner": "Administrator",
@@ -1416,5 +1416,5 @@
  "published": 1,
  "route": "open-notes",
  "favicon": "/assets/open_notes_website/images/icon-192.png",
- "meta_image": "/assets/open_notes_website/images/share-v02.jpg"
+ "meta_image": "/assets/open_notes_website/images/share-v03.jpg"
 }
