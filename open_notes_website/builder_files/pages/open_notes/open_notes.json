@@ -1104,6 +1104,25 @@
         "margin": "0",
         "maxWidth": "680px"
        },
+       "blockId": "c41e7a05b8",
+       "classes": [],
+       "element": "p",
+       "mobileStyles": {
+        "fontSize": "17px"
+       },
+       "tabletStyles": {},
+       "children": [],
+       "innerHTML": "Writing is also how I look after my mind. When my head is full, I write it all down. The clutter lifts, my ideas grow stronger, and I can think clearly again. I want open-notes to feel like that: calm, even therapeutic."
+      },
+      {
+       "attributes": {},
+       "baseStyles": {
+        "color": "var(--on-muted)",
+        "fontSize": "19px",
+        "lineHeight": "1.6",
+        "margin": "0",
+        "maxWidth": "680px"
+       },
        "blockId": "05adf476cf",
        "classes": [],
        "element": "p",
@@ -1112,7 +1131,7 @@
        },
        "tabletStyles": {},
        "children": [],
-       "innerHTML": "There's a bigger reason too. A personal AI companion is only as useful as what it knows about you. open-notes is where that begins: everything you know, in one place that belongs to you."
+       "innerHTML": "And there's what comes next. A personal AI companion is only as useful as what it knows about you. open-notes is where that begins: everything you know, in one place that belongs to you."
       },
       {
        "attributes": {},
@@ -1385,7 +1404,7 @@
  "is_standard": 1,
  "is_template": 0,
  "meta_description": "A simple, private notes app for iPhone, iPad, Android and the web. Free and open source.",
- "modified": "2026-12-20 10:50:00.000000",
+ "modified": "2026-12-20 11:10:00.000000",
  "modified_by": "Administrator",
  "name": "open-notes",
  "owner": "Administrator",
