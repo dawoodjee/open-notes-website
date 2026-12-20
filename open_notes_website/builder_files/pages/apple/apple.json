@@ -13,7 +13,7 @@
  "is_standard": 1,
  "is_template": 0,
  "meta_description": "How to build open-notes and install it on your own iPhone or iPad with a Mac and a free Apple Account.",
- "modified": "2026-12-19 15:41:05.920289",
+ "modified": "2026-12-20 10:43:41.000000",
  "modified_by": "Administrator",
  "name": "apple",
  "owner": "Administrator",
@@ -648,7 +648,7 @@
        },
        "tabletStyles": {},
        "children": [],
-       "innerHTML": "The <a href=\"https://github.com/dawoodjee/open-notes/blob/main/docs/building.md\" rel=\"noopener\">full building guide</a> covers more, or <a href=\"mailto:adam.dawoodjee+notes@gmail.com\">email me</a>."
+       "innerHTML": "The <a href=\"https://github.com/dawoodjee/open-notes/blob/main/docs/building.md\" rel=\"noopener\">full building guide</a> covers more. Found a mistake in these steps? <a href=\"https://github.com/dawoodjee/open-notes/issues/new/choose\" rel=\"noopener\">Report it on GitHub</a>."
       }
      ],
      "blockName": "Stuck?"
@@ -684,7 +684,7 @@
        "mobileStyles": {},
        "tabletStyles": {},
        "children": [],
-       "innerHTML": "MIT licensed · Built in the open by Adam Dawoodjee · <a href=\"/privacy\">Privacy</a> · <a href=\"/terms\">Terms</a>"
+       "innerHTML": "Open source · Built with love by Adam Dawoodjee · <a href=\"/privacy\">Privacy</a> · <a href=\"/terms\">Terms</a>"
       }
      ],
      "blockName": "Footer"
