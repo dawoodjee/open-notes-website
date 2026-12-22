@@ -12,14 +12,14 @@
  "idx": 0,
  "is_standard": 1,
  "is_template": 0,
- "meta_description": "What the open-notes app and this website collect, in plain language.",
- "modified": "2026-12-20 22:20:12.000000",
+ "meta_description": "What the Notes app and this website collect, in plain language.",
+ "modified": "2026-12-22 08:02:41.000000",
  "modified_by": "Administrator",
  "name": "privacy",
  "owner": "Administrator",
  "page_data_script": "# The \"change your choice\" button only means something when analytics are set up.\ndata.analytics_on = bool(\n\tfrappe.db.get_single_value(\"Open Notes Website Settings\", \"ga_measurement_id\")\n\tor frappe.db.get_single_value(\"Open Notes Website Settings\", \"clarity_project_id\")\n)\n# Visibility conditions only test truthiness, so \"no analytics\" needs its own key.\ndata.analytics_off = not data.analytics_on\n",
  "page_name": "privacy",
- "page_title": "Privacy — open-notes",
+ "page_title": "Privacy — Notes",
  "preview": "/assets/builder/images/fallback.png",
  "project_folder": "open_notes_website",
  "published": 1,
@@ -79,7 +79,7 @@
        "mobileStyles": {},
        "tabletStyles": {},
        "children": [],
-       "innerHTML": "← open-notes"
+       "innerHTML": "← Notes"
       },
       {
        "attributes": {},
@@ -161,7 +161,7 @@
        },
        "tabletStyles": {},
        "children": [],
-       "innerHTML": "The short version: <strong>the open-notes app has no analytics and no tracking</strong>, and your notes are encrypted on your device before they go anywhere. <strong>This website does use analytics</strong>, as described below. I'm Adam Dawoodjee, and I run both.",
+       "innerHTML": "The short version: <strong>the Notes app has no analytics and no tracking</strong>, and your notes are encrypted on your device before they go anywhere. <strong>This website does use analytics</strong>, as described below. I'm Adam Dawoodjee, and I run both.",
        "visibilityCondition": {
         "comesFrom": "dataScript",
         "key": "analytics_on"
@@ -726,5 +726,5 @@
   }
  ],
  "favicon": "/assets/open_notes_website/images/icon-192.png",
- "meta_image": "/assets/open_notes_website/images/share-v03.jpg"
+ "meta_image": "/assets/open_notes_website/images/share-v033.jpg"
 }

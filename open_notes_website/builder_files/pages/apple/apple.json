@@ -12,14 +12,14 @@
  "idx": 0,
  "is_standard": 1,
  "is_template": 0,
- "meta_description": "How to build open-notes and install it on your own iPhone or iPad with a Mac and a free Apple Account.",
- "modified": "2026-12-20 22:20:12.000000",
+ "meta_description": "How to build Notes and install it on your own iPhone or iPad with a Mac and a free Apple Account.",
+ "modified": "2026-12-22 08:02:41.000000",
  "modified_by": "Administrator",
  "name": "apple",
  "owner": "Administrator",
  "page_data_script": "",
  "page_name": "apple",
- "page_title": "Build open-notes for iPhone and iPad",
+ "page_title": "Build Notes for iPhone and iPad",
  "preview": "/assets/builder/images/fallback.png",
  "project_folder": "open_notes_website",
  "published": 1,
@@ -79,7 +79,7 @@
        "mobileStyles": {},
        "tabletStyles": {},
        "children": [],
-       "innerHTML": "← open-notes"
+       "innerHTML": "← Notes"
       },
       {
        "attributes": {},
@@ -120,7 +120,7 @@
        },
        "tabletStyles": {},
        "children": [],
-       "innerHTML": "The App Store version is on its way. Until then, you can put open-notes on your own devices in five steps."
+       "innerHTML": "The App Store version is on its way. Until then, you can put Notes on your own devices in five steps."
       }
      ],
      "blockName": "Heading"
@@ -252,7 +252,7 @@
        },
        "tabletStyles": {},
        "children": [],
-       "innerHTML": "In Terminal:<pre>git clone https://github.com/dawoodjee/open-notes.git\ncd open-notes\nnpm install</pre>"
+       "innerHTML": "In Terminal:<pre>git clone https://github.com/dawoodjee/notes.git\ncd notes\nnpm install</pre>"
       }
      ],
      "blockName": "1. Get the code"
@@ -318,7 +318,7 @@
        },
        "tabletStyles": {},
        "children": [],
-       "innerHTML": "This uses the same service as the web and Android apps, so your notes sync with them:<pre>node -e 'const e=require(\"./eas.json\").build.live.env; for (const k in e) console.log(k+\"=\"+e[k])' > .env</pre>Running your own server? Put its addresses in <code>.env</code> instead. The <a href=\"https://github.com/dawoodjee/open-notes/blob/main/docs/self-hosting.md\" rel=\"noopener\">self-hosting guide</a> has the details."
+       "innerHTML": "This uses the same service as the web and Android apps, so your notes sync with them:<pre>node -e 'const e=require(\"./eas.json\").build.live.env; for (const k in e) console.log(k+\"=\"+e[k])' > .env</pre>Running your own server? Put its addresses in <code>.env</code> instead. The <a href=\"https://github.com/dawoodjee/notes/blob/main/docs/self-hosting.md\" rel=\"noopener\">self-hosting guide</a> has the details."
       }
      ],
      "blockName": "2. Choose where it syncs"
@@ -648,7 +648,7 @@
        },
        "tabletStyles": {},
        "children": [],
-       "innerHTML": "The <a href=\"https://github.com/dawoodjee/open-notes/blob/main/docs/building.md\" rel=\"noopener\">full building guide</a> covers more. Found a mistake in these steps? <a href=\"https://github.com/dawoodjee/open-notes/issues/new/choose\" rel=\"noopener\">Report it on GitHub</a>."
+       "innerHTML": "The <a href=\"https://github.com/dawoodjee/notes/blob/main/docs/building.md\" rel=\"noopener\">full building guide</a> covers more. Found a mistake in these steps? <a href=\"https://github.com/dawoodjee/notes/issues/new/choose\" rel=\"noopener\">Report it on GitHub</a>."
       }
      ],
      "blockName": "Stuck?"
@@ -693,5 +693,5 @@
   }
  ],
  "favicon": "/assets/open_notes_website/images/icon-192.png",
- "meta_image": "/assets/open_notes_website/images/share-v03.jpg"
+ "meta_image": "/assets/open_notes_website/images/share-v033.jpg"
 }
