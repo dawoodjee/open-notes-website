@@ -13,7 +13,7 @@
  "is_standard": 1,
  "is_template": 0,
  "meta_description": "Install Notes on your own iPhone or iPad with a Mac and a free Apple Account.",
- "modified": "2026-12-22 23:25:30.000000",
+ "modified": "2026-12-23 00:02:57.000000",
  "modified_by": "Administrator",
  "name": "apple",
  "owner": "Administrator",
@@ -186,7 +186,7 @@
        },
        "tabletStyles": {},
        "children": [],
-       "innerHTML": "Install it from the Mac App Store and open it once. In its settings, add your <strong>Apple Account</strong>. A free one works."
+       "innerHTML": "Install it from the Mac App Store and open it once. In the menu bar, choose <strong>Xcode → Settings → Apple Accounts</strong>, then add your Apple Account and sign in. A free one works."
       }
      ],
      "blockName": "What you need"
