@@ -616,7 +616,7 @@
            "children": [],
            "classes": [],
            "element": "p",
-           "innerHTML": "Confidently start writing, no setup, no sign-in required. Set up sync and connect AI and external apps when you want.",
+           "innerHTML": "Just start writing. No setup, no sign-in. Add sync, AI and connected apps when you need them.",
            "mobileStyles": {},
            "tabletStyles": {}
           }
@@ -901,7 +901,7 @@
          },
          "tabletStyles": {},
          "children": [],
-         "innerHTML": "<span class=\"on-lead\">When my thoughts are loud and unclear, I write it all down. The fog lifts, and the clarity is energizing.</span>"
+         "innerHTML": "<span class=\"on-lead\">When my thoughts are loud and I'm unsure what to focus on, I write down everything worth remembering. This frees my mind to think clearly.</span>"
         },
         {
          "attributes": {},
@@ -920,7 +920,7 @@
          },
          "tabletStyles": {},
          "children": [],
-         "innerHTML": "I wanted one notes app for every device, one I could trust with my private thoughts. I love Apple Notes, but it's restricted to Apple devices. So I built this."
+         "innerHTML": "I wanted a distraction-free notes app for whichever device was in my hands. I love Apple Notes, but it's made for Apple devices. So I built this."
         },
         {
          "attributes": {},
@@ -939,7 +939,7 @@
          },
          "tabletStyles": {},
          "children": [],
-         "innerHTML": "Next comes a personal AI companion. It will only be as useful as what it knows about you, and that begins here, in a place that belongs to you."
+         "innerHTML": "Next comes a personal AI, connected to your notes. The more you write, the better it can bring back the right thought at the right moment. Notes is its memory."
         },
         {
          "attributes": {},
@@ -1190,7 +1190,7 @@
  "is_standard": 1,
  "is_template": 0,
  "meta_description": "A minimal, private notes app for iPhone, iPad, Android and the web. Open source, free forever.",
- "modified": "2026-12-22 16:10:45.000000",
+ "modified": "2026-12-22 22:03:32.000000",
  "modified_by": "Administrator",
  "name": "open-notes",
  "owner": "Administrator",
