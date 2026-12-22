@@ -1,7 +1,7 @@
 app_name = "open_notes_website"
 app_title = "Open Notes Website"
 app_publisher = "Adam Dawoodjee"
-app_description = "Marketing site for open-notes, a local-first end-to-end encrypted notes app"
+app_description = "Marketing site for Notes, a local-first end-to-end encrypted notes app"
 app_email = "adam.dawoodjee@gmail.com"
 app_license = "mit"
 

@@ -46,7 +46,7 @@
        "children": [],
        "classes": [],
        "element": "p",
-       "innerHTML": "open-notes <span class=\"on-beta\">Beta</span> · free and open source",
+       "innerHTML": "Notes <span class=\"on-beta\">Beta</span> · open source, free forever",
        "mobileStyles": {},
        "tabletStyles": {}
       },
@@ -64,7 +64,7 @@
        "children": [],
        "classes": [],
        "element": "h1",
-       "innerHTML": "Notes that stay yours.",
+       "innerHTML": "A refined notes experience for the AI age.",
        "mobileStyles": {
         "fontSize": "42px"
        },
@@ -85,7 +85,7 @@
        "children": [],
        "classes": [],
        "element": "p",
-       "innerHTML": "As simple as Apple Notes. On every device you use. Private enough for your secrets.",
+       "innerHTML": "As minimal as Apple Notes. On every device you use. Private enough for your secrets.",
        "mobileStyles": {
         "fontSize": "17px"
        },
@@ -474,7 +474,7 @@
       "on-shot"
      ],
      "element": "div",
-     "innerHTML": "<picture class=\"on-desktop\"><source srcset=\"/assets/open_notes_website/images/app-desktop-dark-v033.webp\" media=\"(prefers-color-scheme: dark)\"><img src=\"/assets/open_notes_website/images/app-desktop-light-v033.webp\" width=\"1920\" height=\"1110\" alt=\"open-notes on a computer: folders, a list of notes, and a travel note open beside them\"></picture><picture class=\"on-phone\"><source srcset=\"/assets/open_notes_website/images/app-phone-dark-v033.webp\" media=\"(prefers-color-scheme: dark)\"><img src=\"/assets/open_notes_website/images/app-phone-light-v033.webp\" width=\"780\" height=\"1688\" alt=\"A packing list on a phone, with two of its four circles ticked\"></picture>",
+     "innerHTML": "<picture class=\"on-desktop\"><source srcset=\"/assets/open_notes_website/images/app-desktop-dark-v033.webp\" media=\"(prefers-color-scheme: dark)\"><img src=\"/assets/open_notes_website/images/app-desktop-light-v033.webp\" width=\"1920\" height=\"1110\" alt=\"Notes on a computer: folders, a list of notes, and a travel note open beside them\"></picture><picture class=\"on-phone\"><source srcset=\"/assets/open_notes_website/images/app-phone-dark-v033.webp\" media=\"(prefers-color-scheme: dark)\"><img src=\"/assets/open_notes_website/images/app-phone-light-v033.webp\" width=\"780\" height=\"1688\" alt=\"A packing list on a phone, with two of its four circles ticked\"></picture>",
      "mobileStyles": {},
      "tabletStyles": {},
      "blockName": "The app"
@@ -554,7 +554,7 @@
            "children": [],
            "classes": [],
            "element": "h3",
-           "innerHTML": "Simple, like Apple Notes",
+           "innerHTML": "Minimal, like Apple Notes",
            "mobileStyles": {},
            "tabletStyles": {}
           },
@@ -1091,7 +1091,7 @@
        },
        "tabletStyles": {},
        "children": [],
-       "innerHTML": "Writing is also how I look after my mind. When my head is full, I write it all down. The clutter lifts, my ideas grow stronger, and I can think clearly again. I want open-notes to feel like that: calm, even therapeutic."
+       "innerHTML": "Writing is also how I look after my mind. When my head is full, I write it all down. The clutter lifts, my ideas grow stronger, and I can think clearly again. I want Notes to feel like that: calm, even therapeutic."
       },
       {
        "attributes": {},
@@ -1110,7 +1110,7 @@
        },
        "tabletStyles": {},
        "children": [],
-       "innerHTML": "And there's what comes next. A personal AI companion is only as useful as what it knows about you. open-notes is where that begins: everything you know, in one place that belongs to you."
+       "innerHTML": "And there's what comes next. A personal AI companion is only as useful as what it knows about you. Notes is where that begins: everything you know, in one place that belongs to you."
       },
       {
        "attributes": {},
@@ -1207,7 +1207,7 @@
        },
        "tabletStyles": {},
        "children": [],
-       "innerHTML": "open-notes is beautiful because it's generously built with love, and it's open to everyone. See how it's made, help make it better, or just say hello."
+       "innerHTML": "Notes is beautiful because it's generously built with love, and it's open to everyone. See how it's made, help make it better, or just say hello."
       },
       {
        "attributes": {},
@@ -1221,7 +1221,7 @@
        "children": [
         {
          "attributes": {
-          "href": "https://github.com/dawoodjee/open-notes",
+          "href": "https://github.com/dawoodjee/notes",
           "rel": "noopener",
           "target": "_blank"
          },
@@ -1253,7 +1253,7 @@
         },
         {
          "attributes": {
-          "href": "https://github.com/dawoodjee/open-notes/blob/main/CONTRIBUTING.md",
+          "href": "https://github.com/dawoodjee/notes/blob/main/CONTRIBUTING.md",
           "rel": "noopener",
           "target": "_blank"
          },
@@ -1378,18 +1378,18 @@
  "doctype": "Builder Page",
  "draft_blocks": null,
  "dynamic_route": 0,
- "head_html": "<style>\nhtml:root { font-family: -apple-system, BlinkMacSystemFont, \"SF Pro Text\", \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif; }\nhtml, body { margin: 0; background: var(--on-bg); }\na:focus-visible { outline: 2px solid var(--on-accent); outline-offset: 3px; }\n@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }\nfooter a, .on-legal a:not(.on-choices) { color: inherit; text-decoration: underline; text-underline-offset: 2px; }\n.on-legal ul { margin: 0; padding-left: 1.25em; }\n.on-legal li + li { margin-top: 10px; }\n.on-legal strong { color: var(--on-text); font-weight: 600; }\n.on-choices { display: inline-flex; align-items: center; min-height: 44px; padding: 0 22px; border-radius: 980px; border: 1px solid var(--on-border); color: var(--on-text); text-decoration: none; font-weight: 600; }\n.on-beta { display: inline-block; margin: 0 2px; padding: 2px 10px; border-radius: 980px; background: var(--on-accent); color: var(--on-on-accent); font-size: 13px; font-weight: 600; letter-spacing: 0; }\n.on-shot > * { position: relative; }\n.on-shot { position: relative; line-height: 0; }\n.on-shot img { display: block; width: 100%; height: auto; border: 1px solid var(--on-border); box-sizing: border-box; }\n.on-desktop img { border-radius: 16px; }\n.on-phone { position: absolute; right: 44px; bottom: -36px; width: 22%; }\n.on-phone img { border-radius: 26px; box-shadow: 0 18px 50px rgba(0, 0, 0, 0.35); }\n@media (max-width: 640px) { .on-desktop { display: none; } .on-shot .on-phone { display: block; position: static; width: 74%; max-width: 300px; margin: 0 auto; } }\n</style>\n{% include \"open_notes_website/templates/includes/on_analytics.html\" %}",
+ "head_html": "<style>\nhtml:root { font-family: -apple-system, BlinkMacSystemFont, \"SF Pro Text\", \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif; }\nhtml, body { margin: 0; background: var(--on-bg); }\na:focus-visible { outline: 2px solid var(--on-accent); outline-offset: 3px; }\n@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }\nfooter a, .on-legal a:not(.on-choices) { color: inherit; text-decoration: underline; text-underline-offset: 2px; }\n.on-legal ul { margin: 0; padding-left: 1.25em; }\n.on-legal li + li { margin-top: 10px; }\n.on-legal strong { color: var(--on-text); font-weight: 600; }\n.on-choices { display: inline-flex; align-items: center; min-height: 44px; padding: 0 22px; border-radius: 980px; border: 1px solid var(--on-border); color: var(--on-text); text-decoration: none; font-weight: 600; }\nsection div { text-wrap: pretty; }\n.on-beta { display: inline-block; margin: 0 2px; padding: 2px 10px; border-radius: 980px; background: var(--on-accent); color: var(--on-on-accent); font-size: 13px; font-weight: 600; letter-spacing: 0; }\n.on-shot > * { position: relative; }\n.on-shot { position: relative; line-height: 0; }\n.on-shot img { display: block; width: 100%; height: auto; border: 1px solid var(--on-border); box-sizing: border-box; }\n.on-desktop img { border-radius: 16px; }\n.on-phone { position: absolute; right: 44px; bottom: -36px; width: 22%; }\n.on-phone img { border-radius: 26px; box-shadow: 0 18px 50px rgba(0, 0, 0, 0.35); }\n@media (max-width: 640px) { .on-desktop { display: none; } .on-shot .on-phone { display: block; position: static; width: 74%; max-width: 300px; margin: 0 auto; } }\n</style>\n{% include \"open_notes_website/templates/includes/on_analytics.html\" %}",
  "idx": 0,
  "is_standard": 1,
  "is_template": 0,
- "meta_description": "A simple, private notes app for iPhone, iPad, Android and the web. Free and open source.",
- "modified": "2026-12-22 07:39:08.000000",
+ "meta_description": "A minimal, private notes app for iPhone, iPad, Android and the web. Open source, free forever.",
+ "modified": "2026-12-22 08:06:12.000000",
  "modified_by": "Administrator",
  "name": "open-notes",
  "owner": "Administrator",
  "page_data_script": "# Links that appear only once their URL is set in Open Notes Website Settings.\ndata.web_url = frappe.db.get_single_value(\"Open Notes Website Settings\", \"web_app_url\") or \"\"\ndata.android_url = frappe.db.get_single_value(\"Open Notes Website Settings\", \"android_download_url\") or \"\"\n# Visibility conditions only test truthiness, so \"not set yet\" needs its own key.\ndata.web_pending = not data.web_url\ndata.android_pending = not data.android_url\n",
  "page_name": "open-notes",
- "page_title": "open-notes — notes that stay yours",
+ "page_title": "Notes — a refined notes experience for the AI age",
  "preview": "/assets/builder/images/fallback.png",
  "project_folder": "open_notes_website",
  "published": 1,

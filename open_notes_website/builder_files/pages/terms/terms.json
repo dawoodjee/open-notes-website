@@ -12,14 +12,14 @@
  "idx": 0,
  "is_standard": 1,
  "is_template": 0,
- "meta_description": "The terms for the open-notes sync service and this website.",
- "modified": "2026-12-22 07:39:08.000000",
+ "meta_description": "The terms for the Notes sync service and this website.",
+ "modified": "2026-12-22 08:02:41.000000",
  "modified_by": "Administrator",
  "name": "terms",
  "owner": "Administrator",
  "page_data_script": "",
  "page_name": "terms",
- "page_title": "Terms — open-notes",
+ "page_title": "Terms — Notes",
  "preview": "/assets/builder/images/fallback.png",
  "project_folder": "open_notes_website",
  "published": 1,
@@ -79,7 +79,7 @@
        "mobileStyles": {},
        "tabletStyles": {},
        "children": [],
-       "innerHTML": "← open-notes"
+       "innerHTML": "← Notes"
       },
       {
        "attributes": {},
@@ -161,7 +161,7 @@
        },
        "tabletStyles": {},
        "children": [],
-       "innerHTML": "open-notes is free, open-source software. These terms cover the sync service I run and this website. The code itself is covered by its <a href=\"https://github.com/dawoodjee/open-notes/blob/main/LICENSE\" rel=\"noopener\">MIT licence</a>."
+       "innerHTML": "Notes is free, open-source software. These terms cover the sync service I run and this website. The code itself is covered by its <a href=\"https://github.com/dawoodjee/notes/blob/main/LICENSE\" rel=\"noopener\">MIT licence</a>."
       }
      ],
      "blockName": "Intro"
@@ -491,7 +491,7 @@
        },
        "tabletStyles": {},
        "children": [],
-       "innerHTML": "To the extent the law allows, I'm not liable for lost data or any other loss from using open-notes. You pay nothing for it, so there is nothing to refund."
+       "innerHTML": "To the extent the law allows, I'm not liable for lost data or any other loss from using Notes. You pay nothing for it, so there is nothing to refund."
       }
      ],
      "blockName": "Liability"

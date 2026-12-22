@@ -1,6 +1,6 @@
 ### Open Notes Website
 
-The website for [open-notes](https://github.com/dawoodjee/open-notes): a
+The website for [Notes](https://github.com/dawoodjee/notes): a
 local-first, end-to-end encrypted notes app. Four pages (`/open-notes`,
 `/apple`, `/privacy`, `/terms`), built in [Frappe Builder](https://github.com/frappe/builder)
 and shipped with this app.
@@ -41,7 +41,7 @@ page never ships a dead link, and the cards in the hero change with
 them:
 
 - **Web App URL**: wherever the hosted web app lives (e.g. `https://web.notes.casa`).
-- **Android Download URL**: `https://github.com/dawoodjee/open-notes/releases/latest`
+- **Android Download URL**: `https://github.com/dawoodjee/notes/releases/latest`
   once a release with the APK attached exists.
 - **Google Analytics Measurement ID** and **Microsoft Clarity Project ID**:
   website analytics. Both empty (the default) means no analytics script, no

@@ -21,7 +21,7 @@
    "options": "URL"
   },
   {
-   "description": "Set to https://github.com/dawoodjee/open-notes/releases/latest once a release with the APK exists. Leave empty and the site shows no Android link.",
+   "description": "Set to https://github.com/dawoodjee/notes/releases/latest once a release with the APK exists. Leave empty and the site shows no Android link.",
    "fieldname": "android_download_url",
    "fieldtype": "Data",
    "label": "Android Download URL",

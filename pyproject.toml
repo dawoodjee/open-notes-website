@@ -3,7 +3,7 @@ name = "open_notes_website"
 authors = [
     { name = "Adam Dawoodjee", email = "adam.dawoodjee@gmail.com"}
 ]
-description = "Marketing site for open-notes, a local-first end-to-end encrypted notes app"
+description = "Marketing site for Notes, a local-first end-to-end encrypted notes app"
 requires-python = ">=3.14"
 readme = "README.md"
 dynamic = ["version"]
