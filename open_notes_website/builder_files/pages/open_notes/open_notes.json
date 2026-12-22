@@ -36,6 +36,20 @@
       {
        "attributes": {},
        "baseStyles": {
+        "marginBottom": "12px"
+       },
+       "blockId": "5a11e0c0de",
+       "blockName": "Smile",
+       "children": [],
+       "classes": [],
+       "element": "div",
+       "innerHTML": "<picture class=\"on-smile\"><source srcset=\"/assets/open_notes_website/images/smile-dark.webp\" media=\"(prefers-color-scheme: dark)\"><img src=\"/assets/open_notes_website/images/smile-light.webp\" width=\"480\" height=\"107\" alt=\"Notes\"></picture>",
+       "mobileStyles": {},
+       "tabletStyles": {}
+      },
+      {
+       "attributes": {},
+       "baseStyles": {
         "color": "var(--on-muted)",
         "fontSize": "15px",
         "fontWeight": "500",
@@ -85,7 +99,7 @@
        "children": [],
        "classes": [],
        "element": "p",
-       "innerHTML": "As minimal as Apple Notes. On every device you use. Private enough for your secrets.",
+       "innerHTML": "Minimal, private, and on every device you use.",
        "mobileStyles": {
         "fontSize": "17px"
        },
@@ -118,6 +132,18 @@
          "children": [
           {
            "attributes": {},
+           "baseStyles": {},
+           "blockId": "7d95781c0n",
+           "blockName": "Icon",
+           "children": [],
+           "classes": [],
+           "element": "div",
+           "innerHTML": "<span class=\"on-icon\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20\"/><path d=\"M2 12h20\"/></svg></span>",
+           "mobileStyles": {},
+           "tabletStyles": {}
+          },
+          {
+           "attributes": {},
            "baseStyles": {
             "color": "var(--on-text)",
             "fontSize": "21px",
@@ -130,28 +156,10 @@
            "classes": [],
            "element": "h2",
            "innerHTML": "Web",
-           "mobileStyles": {},
-           "tabletStyles": {}
-          },
-          {
-           "attributes": {},
-           "baseStyles": {
-            "color": "var(--on-muted)",
-            "fontSize": "17px",
-            "lineHeight": "1.55",
-            "margin": "0"
+           "mobileStyles": {
+            "fontSize": "17px"
            },
-           "blockId": "9e6e7eb845",
-           "children": [],
-           "classes": [],
-           "element": "p",
-           "innerHTML": "Nothing to install. Just open it and write.",
-           "mobileStyles": {},
-           "tabletStyles": {},
-           "visibilityCondition": {
-            "comesFrom": "dataScript",
-            "key": "web_url"
-           }
+           "tabletStyles": {}
           },
           {
            "attributes": {},
@@ -177,7 +185,8 @@
            "attributes": {
             "href": "#",
             "rel": "noopener",
-            "target": "_blank"
+            "target": "_blank",
+            "aria-label": "Open the web app"
            },
            "baseStyles": {
             "alignItems": "center",
@@ -203,8 +212,15 @@
            "children": [],
            "classes": [],
            "element": "a",
-           "innerHTML": "Open the web app",
-           "mobileStyles": {},
+           "innerHTML": "Open",
+           "mobileStyles": {
+            "marginLeft": "auto",
+            "marginTop": "0",
+            "alignSelf": "center",
+            "padding": "10px 16px",
+            "fontSize": "15px",
+            "whiteSpace": "nowrap"
+           },
            "tabletStyles": {},
            "visibilityCondition": {
             "comesFrom": "dataScript",
@@ -223,7 +239,10 @@
          "classes": [],
          "element": "div",
          "mobileStyles": {
-          "padding": "22px"
+          "flexDirection": "row",
+          "alignItems": "center",
+          "gap": "12px",
+          "padding": "14px 16px"
          },
          "tabletStyles": {},
          "blockName": "Web"
@@ -244,6 +263,18 @@
          "children": [
           {
            "attributes": {},
+           "baseStyles": {},
+           "blockId": "d2a3911c0n",
+           "blockName": "Icon",
+           "children": [],
+           "classes": [],
+           "element": "div",
+           "innerHTML": "<span class=\"on-icon\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect width=\"14\" height=\"20\" x=\"2\" y=\"2\" rx=\"2\" ry=\"2\"/><path d=\"M9 18h.01\"/></svg></span>",
+           "mobileStyles": {},
+           "tabletStyles": {}
+          },
+          {
+           "attributes": {},
            "baseStyles": {
             "color": "var(--on-text)",
             "fontSize": "21px",
@@ -256,28 +287,10 @@
            "classes": [],
            "element": "h2",
            "innerHTML": "Android",
-           "mobileStyles": {},
-           "tabletStyles": {}
-          },
-          {
-           "attributes": {},
-           "baseStyles": {
-            "color": "var(--on-muted)",
-            "fontSize": "17px",
-            "lineHeight": "1.55",
-            "margin": "0"
+           "mobileStyles": {
+            "fontSize": "17px"
            },
-           "blockId": "05798478bc",
-           "children": [],
-           "classes": [],
-           "element": "p",
-           "innerHTML": "Download it, tap it, start writing.",
-           "mobileStyles": {},
-           "tabletStyles": {},
-           "visibilityCondition": {
-            "comesFrom": "dataScript",
-            "key": "android_url"
-           }
+           "tabletStyles": {}
           },
           {
            "attributes": {},
@@ -303,7 +316,8 @@
            "attributes": {
             "href": "#",
             "rel": "noopener",
-            "target": "_blank"
+            "target": "_blank",
+            "aria-label": "Download for Android"
            },
            "baseStyles": {
             "alignItems": "center",
@@ -329,8 +343,15 @@
            "children": [],
            "classes": [],
            "element": "a",
-           "innerHTML": "Download for Android",
-           "mobileStyles": {},
+           "innerHTML": "Download",
+           "mobileStyles": {
+            "marginLeft": "auto",
+            "marginTop": "0",
+            "alignSelf": "center",
+            "padding": "10px 16px",
+            "fontSize": "15px",
+            "whiteSpace": "nowrap"
+           },
            "tabletStyles": {},
            "visibilityCondition": {
             "comesFrom": "dataScript",
@@ -349,7 +370,10 @@
          "classes": [],
          "element": "div",
          "mobileStyles": {
-          "padding": "22px"
+          "flexDirection": "row",
+          "alignItems": "center",
+          "gap": "12px",
+          "padding": "14px 16px"
          },
          "tabletStyles": {},
          "blockName": "Android"
@@ -370,6 +394,18 @@
          "children": [
           {
            "attributes": {},
+           "baseStyles": {},
+           "blockId": "b4db211c0n",
+           "blockName": "Icon",
+           "children": [],
+           "classes": [],
+           "element": "div",
+           "innerHTML": "<span class=\"on-icon\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect width=\"10\" height=\"14\" x=\"3\" y=\"8\" rx=\"2\"/><path d=\"M5 4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2h-2.4\"/><path d=\"M8 18h.01\"/></svg></span>",
+           "mobileStyles": {},
+           "tabletStyles": {}
+          },
+          {
+           "attributes": {},
            "baseStyles": {
             "color": "var(--on-text)",
             "fontSize": "21px",
@@ -382,28 +418,15 @@
            "classes": [],
            "element": "h2",
            "innerHTML": "iPhone and iPad",
-           "mobileStyles": {},
-           "tabletStyles": {}
-          },
-          {
-           "attributes": {},
-           "baseStyles": {
-            "color": "var(--on-muted)",
-            "fontSize": "17px",
-            "lineHeight": "1.55",
-            "margin": "0"
+           "mobileStyles": {
+            "fontSize": "17px"
            },
-           "blockId": "71a349e5f4",
-           "children": [],
-           "classes": [],
-           "element": "p",
-           "innerHTML": "Coming to the App Store. Got a Mac? You can have it today.",
-           "mobileStyles": {},
            "tabletStyles": {}
           },
           {
            "attributes": {
-            "href": "/apple"
+            "href": "/apple",
+            "aria-label": "Show me how to install on iPhone and iPad"
            },
            "baseStyles": {
             "alignItems": "center",
@@ -430,14 +453,24 @@
            "classes": [],
            "element": "a",
            "innerHTML": "Show me how",
-           "mobileStyles": {},
+           "mobileStyles": {
+            "marginLeft": "auto",
+            "marginTop": "0",
+            "alignSelf": "center",
+            "padding": "10px 16px",
+            "fontSize": "15px",
+            "whiteSpace": "nowrap"
+           },
            "tabletStyles": {}
           }
          ],
          "classes": [],
          "element": "div",
          "mobileStyles": {
-          "padding": "22px"
+          "flexDirection": "row",
+          "alignItems": "center",
+          "gap": "12px",
+          "padding": "14px 16px"
          },
          "tabletStyles": {},
          "blockName": "iPhone and iPad"
@@ -446,7 +479,9 @@
        "classes": [],
        "element": "div",
        "mobileStyles": {
-        "gridTemplateColumns": "1fr"
+        "gridTemplateColumns": "1fr",
+        "gap": "10px",
+        "marginTop": "20px"
        },
        "tabletStyles": {
         "gridTemplateColumns": "1fr"
@@ -1193,25 +1228,6 @@
       {
        "attributes": {},
        "baseStyles": {
-        "color": "var(--on-muted)",
-        "fontSize": "19px",
-        "lineHeight": "1.6",
-        "margin": "0",
-        "maxWidth": "680px"
-       },
-       "blockId": "e743dcd1b1",
-       "classes": [],
-       "element": "p",
-       "mobileStyles": {
-        "fontSize": "17px"
-       },
-       "tabletStyles": {},
-       "children": [],
-       "innerHTML": "Notes is beautiful because it's generously built with love, and it's open to everyone. See how it's made, help make it better, or just say hello."
-      },
-      {
-       "attributes": {},
-       "baseStyles": {
         "display": "flex",
         "flexWrap": "wrap",
         "gap": "12px",
@@ -1247,7 +1263,7 @@
          "children": [],
          "classes": [],
          "element": "a",
-         "innerHTML": "See how it's made",
+         "innerHTML": "<span class=\"on-btn-icon\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m18 16 4-4-4-4\"/><path d=\"m6 8-4 4 4 4\"/><path d=\"m14.5 4-5 16\"/></svg></span>See how it's made",
          "mobileStyles": {},
          "tabletStyles": {}
         },
@@ -1279,7 +1295,7 @@
          "children": [],
          "classes": [],
          "element": "a",
-         "innerHTML": "Help make it better",
+         "innerHTML": "<span class=\"on-btn-icon\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z\"/></svg></span>Help make it better",
          "mobileStyles": {},
          "tabletStyles": {}
         },
@@ -1309,7 +1325,7 @@
          "children": [],
          "classes": [],
          "element": "a",
-         "innerHTML": "Say hello",
+         "innerHTML": "<span class=\"on-btn-icon\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect width=\"20\" height=\"16\" x=\"2\" y=\"4\" rx=\"2\"/><path d=\"m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7\"/></svg></span>Say hello",
          "mobileStyles": {},
          "tabletStyles": {}
         }
@@ -1378,12 +1394,12 @@
  "doctype": "Builder Page",
  "draft_blocks": null,
  "dynamic_route": 0,
- "head_html": "<style>\nhtml:root { font-family: -apple-system, BlinkMacSystemFont, \"SF Pro Text\", \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif; }\nhtml, body { margin: 0; background: var(--on-bg); }\na:focus-visible { outline: 2px solid var(--on-accent); outline-offset: 3px; }\n@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }\nfooter a, .on-legal a:not(.on-choices) { color: inherit; text-decoration: underline; text-underline-offset: 2px; }\n.on-legal ul { margin: 0; padding-left: 1.25em; }\n.on-legal li + li { margin-top: 10px; }\n.on-legal strong { color: var(--on-text); font-weight: 600; }\n.on-choices { display: inline-flex; align-items: center; min-height: 44px; padding: 0 22px; border-radius: 980px; border: 1px solid var(--on-border); color: var(--on-text); text-decoration: none; font-weight: 600; }\nsection div { text-wrap: pretty; }\nh1 { text-wrap: balance; }\n.on-beta { display: inline-block; margin: 0 2px; padding: 2px 10px; border-radius: 980px; background: var(--on-accent); color: var(--on-on-accent); font-size: 13px; font-weight: 600; letter-spacing: 0; }\n.on-shot > * { position: relative; }\n.on-shot { position: relative; line-height: 0; }\n.on-shot img { display: block; width: 100%; height: auto; border: 1px solid var(--on-border); box-sizing: border-box; }\n.on-desktop img { border-radius: 16px; }\n.on-phone { position: absolute; right: 44px; bottom: -36px; width: 22%; }\n.on-phone img { border-radius: 26px; box-shadow: 0 18px 50px rgba(0, 0, 0, 0.35); }\n@media (max-width: 640px) { .on-desktop { display: none; } .on-shot .on-phone { display: block; position: static; width: 74%; max-width: 300px; margin: 0 auto; } }\n</style>\n{% include \"open_notes_website/templates/includes/on_analytics.html\" %}",
+ "head_html": "<style>\nhtml:root { font-family: -apple-system, BlinkMacSystemFont, \"SF Pro Text\", \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif; }\nhtml, body { margin: 0; background: var(--on-bg); }\na:focus-visible { outline: 2px solid var(--on-accent); outline-offset: 3px; }\n@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }\nfooter a, .on-legal a:not(.on-choices) { color: inherit; text-decoration: underline; text-underline-offset: 2px; }\n.on-legal ul { margin: 0; padding-left: 1.25em; }\n.on-legal li + li { margin-top: 10px; }\n.on-legal strong { color: var(--on-text); font-weight: 600; }\n.on-choices { display: inline-flex; align-items: center; min-height: 44px; padding: 0 22px; border-radius: 980px; border: 1px solid var(--on-border); color: var(--on-text); text-decoration: none; font-weight: 600; }\nsection div { text-wrap: pretty; }\nh1 { text-wrap: balance; }\n.on-beta { display: inline-block; margin: 0 2px; padding: 2px 10px; border-radius: 980px; background: var(--on-accent); color: var(--on-on-accent); font-size: 13px; font-weight: 600; letter-spacing: 0; }\n.on-smile img { display: block; width: 96px; height: auto; }\n.on-icon svg { display: block; width: 32px; height: 32px; color: var(--on-text); }\n@media (max-width: 640px) { .on-icon svg { width: 26px; height: 26px; } }\n.on-btn-icon { display: inline-flex; margin-right: 10px; }\n.on-btn-icon svg { width: 18px; height: 18px; }\n.on-shot > * { position: relative; }\n.on-shot { position: relative; line-height: 0; }\n.on-shot img { display: block; width: 100%; height: auto; border: 1px solid var(--on-border); box-sizing: border-box; }\n.on-desktop img { border-radius: 16px; }\n.on-phone { position: absolute; right: 44px; bottom: -36px; width: 22%; }\n.on-phone img { border-radius: 26px; box-shadow: 0 18px 50px rgba(0, 0, 0, 0.35); }\n@media (max-width: 640px) { .on-desktop { display: none; } .on-shot .on-phone { display: block; position: static; width: 74%; max-width: 300px; margin: 0 auto; } }\n</style>\n{% include \"open_notes_website/templates/includes/on_analytics.html\" %}",
  "idx": 0,
  "is_standard": 1,
  "is_template": 0,
  "meta_description": "A minimal, private notes app for iPhone, iPad, Android and the web. Open source, free forever.",
- "modified": "2026-12-22 08:14:42.000000",
+ "modified": "2026-12-22 10:53:55.000000",
  "modified_by": "Administrator",
  "name": "open-notes",
  "owner": "Administrator",
