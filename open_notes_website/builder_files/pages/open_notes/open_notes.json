@@ -920,7 +920,7 @@
          },
          "tabletStyles": {},
          "children": [],
-         "innerHTML": "I wanted one notes app for every device, one I could trust with my private thoughts. Apple Notes is my favorite app, but it's restricted to Apple devices. So I built this."
+         "innerHTML": "I wanted one notes app for every device, one I could trust with my private thoughts. I love Apple Notes, but it's restricted to Apple devices. So I built this."
         },
         {
          "attributes": {},
@@ -1190,7 +1190,7 @@
  "is_standard": 1,
  "is_template": 0,
  "meta_description": "A minimal, private notes app for iPhone, iPad, Android and the web. Open source, free forever.",
- "modified": "2026-12-22 16:08:15.000000",
+ "modified": "2026-12-22 16:10:45.000000",
  "modified_by": "Administrator",
  "name": "open-notes",
  "owner": "Administrator",
