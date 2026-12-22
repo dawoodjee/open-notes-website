@@ -857,100 +857,124 @@
       {
        "attributes": {},
        "baseStyles": {
-        "color": "var(--on-text)",
-        "fontSize": "40px",
-        "fontWeight": "700",
-        "letterSpacing": "-0.01em",
-        "lineHeight": "1.15",
-        "margin": "0"
+        "alignItems": "flex-start",
+        "background": "var(--on-card)",
+        "border": "1px solid var(--on-border)",
+        "borderRadius": "24px",
+        "boxShadow": "var(--on-lift)",
+        "boxSizing": "border-box",
+        "display": "flex",
+        "flexDirection": "column",
+        "gap": "20px",
+        "padding": "56px",
+        "width": "100%"
        },
-       "blockId": "862ec30b42",
+       "blockId": "1e77e2ca2d",
+       "blockName": "Letter",
        "classes": [],
-       "element": "h2",
+       "element": "div",
        "mobileStyles": {
-        "fontSize": "28px"
-       },
-       "tabletStyles": {
-        "fontSize": "34px"
-       },
-       "children": [],
-       "innerHTML": "Why I built it"
-      },
-      {
-       "attributes": {},
-       "baseStyles": {
-        "color": "var(--on-muted)",
-        "fontSize": "19px",
-        "lineHeight": "1.6",
-        "margin": "0",
-        "maxWidth": "680px"
-       },
-       "blockId": "9380625756",
-       "classes": [],
-       "element": "p",
-       "mobileStyles": {
-        "fontSize": "17px"
+        "padding": "32px 24px",
+        "borderRadius": "22px",
+        "gap": "18px"
        },
        "tabletStyles": {},
-       "children": [],
-       "innerHTML": "I wanted one notes app I could use on any device and trust with my secrets. Apple Notes is great, and its simple beauty is what I modelled this on, but it isn't cross-platform."
-      },
-      {
-       "attributes": {},
-       "baseStyles": {
-        "color": "var(--on-muted)",
-        "fontSize": "19px",
-        "lineHeight": "1.6",
-        "margin": "0",
-        "maxWidth": "680px"
-       },
-       "blockId": "c41e7a05b8",
-       "classes": [],
-       "element": "p",
-       "mobileStyles": {
-        "fontSize": "17px"
-       },
-       "tabletStyles": {},
-       "children": [],
-       "innerHTML": "Writing is also how I look after my mind. When my head is full, I write it all down. The clutter lifts, my ideas grow stronger, and I can think clearly again. I want Notes to feel like that: calm, even therapeutic."
-      },
-      {
-       "attributes": {},
-       "baseStyles": {
-        "color": "var(--on-muted)",
-        "fontSize": "19px",
-        "lineHeight": "1.6",
-        "margin": "0",
-        "maxWidth": "680px"
-       },
-       "blockId": "05adf476cf",
-       "classes": [],
-       "element": "p",
-       "mobileStyles": {
-        "fontSize": "17px"
-       },
-       "tabletStyles": {},
-       "children": [],
-       "innerHTML": "And there's what comes next. A personal AI companion is only as useful as what it knows about you. Notes is where that begins: everything you know, in one place that belongs to you."
-      },
-      {
-       "attributes": {},
-       "baseStyles": {
-        "color": "var(--on-text)",
-        "fontSize": "19px",
-        "lineHeight": "1.6",
-        "margin": "0",
-        "maxWidth": "680px"
-       },
-       "blockId": "ad06a81712",
-       "classes": [],
-       "element": "p",
-       "mobileStyles": {
-        "fontSize": "17px"
-       },
-       "tabletStyles": {},
-       "children": [],
-       "innerHTML": "— Adam Dawoodjee"
+       "children": [
+        {
+         "attributes": {},
+         "baseStyles": {
+          "color": "var(--on-text)",
+          "fontSize": "34px",
+          "lineHeight": "1.25",
+          "margin": "0",
+          "maxWidth": "680px",
+          "fontWeight": "600",
+          "letterSpacing": "-0.015em",
+          "marginBottom": "12px"
+         },
+         "blockId": "c41e7a05b8",
+         "classes": [],
+         "element": "p",
+         "mobileStyles": {
+          "fontSize": "25px",
+          "marginBottom": "4px"
+         },
+         "tabletStyles": {},
+         "children": [],
+         "innerHTML": "When my thoughts are loud and unclear, I write it all down. The fog lifts, and the clarity is energizing."
+        },
+        {
+         "attributes": {},
+         "baseStyles": {
+          "color": "var(--on-muted)",
+          "fontSize": "19px",
+          "lineHeight": "1.6",
+          "margin": "0",
+          "maxWidth": "680px"
+         },
+         "blockId": "9380625756",
+         "classes": [],
+         "element": "p",
+         "mobileStyles": {
+          "fontSize": "17px"
+         },
+         "tabletStyles": {},
+         "children": [],
+         "innerHTML": "I wanted one notes app for every device, one I could trust with my private thoughts. Apple Notes is my favorite app, but it's restricted to Apple devices. So I built this."
+        },
+        {
+         "attributes": {},
+         "baseStyles": {
+          "color": "var(--on-muted)",
+          "fontSize": "19px",
+          "lineHeight": "1.6",
+          "margin": "0",
+          "maxWidth": "680px"
+         },
+         "blockId": "05adf476cf",
+         "classes": [],
+         "element": "p",
+         "mobileStyles": {
+          "fontSize": "17px"
+         },
+         "tabletStyles": {},
+         "children": [],
+         "innerHTML": "Next comes a personal AI companion. It will only be as useful as what it knows about you, and that begins here, in a place that belongs to you."
+        },
+        {
+         "attributes": {},
+         "baseStyles": {
+          "marginTop": "12px"
+         },
+         "blockId": "5a11e0c0df",
+         "blockName": "Signature smile",
+         "children": [],
+         "classes": [],
+         "element": "div",
+         "innerHTML": "<picture class=\"on-smile on-sign\"><source srcset=\"/assets/open_notes_website/images/smile-dark.webp\" media=\"(prefers-color-scheme: dark)\"><img src=\"/assets/open_notes_website/images/smile-light.webp\" width=\"480\" height=\"107\" alt=\"\"></picture>",
+         "mobileStyles": {},
+         "tabletStyles": {}
+        },
+        {
+         "attributes": {},
+         "baseStyles": {
+          "color": "var(--on-text)",
+          "fontSize": "19px",
+          "lineHeight": "1.6",
+          "margin": "0",
+          "maxWidth": "680px"
+         },
+         "blockId": "ad06a81712",
+         "classes": [],
+         "element": "p",
+         "mobileStyles": {
+          "fontSize": "17px"
+         },
+         "tabletStyles": {},
+         "children": [],
+         "innerHTML": "Adam Dawoodjee"
+        }
+       ]
       }
      ],
      "blockName": "Story"
@@ -1161,12 +1185,12 @@
  "doctype": "Builder Page",
  "draft_blocks": null,
  "dynamic_route": 0,
- "head_html": "<style>\n:root { --on-card: #ffffff; --on-fill: #f2f2f4; --on-lift: 0 1px 2px rgba(0, 0, 0, 0.04), 0 8px 24px rgba(0, 0, 0, 0.05); }\n@media (prefers-color-scheme: dark) { :root { --on-card: var(--on-surface); --on-fill: var(--on-bg); --on-lift: none; } }\nhtml:root { font-family: -apple-system, BlinkMacSystemFont, \"SF Pro Text\", \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif; }\nhtml, body { margin: 0; background: var(--on-bg); }\na:focus-visible { outline: 2px solid var(--on-accent); outline-offset: 3px; }\n@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }\nfooter a, .on-legal a:not(.on-choices) { color: inherit; text-decoration: underline; text-underline-offset: 2px; }\n.on-legal ul { margin: 0; padding-left: 1.25em; }\n.on-legal li + li { margin-top: 10px; }\n.on-legal strong { color: var(--on-text); font-weight: 600; }\n.on-choices { display: inline-flex; align-items: center; min-height: 44px; padding: 0 22px; border-radius: 980px; border: 1px solid var(--on-border); color: var(--on-text); text-decoration: none; font-weight: 600; }\nsection div { text-wrap: pretty; }\nh1 { text-wrap: balance; }\n@media (max-width: 640px) { .on-line { display: block; } }\n.on-pill { padding: 5px 12px; border-radius: 980px; border: 1px solid var(--on-border); color: var(--on-muted); font-size: 13px; line-height: 1.4; }\n.on-pill:first-child { background: var(--on-accent); border-color: transparent; color: var(--on-on-accent); font-weight: 600; }\n.on-title-icon { display: inline-flex; margin-right: 10px; }\n.on-title-icon svg { width: 22px; height: 22px; }\n.on-smile img { display: block; width: 148px; height: auto; }\n#get-started h2 + p + a::after, #get-started h2 + a::after { content: \"\"; position: absolute; inset: 0; border-radius: 20px; }\n.on-btn-icon { display: inline-flex; margin-right: 8px; }\n.on-btn-icon svg { width: 18px; height: 18px; }\n.on-shot > * { position: relative; }\n.on-shot { position: relative; line-height: 0; }\n.on-shot img { display: block; width: 100%; height: auto; border: 1px solid var(--on-border); box-sizing: border-box; }\n.on-desktop img { border-radius: 16px; }\n.on-phone { position: absolute; right: 44px; bottom: -36px; width: 22%; }\n.on-phone img { border-radius: 26px; box-shadow: 0 18px 50px rgba(0, 0, 0, 0.35); }\n@media (max-width: 640px) { .on-desktop { display: none; } .on-shot .on-phone { display: block; position: static; width: 74%; max-width: 300px; margin: 0 auto; } }\n</style>\n{% include \"open_notes_website/templates/includes/on_analytics.html\" %}",
+ "head_html": "<style>\n:root { --on-card: #ffffff; --on-fill: #f2f2f4; --on-lift: 0 1px 2px rgba(0, 0, 0, 0.04), 0 8px 24px rgba(0, 0, 0, 0.05); }\n@media (prefers-color-scheme: dark) { :root { --on-card: var(--on-surface); --on-fill: var(--on-bg); --on-lift: none; } }\nhtml:root { font-family: -apple-system, BlinkMacSystemFont, \"SF Pro Text\", \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif; }\nhtml, body { margin: 0; background: var(--on-bg); }\na:focus-visible { outline: 2px solid var(--on-accent); outline-offset: 3px; }\n@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }\nfooter a, .on-legal a:not(.on-choices) { color: inherit; text-decoration: underline; text-underline-offset: 2px; }\n.on-legal ul { margin: 0; padding-left: 1.25em; }\n.on-legal li + li { margin-top: 10px; }\n.on-legal strong { color: var(--on-text); font-weight: 600; }\n.on-choices { display: inline-flex; align-items: center; min-height: 44px; padding: 0 22px; border-radius: 980px; border: 1px solid var(--on-border); color: var(--on-text); text-decoration: none; font-weight: 600; }\nsection div { text-wrap: pretty; }\nh1, section div > p:first-child { text-wrap: balance; }\n@media (max-width: 640px) { .on-line { display: block; } }\n.on-pill { color: var(--on-text); font-size: 17px; font-weight: 500; line-height: 1.4; }\n.on-pill + .on-pill::before { content: \"·\"; margin-right: 8px; color: var(--on-muted); }\n@media (max-width: 359px) { .on-pill { font-size: 15px; } }\n.on-title-icon { display: inline-flex; margin-right: 10px; }\n.on-title-icon svg { width: 22px; height: 22px; }\n.on-smile img { display: block; width: 148px; height: auto; }\n.on-sign img { width: 72px; }\n#get-started h2 + p + a::after, #get-started h2 + a::after { content: \"\"; position: absolute; inset: 0; border-radius: 20px; }\n.on-btn-icon { display: inline-flex; margin-right: 8px; }\n.on-btn-icon svg { width: 18px; height: 18px; }\n.on-shot > * { position: relative; }\n.on-shot { position: relative; line-height: 0; }\n.on-shot img { display: block; width: 100%; height: auto; border: 1px solid var(--on-border); box-sizing: border-box; }\n.on-desktop img { border-radius: 16px; }\n.on-phone { position: absolute; right: 44px; bottom: -36px; width: 22%; }\n.on-phone img { border-radius: 26px; box-shadow: 0 18px 50px rgba(0, 0, 0, 0.35); }\n@media (max-width: 640px) { .on-desktop { display: none; } .on-shot .on-phone { display: block; position: static; width: 74%; max-width: 300px; margin: 0 auto; } }\n</style>\n{% include \"open_notes_website/templates/includes/on_analytics.html\" %}",
  "idx": 0,
  "is_standard": 1,
  "is_template": 0,
  "meta_description": "A minimal, private notes app for iPhone, iPad, Android and the web. Open source, free forever.",
- "modified": "2026-12-22 15:55:32.000000",
+ "modified": "2026-12-22 16:07:11.000000",
  "modified_by": "Administrator",
  "name": "open-notes",
  "owner": "Administrator",
