@@ -901,7 +901,7 @@
          },
          "tabletStyles": {},
          "children": [],
-         "innerHTML": "<span class=\"on-lead\">When my thoughts are loud and unclear, I write it all down. The fog lifts, and the clarity is energizing.</span>"
+         "innerHTML": "<span class=\"on-lead\">When my thoughts are loud, I write down everything worth remembering. This frees my mind to think clearly.</span>"
         },
         {
          "attributes": {},
@@ -920,7 +920,7 @@
          },
          "tabletStyles": {},
          "children": [],
-         "innerHTML": "I wanted one notes app for every device, one I could trust with my private thoughts. I love Apple Notes, but it's restricted to Apple devices. So I built this."
+         "innerHTML": "I wanted distraction-free notes on whichever device was in my hands. I love Apple Notes, but it's made for Apple technology. So I built Notes."
         },
         {
          "attributes": {},
@@ -939,7 +939,26 @@
          },
          "tabletStyles": {},
          "children": [],
-         "innerHTML": "Next comes a personal AI companion. It will only be as useful as what it knows about you, and that begins here, in a place that belongs to you."
+         "innerHTML": "Next comes personal AI that organizes and surfaces the right thought at the right moment, on your own devices."
+        },
+        {
+         "attributes": {},
+         "baseStyles": {
+          "color": "var(--on-muted)",
+          "fontSize": "19px",
+          "lineHeight": "1.6",
+          "margin": "0",
+          "maxWidth": "680px"
+         },
+         "blockId": "05adf476d0",
+         "classes": [],
+         "element": "p",
+         "mobileStyles": {
+          "fontSize": "17px"
+         },
+         "tabletStyles": {},
+         "children": [],
+         "innerHTML": "I'm not comfortable giving any company that much access to my life. That's why privacy is really important."
         },
         {
          "attributes": {},
@@ -1190,7 +1209,7 @@
  "is_standard": 1,
  "is_template": 0,
  "meta_description": "A minimal, private notes app for iPhone, iPad, Android and the web. Open source, free forever.",
- "modified": "2026-12-22 16:10:45.000000",
+ "modified": "2026-12-22 22:28:31.000000",
  "modified_by": "Administrator",
  "name": "open-notes",
  "owner": "Administrator",
