@@ -8,18 +8,18 @@
  "doctype": "Builder Page",
  "draft_blocks": null,
  "dynamic_route": 0,
- "head_html": "<style>\nhtml:root { font-family: -apple-system, BlinkMacSystemFont, \"SF Pro Text\", \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif; }\n.on-appstore .on-soon { display: none; }\n.on-appstore:hover .on-label, .on-appstore:focus .on-label { display: none; }\n.on-appstore:hover .on-soon, .on-appstore:focus .on-soon { display: inline; }\nhtml, body { margin: 0; background: var(--on-bg); }\na:focus-visible, .on-appstore:focus-visible { outline: 2px solid var(--on-accent); outline-offset: 3px; }\n@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }\nfooter a, .on-legal a:not(.on-choices) { color: inherit; text-decoration: underline; text-underline-offset: 2px; }\n.on-legal ul { margin: 0; padding-left: 1.25em; }\n.on-legal li + li { margin-top: 10px; }\n.on-legal strong { color: var(--on-text); font-weight: 600; }\n.on-choices { display: inline-flex; align-items: center; min-height: 44px; padding: 0 22px; border-radius: 980px; border: 1px solid var(--on-border); color: var(--on-text); text-decoration: none; font-weight: 600; }\n.on-legal pre { box-sizing: border-box; max-width: 100%; white-space: pre-wrap; overflow-wrap: anywhere; margin: 12px 0; padding: 16px 18px; border: 1px solid var(--on-border); border-radius: 12px; background: var(--on-surface); color: var(--on-text); font: 14px/1.6 ui-monospace, SFMono-Regular, Menlo, monospace; }\n.on-legal code { color: var(--on-text); font: 0.88em ui-monospace, SFMono-Regular, Menlo, monospace; overflow-wrap: anywhere; }\n.on-legal > * { box-sizing: border-box; min-width: 0; width: 100%; }\n.on-legal ul { margin: 10px 0; }\n</style>\n{% include \"open_notes_website/templates/includes/on_analytics.html\" %}",
+ "head_html": "<style>\nhtml:root { font-family: -apple-system, BlinkMacSystemFont, \"SF Pro Text\", \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif; }\n.on-appstore .on-soon { display: none; }\n.on-appstore:hover .on-label, .on-appstore:focus .on-label { display: none; }\n.on-appstore:hover .on-soon, .on-appstore:focus .on-soon { display: inline; }\nhtml, body { margin: 0; background: var(--on-bg); }\na:focus-visible, .on-appstore:focus-visible { outline: 2px solid var(--on-accent); outline-offset: 3px; }\n@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }\nfooter a, .on-legal a:not(.on-choices) { color: inherit; text-decoration: underline; text-underline-offset: 2px; }\n.on-legal ul { margin: 0; padding-left: 1.25em; }\n.on-legal li + li { margin-top: 10px; }\n.on-legal strong { color: var(--on-text); font-weight: 600; }\n.on-choices { display: inline-flex; align-items: center; min-height: 44px; padding: 0 22px; border-radius: 980px; border: 1px solid var(--on-border); color: var(--on-text); text-decoration: none; font-weight: 600; }\n.on-legal pre { box-sizing: border-box; max-width: 100%; white-space: pre-wrap; overflow-wrap: anywhere; margin: 12px 0; padding: 16px 18px; border: 1px solid var(--on-border); border-radius: 12px; background: var(--on-surface); color: var(--on-text); font: 14px/1.6 ui-monospace, SFMono-Regular, Menlo, monospace; }\n.on-legal code { color: var(--on-text); font: 0.88em ui-monospace, SFMono-Regular, Menlo, monospace; overflow-wrap: anywhere; }\n.on-copy { min-height: 44px; padding: 0 22px; border: 0; border-radius: 980px; background: var(--on-accent); color: var(--on-on-accent, #1d1d1f); font: 600 15px/1 inherit; font-family: inherit; cursor: pointer; }\n.on-legal > * { box-sizing: border-box; min-width: 0; width: 100%; }\n.on-legal ul { margin: 10px 0; }\n</style>\n<script>\ndocument.addEventListener('click', async (e) => {\n  const button = e.target.closest('.on-copy');\n  if (!button) return;\n  const command = document.getElementById('on-command');\n  try { await navigator.clipboard.writeText(command.textContent); button.textContent = 'Copied'; }\n  catch { getSelection().selectAllChildren(command); button.textContent = 'Selected. Press ⌘C'; }\n  setTimeout(() => { button.textContent = 'Copy'; }, 2500);\n});\n</script>\n{% include \"open_notes_website/templates/includes/on_analytics.html\" %}",
  "idx": 0,
  "is_standard": 1,
  "is_template": 0,
- "meta_description": "How to build Notes and install it on your own iPhone or iPad with a Mac and a free Apple Account.",
- "modified": "2026-12-22 08:02:41.000000",
+ "meta_description": "Install Notes on your own iPhone or iPad with a Mac and a free Apple Account.",
+ "modified": "2026-12-22 23:25:30.000000",
  "modified_by": "Administrator",
  "name": "apple",
  "owner": "Administrator",
  "page_data_script": "",
  "page_name": "apple",
- "page_title": "Build Notes for iPhone and iPad",
+ "page_title": "Install Notes on iPhone and iPad",
  "preview": "/assets/builder/images/fallback.png",
  "project_folder": "open_notes_website",
  "published": 1,
@@ -101,7 +101,7 @@
         "fontSize": "46px"
        },
        "children": [],
-       "innerHTML": "Build it for iPhone and iPad"
+       "innerHTML": "Notes on iPhone and iPad"
       },
       {
        "attributes": {},
@@ -120,7 +120,7 @@
        },
        "tabletStyles": {},
        "children": [],
-       "innerHTML": "The App Store version is on its way. Until then, you can put Notes on your own devices in five steps."
+       "innerHTML": "The App Store version is on its way. Until then, a Mac can install Notes for you and keep it working."
       }
      ],
      "blockName": "Heading"
@@ -167,7 +167,7 @@
         "fontSize": "24px"
        },
        "children": [],
-       "innerHTML": "What you need"
+       "innerHTML": "1. Get Xcode"
       },
       {
        "attributes": {},
@@ -186,7 +186,7 @@
        },
        "tabletStyles": {},
        "children": [],
-       "innerHTML": "<ul><li>A Mac with <strong>Xcode</strong>, from the Mac App Store. Open it once and let it finish installing.</li><li><strong>Node.js</strong> 20 or newer, from <a href=\"https://nodejs.org\" rel=\"noopener\">nodejs.org</a>.</li><li><strong>CocoaPods</strong>: <code>brew install cocoapods</code>.</li><li>An <strong>Apple Account</strong>. A free one works.</li><li>Your iPhone or iPad, and a USB cable.</li></ul>"
+       "innerHTML": "Install it from the Mac App Store and open it once. In its settings, add your <strong>Apple Account</strong>. A free one works."
       }
      ],
      "blockName": "What you need"
@@ -233,7 +233,7 @@
         "fontSize": "24px"
        },
        "children": [],
-       "innerHTML": "1. Get the code"
+       "innerHTML": "2. Get your device ready"
       },
       {
        "attributes": {},
@@ -252,7 +252,7 @@
        },
        "tabletStyles": {},
        "children": [],
-       "innerHTML": "In Terminal:<pre>git clone https://github.com/dawoodjee/notes.git\ncd notes\nnpm install</pre>"
+       "innerHTML": "Plug it in, unlock it and tap <strong>Trust</strong>. Turn on <strong>Settings → Privacy &amp; Security → Developer Mode</strong>. It will restart. You need iOS 17 or later."
       }
      ],
      "blockName": "1. Get the code"
@@ -299,7 +299,7 @@
         "fontSize": "24px"
        },
        "children": [],
-       "innerHTML": "2. Choose where it syncs"
+       "innerHTML": "3. Paste this in Terminal"
       },
       {
        "attributes": {},
@@ -318,7 +318,7 @@
        },
        "tabletStyles": {},
        "children": [],
-       "innerHTML": "This uses the same service as the web and Android apps, so your notes sync with them:<pre>node -e 'const e=require(\"./eas.json\").build.live.env; for (const k in e) console.log(k+\"=\"+e[k])' > .env</pre>Running your own server? Put its addresses in <code>.env</code> instead. The <a href=\"https://github.com/dawoodjee/notes/blob/main/docs/self-hosting.md\" rel=\"noopener\">self-hosting guide</a> has the details."
+       "innerHTML": "<pre id=\"on-command\">bash -c \"$(curl -fsSL https://github.com/dawoodjee/notes/releases/latest/download/install-ios.sh)\"</pre><button type=\"button\" class=\"on-copy\" aria-live=\"polite\">Copy</button>"
       }
      ],
      "blockName": "2. Choose where it syncs"
@@ -365,7 +365,7 @@
         "fontSize": "24px"
        },
        "children": [],
-       "innerHTML": "3. Make the Xcode project"
+       "innerHTML": "4. Open Notes"
       },
       {
        "attributes": {},
@@ -384,142 +384,10 @@
        },
        "tabletStyles": {},
        "children": [],
-       "innerHTML": "<pre>npx expo prebuild --platform ios\nopen ios/Notes.xcworkspace</pre>"
+       "innerHTML": "If it says the developer isn't trusted, go to <strong>Settings → General → VPN &amp; Device Management</strong>, tap your account, then <strong>Trust</strong>."
       }
      ],
      "blockName": "3. Make the Xcode project"
-    },
-    {
-     "attributes": {},
-     "baseStyles": {
-      "alignItems": "flex-start",
-      "boxSizing": "border-box",
-      "display": "flex",
-      "flexDirection": "column",
-      "gap": "16px",
-      "maxWidth": "960px",
-      "padding": "48px 24px 0",
-      "width": "100%"
-     },
-     "blockId": "3c9b6d9d23",
-     "classes": [
-      "on-legal"
-     ],
-     "element": "section",
-     "mobileStyles": {
-      "padding": "32px 16px 0"
-     },
-     "tabletStyles": {},
-     "children": [
-      {
-       "attributes": {},
-       "baseStyles": {
-        "color": "var(--on-text)",
-        "fontSize": "28px",
-        "fontWeight": "700",
-        "letterSpacing": "-0.01em",
-        "lineHeight": "1.15",
-        "margin": "0"
-       },
-       "blockId": "a7b022628b",
-       "classes": [],
-       "element": "h2",
-       "mobileStyles": {
-        "fontSize": "22px"
-       },
-       "tabletStyles": {
-        "fontSize": "24px"
-       },
-       "children": [],
-       "innerHTML": "4. Make it yours"
-      },
-      {
-       "attributes": {},
-       "baseStyles": {
-        "color": "var(--on-muted)",
-        "fontSize": "19px",
-        "lineHeight": "1.6",
-        "margin": "0",
-        "maxWidth": "680px"
-       },
-       "blockId": "67feef17d2",
-       "classes": [],
-       "element": "p",
-       "mobileStyles": {
-        "fontSize": "17px"
-       },
-       "tabletStyles": {},
-       "children": [],
-       "innerHTML": "In Xcode, click <strong>Notes</strong> at the top of the left sidebar, then the <strong>Notes</strong> target, then <strong>Signing &amp; Capabilities</strong>.<ul><li><strong>Team:</strong> choose your name. If it isn't listed, add your Apple Account in Xcode's settings first.</li><li><strong>Bundle Identifier:</strong> change it to something only you would use, like <code>com.yourname.notes</code>.</li></ul>Then go to <strong>Product → Scheme → Edit Scheme → Run</strong> and set <strong>Build Configuration</strong> to <strong>Release</strong>. Without that, the app only opens while your Mac is nearby."
-      }
-     ],
-     "blockName": "4. Make it yours"
-    },
-    {
-     "attributes": {},
-     "baseStyles": {
-      "alignItems": "flex-start",
-      "boxSizing": "border-box",
-      "display": "flex",
-      "flexDirection": "column",
-      "gap": "16px",
-      "maxWidth": "960px",
-      "padding": "48px 24px 0",
-      "width": "100%"
-     },
-     "blockId": "84752fc0ea",
-     "classes": [
-      "on-legal"
-     ],
-     "element": "section",
-     "mobileStyles": {
-      "padding": "32px 16px 0"
-     },
-     "tabletStyles": {},
-     "children": [
-      {
-       "attributes": {},
-       "baseStyles": {
-        "color": "var(--on-text)",
-        "fontSize": "28px",
-        "fontWeight": "700",
-        "letterSpacing": "-0.01em",
-        "lineHeight": "1.15",
-        "margin": "0"
-       },
-       "blockId": "ba3bc569d5",
-       "classes": [],
-       "element": "h2",
-       "mobileStyles": {
-        "fontSize": "22px"
-       },
-       "tabletStyles": {
-        "fontSize": "24px"
-       },
-       "children": [],
-       "innerHTML": "5. Put it on your device"
-      },
-      {
-       "attributes": {},
-       "baseStyles": {
-        "color": "var(--on-muted)",
-        "fontSize": "19px",
-        "lineHeight": "1.6",
-        "margin": "0",
-        "maxWidth": "680px"
-       },
-       "blockId": "2ddea41389",
-       "classes": [],
-       "element": "p",
-       "mobileStyles": {
-        "fontSize": "17px"
-       },
-       "tabletStyles": {},
-       "children": [],
-       "innerHTML": "<ul><li>Plug in your iPhone or iPad, unlock it and tap <strong>Trust</strong>.</li><li>On the device, turn on <strong>Settings → Privacy &amp; Security → Developer Mode</strong>. It will restart.</li><li>In Xcode, pick your device at the top of the window and press <strong>Run</strong> (▶). The first build takes several minutes.</li><li>If the device says the developer isn't trusted, go to <strong>Settings → General → VPN &amp; Device Management</strong> and trust yourself.</li></ul>"
-      }
-     ],
-     "blockName": "5. Put it on your device"
     },
     {
      "attributes": {},
@@ -563,7 +431,7 @@
         "fontSize": "24px"
        },
        "children": [],
-       "innerHTML": "The catch"
+       "innerHTML": "Staying up to date"
       },
       {
        "attributes": {},
@@ -582,10 +450,76 @@
        },
        "tabletStyles": {},
        "children": [],
-       "innerHTML": "With a free Apple Account, the app stops opening after <strong>7 days</strong>. Plug in and press Run again to renew it. Your notes stay on the device, as long as you don't delete the app. A paid <a href=\"https://developer.apple.com/programs/\" rel=\"noopener\">Apple Developer</a> membership ($99 a year) stretches that to a year."
+       "innerHTML": "A free Apple Account signs apps for 7 days at a time. Your Mac renews Notes by itself when it's awake and your device is nearby. When a new version is out, your Mac tells you. Paste the line again to update. Your notes stay."
       }
      ],
      "blockName": "The catch"
+    },
+    {
+     "attributes": {},
+     "baseStyles": {
+      "alignItems": "flex-start",
+      "boxSizing": "border-box",
+      "display": "flex",
+      "flexDirection": "column",
+      "gap": "16px",
+      "maxWidth": "960px",
+      "padding": "48px 24px 0",
+      "width": "100%"
+     },
+     "blockId": "84752fc0ea",
+     "classes": [
+      "on-legal"
+     ],
+     "element": "section",
+     "mobileStyles": {
+      "padding": "32px 16px 0"
+     },
+     "tabletStyles": {},
+     "children": [
+      {
+       "attributes": {},
+       "baseStyles": {
+        "color": "var(--on-text)",
+        "fontSize": "28px",
+        "fontWeight": "700",
+        "letterSpacing": "-0.01em",
+        "lineHeight": "1.15",
+        "margin": "0"
+       },
+       "blockId": "ba3bc569d5",
+       "classes": [],
+       "element": "h2",
+       "mobileStyles": {
+        "fontSize": "22px"
+       },
+       "tabletStyles": {
+        "fontSize": "24px"
+       },
+       "children": [],
+       "innerHTML": "Prefer to build it yourself?"
+      },
+      {
+       "attributes": {},
+       "baseStyles": {
+        "color": "var(--on-muted)",
+        "fontSize": "19px",
+        "lineHeight": "1.6",
+        "margin": "0",
+        "maxWidth": "680px"
+       },
+       "blockId": "2ddea41389",
+       "classes": [],
+       "element": "p",
+       "mobileStyles": {
+        "fontSize": "17px"
+       },
+       "tabletStyles": {},
+       "children": [],
+       "innerHTML": "The <a href=\"https://github.com/dawoodjee/notes/blob/main/docs/building.md#ios-and-ipados\" rel=\"noopener\">full building guide</a> has the steps."
+      }
+     ],
+     "blockName": "5. Put it on your device"
     },
     {
      "attributes": {},
@@ -648,7 +582,7 @@
        },
        "tabletStyles": {},
        "children": [],
-       "innerHTML": "The <a href=\"https://github.com/dawoodjee/notes/blob/main/docs/building.md\" rel=\"noopener\">full building guide</a> covers more. Found a mistake in these steps? <a href=\"https://github.com/dawoodjee/notes/issues/new/choose\" rel=\"noopener\">Report it on GitHub</a>."
+       "innerHTML": "Found a mistake in these steps? <a href=\"https://github.com/dawoodjee/notes/issues/new/choose\" rel=\"noopener\">Report it on GitHub</a>."
       }
      ],
      "blockName": "Stuck?"
