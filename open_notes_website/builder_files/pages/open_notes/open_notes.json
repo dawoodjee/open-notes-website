@@ -46,7 +46,7 @@
        "children": [],
        "classes": [],
        "element": "p",
-       "innerHTML": "open-notes · free and open source",
+       "innerHTML": "open-notes <span class=\"on-beta\">Beta</span> · free and open source",
        "mobileStyles": {},
        "tabletStyles": {}
       },
@@ -451,27 +451,6 @@
        "tabletStyles": {
         "gridTemplateColumns": "1fr"
        }
-      },
-      {
-       "attributes": {},
-       "baseStyles": {
-        "borderTop": "1px solid var(--on-border)",
-        "boxSizing": "border-box",
-        "color": "var(--on-muted)",
-        "fontSize": "13px",
-        "lineHeight": "1.5",
-        "margin": "28px 0 0",
-        "paddingTop": "14px",
-        "width": "100%"
-       },
-       "blockId": "46ec132f84",
-       "children": [],
-       "classes": [],
-       "element": "p",
-       "innerHTML": "This is v0.3, a personal project built in the open. Expect rough edges.",
-       "mobileStyles": {},
-       "tabletStyles": {},
-       "blockName": "Footnote"
       }
      ],
      "classes": [],
@@ -495,7 +474,7 @@
       "on-shot"
      ],
      "element": "div",
-     "innerHTML": "<picture class=\"on-desktop\"><source srcset=\"/assets/open_notes_website/images/app-desktop-dark-v03.webp\" media=\"(prefers-color-scheme: dark)\"><img src=\"/assets/open_notes_website/images/app-desktop-light-v03.webp\" width=\"1920\" height=\"1110\" alt=\"open-notes on a computer: folders, a list of notes, and a travel note open beside them\"></picture><picture class=\"on-phone\"><source srcset=\"/assets/open_notes_website/images/app-phone-dark-v03.webp\" media=\"(prefers-color-scheme: dark)\"><img src=\"/assets/open_notes_website/images/app-phone-light-v03.webp\" width=\"780\" height=\"1688\" alt=\"The same notes on a phone\"></picture>",
+     "innerHTML": "<picture class=\"on-desktop\"><source srcset=\"/assets/open_notes_website/images/app-desktop-dark-v033.webp\" media=\"(prefers-color-scheme: dark)\"><img src=\"/assets/open_notes_website/images/app-desktop-light-v033.webp\" width=\"1920\" height=\"1110\" alt=\"open-notes on a computer: folders, a list of notes, and a travel note open beside them\"></picture><picture class=\"on-phone\"><source srcset=\"/assets/open_notes_website/images/app-phone-dark-v033.webp\" media=\"(prefers-color-scheme: dark)\"><img src=\"/assets/open_notes_website/images/app-phone-light-v033.webp\" width=\"780\" height=\"1688\" alt=\"A packing list on a phone, with two of its four circles ticked\"></picture>",
      "mobileStyles": {},
      "tabletStyles": {},
      "blockName": "The app"
@@ -1399,12 +1378,12 @@
  "doctype": "Builder Page",
  "draft_blocks": null,
  "dynamic_route": 0,
- "head_html": "<style>\nhtml:root { font-family: -apple-system, BlinkMacSystemFont, \"SF Pro Text\", \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif; }\nhtml, body { margin: 0; background: var(--on-bg); }\na:focus-visible { outline: 2px solid var(--on-accent); outline-offset: 3px; }\n@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }\nfooter a, .on-legal a:not(.on-choices) { color: inherit; text-decoration: underline; text-underline-offset: 2px; }\n.on-legal ul { margin: 0; padding-left: 1.25em; }\n.on-legal li + li { margin-top: 10px; }\n.on-legal strong { color: var(--on-text); font-weight: 600; }\n.on-choices { display: inline-flex; align-items: center; min-height: 44px; padding: 0 22px; border-radius: 980px; border: 1px solid var(--on-border); color: var(--on-text); text-decoration: none; font-weight: 600; }\n.on-shot > * { position: relative; }\n.on-shot { position: relative; line-height: 0; }\n.on-shot img { display: block; width: 100%; height: auto; border: 1px solid var(--on-border); box-sizing: border-box; }\n.on-desktop img { border-radius: 16px; }\n.on-phone { position: absolute; right: 44px; bottom: -36px; width: 22%; }\n.on-phone img { border-radius: 26px; box-shadow: 0 18px 50px rgba(0, 0, 0, 0.35); }\n@media (max-width: 640px) { .on-desktop { display: none; } .on-shot .on-phone { display: block; position: static; width: 74%; max-width: 300px; margin: 0 auto; } }\n</style>\n{% include \"open_notes_website/templates/includes/on_analytics.html\" %}",
+ "head_html": "<style>\nhtml:root { font-family: -apple-system, BlinkMacSystemFont, \"SF Pro Text\", \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif; }\nhtml, body { margin: 0; background: var(--on-bg); }\na:focus-visible { outline: 2px solid var(--on-accent); outline-offset: 3px; }\n@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }\nfooter a, .on-legal a:not(.on-choices) { color: inherit; text-decoration: underline; text-underline-offset: 2px; }\n.on-legal ul { margin: 0; padding-left: 1.25em; }\n.on-legal li + li { margin-top: 10px; }\n.on-legal strong { color: var(--on-text); font-weight: 600; }\n.on-choices { display: inline-flex; align-items: center; min-height: 44px; padding: 0 22px; border-radius: 980px; border: 1px solid var(--on-border); color: var(--on-text); text-decoration: none; font-weight: 600; }\n.on-beta { display: inline-block; margin: 0 2px; padding: 2px 10px; border-radius: 980px; background: var(--on-accent); color: var(--on-on-accent); font-size: 13px; font-weight: 600; letter-spacing: 0; }\n.on-shot > * { position: relative; }\n.on-shot { position: relative; line-height: 0; }\n.on-shot img { display: block; width: 100%; height: auto; border: 1px solid var(--on-border); box-sizing: border-box; }\n.on-desktop img { border-radius: 16px; }\n.on-phone { position: absolute; right: 44px; bottom: -36px; width: 22%; }\n.on-phone img { border-radius: 26px; box-shadow: 0 18px 50px rgba(0, 0, 0, 0.35); }\n@media (max-width: 640px) { .on-desktop { display: none; } .on-shot .on-phone { display: block; position: static; width: 74%; max-width: 300px; margin: 0 auto; } }\n</style>\n{% include \"open_notes_website/templates/includes/on_analytics.html\" %}",
  "idx": 0,
  "is_standard": 1,
  "is_template": 0,
  "meta_description": "A simple, private notes app for iPhone, iPad, Android and the web. Free and open source.",
- "modified": "2026-12-20 22:20:12.000000",
+ "modified": "2026-12-22 07:39:08.000000",
  "modified_by": "Administrator",
  "name": "open-notes",
  "owner": "Administrator",
@@ -1416,5 +1395,5 @@
  "published": 1,
  "route": "open-notes",
  "favicon": "/assets/open_notes_website/images/icon-192.png",
- "meta_image": "/assets/open_notes_website/images/share-v03.jpg"
+ "meta_image": "/assets/open_notes_website/images/share-v033.jpg"
 }
