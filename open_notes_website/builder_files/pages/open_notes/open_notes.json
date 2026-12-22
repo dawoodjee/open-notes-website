@@ -101,7 +101,7 @@
        "children": [],
        "classes": [],
        "element": "p",
-       "innerHTML": "Private enough for your innermost secrets.",
+       "innerHTML": "As minimal as Apple Notes. On every device you use. Private enough for your innermost secrets.",
        "mobileStyles": {
         "fontSize": "17px"
        },
@@ -135,18 +135,6 @@
          "children": [
           {
            "attributes": {},
-           "baseStyles": {},
-           "blockId": "7d95781c0n",
-           "blockName": "Icon",
-           "children": [],
-           "classes": [],
-           "element": "div",
-           "innerHTML": "<span class=\"on-icon\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20\"/><path d=\"M2 12h20\"/></svg></span>",
-           "mobileStyles": {},
-           "tabletStyles": {}
-          },
-          {
-           "attributes": {},
            "baseStyles": {
             "color": "var(--on-text)",
             "fontSize": "21px",
@@ -160,8 +148,7 @@
            "element": "h2",
            "innerHTML": "Web",
            "mobileStyles": {
-            "fontSize": "16px",
-            "marginTop": "6px"
+            "fontSize": "17px"
            },
            "tabletStyles": {}
           },
@@ -216,17 +203,15 @@
            "children": [],
            "classes": [],
            "element": "a",
-           "innerHTML": "Open",
+           "innerHTML": "<span class=\"on-btn-icon\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20\"/><path d=\"M2 12h20\"/></svg></span>Open",
            "mobileStyles": {
-            "background": "transparent",
-            "border": "0",
-            "color": "var(--on-muted)",
-            "fontSize": "14px",
-            "fontWeight": "400",
-            "minHeight": "0",
-            "padding": "0",
+            "marginLeft": "auto",
+            "marginTop": "0",
             "alignSelf": "center",
-            "marginTop": "0"
+            "fontSize": "15px",
+            "padding": "10px 16px",
+            "minWidth": "156px",
+            "whiteSpace": "nowrap"
            },
            "tabletStyles": {},
            "visibilityCondition": {
@@ -246,9 +231,14 @@
          "classes": [],
          "element": "div",
          "mobileStyles": {
+          "flexDirection": "row",
           "alignItems": "center",
-          "gap": "6px",
-          "padding": "20px 6px 18px"
+          "gap": "12px",
+          "padding": "12px 0",
+          "background": "transparent",
+          "border": "0",
+          "borderRadius": "0",
+          "borderBottom": "1px solid var(--on-border)"
          },
          "tabletStyles": {},
          "blockName": "Web"
@@ -270,18 +260,6 @@
          "children": [
           {
            "attributes": {},
-           "baseStyles": {},
-           "blockId": "d2a3911c0n",
-           "blockName": "Icon",
-           "children": [],
-           "classes": [],
-           "element": "div",
-           "innerHTML": "<span class=\"on-icon\"><svg viewBox=\"0 0 24 24\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M16.62 14.8Q15.85 14.73 15.78 13.96Q15.85 13.2 16.62 13.13Q17.35 13.2 17.45 13.96Q17.35 14.73 16.62 14.8ZM7.38 14.8Q6.65 14.73 6.55 13.96Q6.65 13.2 7.38 13.13Q8.15 13.2 8.22 13.96Q8.15 14.73 7.38 14.8ZM16.9 9.76 18.56 6.88 16.9 9.76 18.56 6.88Q18.67 6.7 18.6 6.53Q18.49 6.36 18.28 6.36Q18.08 6.36 17.97 6.53L16.27 9.48Q14.22 8.55 12 8.55Q9.78 8.55 7.73 9.48L6.03 6.53Q5.92 6.36 5.72 6.36Q5.51 6.36 5.4 6.53Q5.33 6.7 5.44 6.88L7.1 9.76Q4.92 10.98 3.6 13.02Q2.24 15.04 2 17.64H22Q21.76 15.04 20.4 13.02Q19.08 10.98 16.9 9.76Z\"/></svg></span>",
-           "mobileStyles": {},
-           "tabletStyles": {}
-          },
-          {
-           "attributes": {},
            "baseStyles": {
             "color": "var(--on-text)",
             "fontSize": "21px",
@@ -295,8 +273,7 @@
            "element": "h2",
            "innerHTML": "Android",
            "mobileStyles": {
-            "fontSize": "16px",
-            "marginTop": "6px"
+            "fontSize": "17px"
            },
            "tabletStyles": {}
           },
@@ -351,17 +328,15 @@
            "children": [],
            "classes": [],
            "element": "a",
-           "innerHTML": "Download",
+           "innerHTML": "<span class=\"on-btn-icon\"><svg viewBox=\"0 0 24 24\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M16.62 14.8Q15.85 14.73 15.78 13.96Q15.85 13.2 16.62 13.13Q17.35 13.2 17.45 13.96Q17.35 14.73 16.62 14.8ZM7.38 14.8Q6.65 14.73 6.55 13.96Q6.65 13.2 7.38 13.13Q8.15 13.2 8.22 13.96Q8.15 14.73 7.38 14.8ZM16.9 9.76 18.56 6.88 16.9 9.76 18.56 6.88Q18.67 6.7 18.6 6.53Q18.49 6.36 18.28 6.36Q18.08 6.36 17.97 6.53L16.27 9.48Q14.22 8.55 12 8.55Q9.78 8.55 7.73 9.48L6.03 6.53Q5.92 6.36 5.72 6.36Q5.51 6.36 5.4 6.53Q5.33 6.7 5.44 6.88L7.1 9.76Q4.92 10.98 3.6 13.02Q2.24 15.04 2 17.64H22Q21.76 15.04 20.4 13.02Q19.08 10.98 16.9 9.76Z\"/></svg></span>Download",
            "mobileStyles": {
-            "background": "transparent",
-            "border": "0",
-            "color": "var(--on-muted)",
-            "fontSize": "14px",
-            "fontWeight": "400",
-            "minHeight": "0",
-            "padding": "0",
+            "marginLeft": "auto",
+            "marginTop": "0",
             "alignSelf": "center",
-            "marginTop": "0"
+            "fontSize": "15px",
+            "padding": "10px 16px",
+            "minWidth": "156px",
+            "whiteSpace": "nowrap"
            },
            "tabletStyles": {},
            "visibilityCondition": {
@@ -381,9 +356,14 @@
          "classes": [],
          "element": "div",
          "mobileStyles": {
+          "flexDirection": "row",
           "alignItems": "center",
-          "gap": "6px",
-          "padding": "20px 6px 18px"
+          "gap": "12px",
+          "padding": "12px 0",
+          "background": "transparent",
+          "border": "0",
+          "borderRadius": "0",
+          "borderBottom": "1px solid var(--on-border)"
          },
          "tabletStyles": {},
          "blockName": "Android"
@@ -405,18 +385,6 @@
          "children": [
           {
            "attributes": {},
-           "baseStyles": {},
-           "blockId": "b4db211c0n",
-           "blockName": "Icon",
-           "children": [],
-           "classes": [],
-           "element": "div",
-           "innerHTML": "<span class=\"on-icon\"><svg viewBox=\"0 0 24 24\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M17.67 12.58Q17.62 10.12 19.9 8.79Q18.61 7 16.11 6.78Q15.35 6.73 14.59 6.96Q13.83 7.18 13.25 7.4Q12.54 7.67 12.18 7.71Q11.69 7.67 10.93 7.36Q9.86 6.91 8.74 6.82Q6.78 6.87 5.26 8.34Q3.7 9.81 3.61 12.8Q3.61 14.54 4.23 16.42Q4.54 17.27 5.26 18.61Q5.97 19.9 6.96 20.93Q7.94 21.96 9.05 22Q9.77 21.96 10.48 21.64Q11.29 21.24 12.4 21.2Q13.47 21.24 14.23 21.6Q14.95 21.96 15.84 22Q16.91 21.91 17.85 20.97Q18.79 19.99 19.46 18.79Q20.12 17.54 20.39 16.69Q18.38 15.57 17.98 14.19Q17.58 12.85 17.67 12.58Q17.67 12.58 17.67 12.58ZM15.12 5.26Q15.97 4.14 16.15 3.25Q16.29 2.4 16.2 2Q16.2 2 16.2 2Q15.39 2.04 14.54 2.49Q13.74 2.94 13.16 3.56Q11.96 4.9 12.04 6.78Q13.79 6.82 15.12 5.26Z\"/></svg></span>",
-           "mobileStyles": {},
-           "tabletStyles": {}
-          },
-          {
-           "attributes": {},
            "baseStyles": {
             "color": "var(--on-text)",
             "fontSize": "21px",
@@ -430,8 +398,7 @@
            "element": "h2",
            "innerHTML": "iOS",
            "mobileStyles": {
-            "fontSize": "16px",
-            "marginTop": "6px"
+            "fontSize": "17px"
            },
            "tabletStyles": {}
           },
@@ -464,17 +431,15 @@
            "children": [],
            "classes": [],
            "element": "a",
-           "innerHTML": "Show me how",
+           "innerHTML": "<span class=\"on-btn-icon\"><svg viewBox=\"0 0 24 24\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M17.67 12.58Q17.62 10.12 19.9 8.79Q18.61 7 16.11 6.78Q15.35 6.73 14.59 6.96Q13.83 7.18 13.25 7.4Q12.54 7.67 12.18 7.71Q11.69 7.67 10.93 7.36Q9.86 6.91 8.74 6.82Q6.78 6.87 5.26 8.34Q3.7 9.81 3.61 12.8Q3.61 14.54 4.23 16.42Q4.54 17.27 5.26 18.61Q5.97 19.9 6.96 20.93Q7.94 21.96 9.05 22Q9.77 21.96 10.48 21.64Q11.29 21.24 12.4 21.2Q13.47 21.24 14.23 21.6Q14.95 21.96 15.84 22Q16.91 21.91 17.85 20.97Q18.79 19.99 19.46 18.79Q20.12 17.54 20.39 16.69Q18.38 15.57 17.98 14.19Q17.58 12.85 17.67 12.58Q17.67 12.58 17.67 12.58ZM15.12 5.26Q15.97 4.14 16.15 3.25Q16.29 2.4 16.2 2Q16.2 2 16.2 2Q15.39 2.04 14.54 2.49Q13.74 2.94 13.16 3.56Q11.96 4.9 12.04 6.78Q13.79 6.82 15.12 5.26Z\"/></svg></span>Show me how",
            "mobileStyles": {
-            "background": "transparent",
-            "border": "0",
-            "color": "var(--on-muted)",
-            "fontSize": "14px",
-            "fontWeight": "400",
-            "minHeight": "0",
-            "padding": "0",
+            "marginLeft": "auto",
+            "marginTop": "0",
             "alignSelf": "center",
-            "marginTop": "0"
+            "fontSize": "15px",
+            "padding": "10px 16px",
+            "minWidth": "156px",
+            "whiteSpace": "nowrap"
            },
            "tabletStyles": {}
           }
@@ -482,9 +447,13 @@
          "classes": [],
          "element": "div",
          "mobileStyles": {
+          "flexDirection": "row",
           "alignItems": "center",
-          "gap": "6px",
-          "padding": "20px 6px 18px"
+          "gap": "12px",
+          "padding": "12px 0",
+          "background": "transparent",
+          "border": "0",
+          "borderRadius": "0"
          },
          "tabletStyles": {},
          "blockName": "iPhone and iPad"
@@ -493,9 +462,9 @@
        "classes": [],
        "element": "div",
        "mobileStyles": {
-        "gridTemplateColumns": "1fr 1fr 1fr",
-        "gap": "10px",
-        "marginTop": "28px"
+        "gridTemplateColumns": "1fr",
+        "gap": "0",
+        "marginTop": "20px"
        },
        "tabletStyles": {
         "gridTemplateColumns": "1fr"
@@ -622,7 +591,7 @@
            "children": [],
            "classes": [],
            "element": "p",
-           "innerHTML": "Open Notes and start writing, with no distractions. Connecting your own AI and other apps is coming soon.",
+           "innerHTML": "Confidently start writing, no setup, no sign-in required. Set up sync and connect your AI subscription and extra apps anytime later.",
            "mobileStyles": {},
            "tabletStyles": {}
           }
@@ -681,7 +650,7 @@
            "children": [],
            "classes": [],
            "element": "p",
-           "innerHTML": "Only you can read your notes, unless you choose to share them.",
+           "innerHTML": "Only you can see your notes unless you decide to share them.",
            "mobileStyles": {},
            "tabletStyles": {}
           }
@@ -740,7 +709,7 @@
            "children": [],
            "classes": [],
            "element": "p",
-           "innerHTML": "Start on your phone, finish on your laptop, and keep writing when you're offline.",
+           "innerHTML": "Start a note on whatever phone you use. Finish it on your laptop. Keep writing when you're offline.",
            "mobileStyles": {},
            "tabletStyles": {}
           }
@@ -799,7 +768,7 @@
            "children": [],
            "classes": [],
            "element": "p",
-           "innerHTML": "Free to use, free to improve, and free to run on your own server.",
+           "innerHTML": "Free to use forever, improve however you want, and run on your own server.",
            "mobileStyles": {},
            "tabletStyles": {}
           }
@@ -935,25 +904,6 @@
       {
        "attributes": {},
        "baseStyles": {
-        "color": "var(--on-muted)",
-        "fontSize": "19px",
-        "lineHeight": "1.6",
-        "margin": "0",
-        "maxWidth": "680px"
-       },
-       "blockId": "a76fab50f7",
-       "classes": [],
-       "element": "p",
-       "mobileStyles": {
-        "fontSize": "17px"
-       },
-       "tabletStyles": {},
-       "children": [],
-       "innerHTML": "The companion is still to come. The notes had to come first."
-      },
-      {
-       "attributes": {},
-       "baseStyles": {
         "color": "var(--on-text)",
         "fontSize": "19px",
         "lineHeight": "1.6",
@@ -1048,7 +998,7 @@
          "children": [],
          "classes": [],
          "element": "a",
-         "innerHTML": "<span class=\"on-btn-icon\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m18 16 4-4-4-4\"/><path d=\"m6 8-4 4 4 4\"/><path d=\"m14.5 4-5 16\"/></svg></span>See how it's made",
+         "innerHTML": "<span class=\"on-btn-icon\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m18 16 4-4-4-4\"/><path d=\"m6 8-4 4 4 4\"/><path d=\"m14.5 4-5 16\"/></svg></span>Source Code",
          "mobileStyles": {},
          "tabletStyles": {}
         },
@@ -1080,7 +1030,7 @@
          "children": [],
          "classes": [],
          "element": "a",
-         "innerHTML": "<span class=\"on-btn-icon\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z\"/></svg></span>Help make it better",
+         "innerHTML": "<span class=\"on-btn-icon\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z\"/></svg></span>Contribute",
          "mobileStyles": {},
          "tabletStyles": {}
         },
@@ -1110,7 +1060,7 @@
          "children": [],
          "classes": [],
          "element": "a",
-         "innerHTML": "<span class=\"on-btn-icon\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect width=\"20\" height=\"16\" x=\"2\" y=\"4\" rx=\"2\"/><path d=\"m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7\"/></svg></span>Say hello",
+         "innerHTML": "<span class=\"on-btn-icon\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect width=\"20\" height=\"16\" x=\"2\" y=\"4\" rx=\"2\"/><path d=\"m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7\"/></svg></span>Reach out",
          "mobileStyles": {},
          "tabletStyles": {}
         }
@@ -1179,12 +1129,12 @@
  "doctype": "Builder Page",
  "draft_blocks": null,
  "dynamic_route": 0,
- "head_html": "<style>\nhtml:root { font-family: -apple-system, BlinkMacSystemFont, \"SF Pro Text\", \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif; }\nhtml, body { margin: 0; background: var(--on-bg); }\na:focus-visible { outline: 2px solid var(--on-accent); outline-offset: 3px; }\n@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }\nfooter a, .on-legal a:not(.on-choices) { color: inherit; text-decoration: underline; text-underline-offset: 2px; }\n.on-legal ul { margin: 0; padding-left: 1.25em; }\n.on-legal li + li { margin-top: 10px; }\n.on-legal strong { color: var(--on-text); font-weight: 600; }\n.on-choices { display: inline-flex; align-items: center; min-height: 44px; padding: 0 22px; border-radius: 980px; border: 1px solid var(--on-border); color: var(--on-text); text-decoration: none; font-weight: 600; }\nsection div { text-wrap: pretty; }\nh1 { text-wrap: balance; }\n.on-beta { display: inline-block; margin: 0 4px 0 0; padding: 2px 10px; border-radius: 980px; background: var(--on-accent); color: var(--on-on-accent); font-size: 13px; font-weight: 600; letter-spacing: 0; }\n.on-smile img { display: block; width: 96px; height: auto; }\n#get-started h2 + p + a::after, #get-started h2 + a::after { content: \"\"; position: absolute; inset: 0; border-radius: 20px; }\n.on-icon svg { display: block; width: 32px; height: 32px; color: var(--on-text); }\n@media (max-width: 640px) { .on-icon svg { width: 26px; height: 26px; } }\n.on-btn-icon { display: inline-flex; margin-right: 10px; }\n.on-btn-icon svg { width: 18px; height: 18px; }\n.on-shot > * { position: relative; }\n.on-shot { position: relative; line-height: 0; }\n.on-shot img { display: block; width: 100%; height: auto; border: 1px solid var(--on-border); box-sizing: border-box; }\n.on-desktop img { border-radius: 16px; }\n.on-phone { position: absolute; right: 44px; bottom: -36px; width: 22%; }\n.on-phone img { border-radius: 26px; box-shadow: 0 18px 50px rgba(0, 0, 0, 0.35); }\n@media (max-width: 640px) { .on-desktop { display: none; } .on-shot .on-phone { display: block; position: static; width: 74%; max-width: 300px; margin: 0 auto; } }\n</style>\n{% include \"open_notes_website/templates/includes/on_analytics.html\" %}",
+ "head_html": "<style>\nhtml:root { font-family: -apple-system, BlinkMacSystemFont, \"SF Pro Text\", \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif; }\nhtml, body { margin: 0; background: var(--on-bg); }\na:focus-visible { outline: 2px solid var(--on-accent); outline-offset: 3px; }\n@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }\nfooter a, .on-legal a:not(.on-choices) { color: inherit; text-decoration: underline; text-underline-offset: 2px; }\n.on-legal ul { margin: 0; padding-left: 1.25em; }\n.on-legal li + li { margin-top: 10px; }\n.on-legal strong { color: var(--on-text); font-weight: 600; }\n.on-choices { display: inline-flex; align-items: center; min-height: 44px; padding: 0 22px; border-radius: 980px; border: 1px solid var(--on-border); color: var(--on-text); text-decoration: none; font-weight: 600; }\nsection div { text-wrap: pretty; }\nh1 { text-wrap: balance; }\n.on-beta { display: inline-block; margin: 0 4px 0 0; padding: 2px 10px; border-radius: 980px; background: var(--on-accent); color: var(--on-on-accent); font-size: 13px; font-weight: 600; letter-spacing: 0; }\n.on-smile img { display: block; width: 96px; height: auto; }\n#get-started h2 + p + a::after, #get-started h2 + a::after { content: \"\"; position: absolute; inset: 0; border-radius: 20px; }\n.on-btn-icon { display: inline-flex; margin-right: 8px; }\n.on-btn-icon svg { width: 18px; height: 18px; }\n.on-shot > * { position: relative; }\n.on-shot { position: relative; line-height: 0; }\n.on-shot img { display: block; width: 100%; height: auto; border: 1px solid var(--on-border); box-sizing: border-box; }\n.on-desktop img { border-radius: 16px; }\n.on-phone { position: absolute; right: 44px; bottom: -36px; width: 22%; }\n.on-phone img { border-radius: 26px; box-shadow: 0 18px 50px rgba(0, 0, 0, 0.35); }\n@media (max-width: 640px) { .on-desktop { display: none; } .on-shot .on-phone { display: block; position: static; width: 74%; max-width: 300px; margin: 0 auto; } }\n</style>\n{% include \"open_notes_website/templates/includes/on_analytics.html\" %}",
  "idx": 0,
  "is_standard": 1,
  "is_template": 0,
  "meta_description": "A minimal, private notes app for iPhone, iPad, Android and the web. Open source, free forever.",
- "modified": "2026-12-22 15:17:29.000000",
+ "modified": "2026-12-22 15:32:11.000000",
  "modified_by": "Administrator",
  "name": "open-notes",
  "owner": "Administrator",
