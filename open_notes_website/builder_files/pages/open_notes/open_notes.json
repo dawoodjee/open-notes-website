@@ -531,9 +531,9 @@
       "boxSizing": "border-box",
       "display": "flex",
       "flexDirection": "column",
-      "gap": "20px",
+      "gap": "56px",
       "maxWidth": "960px",
-      "padding": "104px 24px 56px",
+      "padding": "168px 24px 96px",
       "width": "100%"
      },
      "blockId": "17a75dcbba",
@@ -553,7 +553,7 @@
        "children": [],
        "classes": [],
        "element": "h2",
-       "innerHTML": "What you'll like",
+       "innerHTML": "Made for peace of mind",
        "mobileStyles": {
         "fontSize": "28px"
        },
@@ -565,7 +565,7 @@
        "attributes": {},
        "baseStyles": {
         "display": "grid",
-        "gap": "16px",
+        "gap": "56px 72px",
         "gridTemplateColumns": "1fr 1fr",
         "marginTop": "8px",
         "width": "100%"
@@ -575,15 +575,11 @@
         {
          "attributes": {},
          "baseStyles": {
-          "background": "var(--on-card)",
-          "border": "1px solid var(--on-border)",
-          "borderRadius": "20px",
           "boxSizing": "border-box",
           "display": "flex",
           "flexDirection": "column",
           "gap": "10px",
-          "padding": "28px",
-          "boxShadow": "var(--on-lift)"
+          "padding": "0"
          },
          "blockId": "2298f22cce",
          "children": [
@@ -624,27 +620,18 @@
          "classes": [],
          "element": "div",
          "mobileStyles": {
-          "background": "transparent",
-          "border": "0",
-          "borderRadius": "0",
-          "padding": "0",
-          "gap": "6px",
-          "boxShadow": "none"
+          "gap": "8px"
          },
          "tabletStyles": {}
         },
         {
          "attributes": {},
          "baseStyles": {
-          "background": "var(--on-card)",
-          "border": "1px solid var(--on-border)",
-          "borderRadius": "20px",
           "boxSizing": "border-box",
           "display": "flex",
           "flexDirection": "column",
           "gap": "10px",
-          "padding": "28px",
-          "boxShadow": "var(--on-lift)"
+          "padding": "0"
          },
          "blockId": "c0ef380597",
          "children": [
@@ -685,27 +672,18 @@
          "classes": [],
          "element": "div",
          "mobileStyles": {
-          "background": "transparent",
-          "border": "0",
-          "borderRadius": "0",
-          "padding": "0",
-          "gap": "6px",
-          "boxShadow": "none"
+          "gap": "8px"
          },
          "tabletStyles": {}
         },
         {
          "attributes": {},
          "baseStyles": {
-          "background": "var(--on-card)",
-          "border": "1px solid var(--on-border)",
-          "borderRadius": "20px",
           "boxSizing": "border-box",
           "display": "flex",
           "flexDirection": "column",
           "gap": "10px",
-          "padding": "28px",
-          "boxShadow": "var(--on-lift)"
+          "padding": "0"
          },
          "blockId": "3b9c40257c",
          "children": [
@@ -746,27 +724,18 @@
          "classes": [],
          "element": "div",
          "mobileStyles": {
-          "background": "transparent",
-          "border": "0",
-          "borderRadius": "0",
-          "padding": "0",
-          "gap": "6px",
-          "boxShadow": "none"
+          "gap": "8px"
          },
          "tabletStyles": {}
         },
         {
          "attributes": {},
          "baseStyles": {
-          "background": "var(--on-card)",
-          "border": "1px solid var(--on-border)",
-          "borderRadius": "20px",
           "boxSizing": "border-box",
           "display": "flex",
           "flexDirection": "column",
           "gap": "10px",
-          "padding": "28px",
-          "boxShadow": "var(--on-lift)"
+          "padding": "0"
          },
          "blockId": "77c434e2bc",
          "children": [
@@ -807,12 +776,7 @@
          "classes": [],
          "element": "div",
          "mobileStyles": {
-          "background": "transparent",
-          "border": "0",
-          "borderRadius": "0",
-          "padding": "0",
-          "gap": "6px",
-          "boxShadow": "none"
+          "gap": "8px"
          },
          "tabletStyles": {}
         }
@@ -821,8 +785,8 @@
        "element": "div",
        "mobileStyles": {
         "gridTemplateColumns": "1fr",
-        "gap": "32px",
-        "marginTop": "12px"
+        "gap": "40px",
+        "marginTop": "0"
        },
        "tabletStyles": {}
       }
@@ -830,7 +794,8 @@
      "classes": [],
      "element": "section",
      "mobileStyles": {
-      "padding": "64px 20px 40px"
+      "padding": "104px 20px 64px",
+      "gap": "36px"
      },
      "tabletStyles": {}
     },
@@ -843,14 +808,14 @@
       "flexDirection": "column",
       "gap": "20px",
       "maxWidth": "960px",
-      "padding": "56px 24px 56px",
+      "padding": "96px 24px 112px",
       "width": "100%"
      },
      "blockId": "0f7e762539",
      "classes": [],
      "element": "section",
      "mobileStyles": {
-      "padding": "40px 20px 40px"
+      "padding": "64px 20px 80px"
      },
      "tabletStyles": {},
      "children": [
@@ -1210,7 +1175,7 @@
  "is_standard": 1,
  "is_template": 0,
  "meta_description": "A minimal, private notes app for iPhone, iPad, Android and the web. Open source, free forever.",
- "modified": "2026-12-22 23:36:23.000000",
+ "modified": "2026-12-23 06:13:02.000000",
  "modified_by": "Administrator",
  "name": "open-notes",
  "owner": "Administrator",
