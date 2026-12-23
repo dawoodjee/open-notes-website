@@ -287,6 +287,30 @@
         "marginTop": "40px"
        },
        "blockName": "Choices"
+      },
+      {
+       "attributes": {},
+       "baseStyles": {
+        "color": "var(--on-muted)",
+        "display": "none",
+        "fontSize": "15px",
+        "lineHeight": "1.4",
+        "margin": "0"
+       },
+       "blockId": "b9c1532e22",
+       "children": [],
+       "classes": [
+        "on-labels"
+       ],
+       "element": "p",
+       "innerHTML": "<a href=\"https://github.com/dawoodjee/notes/releases/latest\" rel=\"noopener\">Beta 0.3.4</a> · Open source · Free forever",
+       "mobileStyles": {
+        "display": "block",
+        "marginTop": "auto",
+        "paddingTop": "32px"
+       },
+       "tabletStyles": {},
+       "blockName": "Labels, phones only"
       }
      ],
      "classes": [],
@@ -294,10 +318,10 @@
      "mobileStyles": {
       "alignItems": "flex-start",
       "textAlign": "left",
-      "padding": "104px 20px 80px",
+      "padding": "clamp(72px, 13svh, 112px) 20px 32px",
       "gap": "0",
       "justifyContent": "flex-start",
-      "minHeight": "0"
+      "minHeight": "100svh"
      },
      "tabletStyles": {
       "padding": "64px 40px",
@@ -322,7 +346,7 @@
      "element": "div",
      "innerHTML": "<picture class=\"on-desktop\"><source srcset=\"/assets/open_notes_website/images/app-desktop-dark-v033.webp\" media=\"(prefers-color-scheme: dark)\"><img src=\"/assets/open_notes_website/images/app-desktop-light-v033.webp\" width=\"1920\" height=\"1110\" alt=\"Notes on a computer: folders, a list of notes, and a travel note open beside them\"></picture><picture class=\"on-phone\"><source srcset=\"/assets/open_notes_website/images/app-phone-dark-v033.webp\" media=\"(prefers-color-scheme: dark)\"><img src=\"/assets/open_notes_website/images/app-phone-light-v033.webp\" width=\"780\" height=\"1688\" alt=\"A packing list on a phone, with two of its four circles ticked\"></picture>",
      "mobileStyles": {
-      "padding": "0 20px"
+      "padding": "32px 20px 0"
      },
      "tabletStyles": {
       "padding": "0 40px"
@@ -976,7 +1000,7 @@
        "mobileStyles": {},
        "tabletStyles": {},
        "children": [],
-       "innerHTML": "Notes by Adam Dawoodjee · <a href=\"https://github.com/dawoodjee/notes/releases/latest\" rel=\"noopener\">Beta 0.3.4</a> · <a href=\"/privacy\">Privacy</a> · <a href=\"/terms\">Terms</a>"
+       "innerHTML": "Notes by Adam Dawoodjee · <span class=\"on-foot-version\"><a href=\"https://github.com/dawoodjee/notes/releases/latest\" rel=\"noopener\">Beta 0.3.4</a> · </span><a href=\"/privacy\">Privacy</a> · <a href=\"/terms\">Terms</a>"
       }
      ],
      "blockName": "Footer"
@@ -996,12 +1020,12 @@
  "doctype": "Builder Page",
  "draft_blocks": null,
  "dynamic_route": 0,
- "head_html": "<style>\n:root { --on-card: #ffffff; --on-fill: #f2f2f4; --on-lift: 0 1px 2px rgba(0, 0, 0, 0.04), 0 8px 24px rgba(0, 0, 0, 0.05); }\n@media (prefers-color-scheme: dark) { :root { --on-card: var(--on-surface); --on-fill: var(--on-bg); --on-lift: none; } }\nhtml:root { font-family: -apple-system, BlinkMacSystemFont, \"SF Pro Text\", \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif; }\nhtml, body { margin: 0; background: var(--on-bg); }\na:focus-visible { outline: 2px solid var(--on-accent); outline-offset: 3px; }\n@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }\nfooter a, .on-legal a:not(.on-choices) { color: inherit; text-decoration: underline; text-underline-offset: 2px; }\n.on-legal ul { margin: 0; padding-left: 1.25em; }\n.on-legal li + li { margin-top: 10px; }\n.on-legal strong { color: var(--on-text); font-weight: 600; }\n.on-choices { display: inline-flex; align-items: center; min-height: 44px; padding: 0 22px; border-radius: 980px; border: 1px solid var(--on-border); color: var(--on-text); text-decoration: none; font-weight: 600; }\nsection div { text-wrap: pretty; }\nh1 { text-wrap: balance; }\n.on-lead { display: block; text-wrap: balance; }\n.on-line:last-child { display: block; }\n@media (max-width: 576px) { .on-line { display: block; } }\n.on-smile img { display: block; width: 148px; height: auto; }\n.on-sign img { width: 56px; }\n.on-story-thought { text-wrap: balance; }\n.on-btn-icon { display: inline-flex; margin-right: 8px; }\n.on-btn-icon svg { width: 18px; height: 18px; }\n.on-choice-go { display: none; }\n@media (max-width: 576px) { .on-choice-icon { display: none; } .on-choice-go { display: inline-flex; color: var(--on-muted); opacity: 0.55; } .on-choice-go svg { width: 15px; height: 15px; } }\n.on-shot > * { position: relative; }\n.on-shot { position: relative; line-height: 0; }\n.on-shot img { display: block; width: 100%; height: auto; border: 1px solid var(--on-border); box-sizing: border-box; }\n.on-desktop img { border-radius: 16px; }\n.on-phone { display: none; }\n.on-phone img { border-radius: 26px; box-shadow: 0 18px 50px rgba(0, 0, 0, 0.35); }\n@media (max-width: 576px) { .on-smile img { width: 112px; } .on-sign img { width: 56px; } .on-desktop { display: none; } .on-shot .on-phone { display: block; position: static; width: 100%; max-width: 400px; aspect-ratio: 7 / 8; overflow: hidden; -webkit-mask-image: linear-gradient(#000 45%, transparent); mask-image: linear-gradient(#000 45%, transparent); } .on-phone img { border-radius: 26px 26px 0 0; box-shadow: none; } }\n/* On phones the picture eases in once you have scrolled to it. Without the\n   script, in print, or with reduced motion on, it is simply there. */\n@media screen and (max-width: 576px) and (prefers-reduced-motion: no-preference) {\n  .on-shot-wait .on-shot .on-phone { opacity: 0; transform: translateY(28px); transition: opacity 1.2s ease, transform 1.2s cubic-bezier(0.4, 0, 0.2, 1); }\n  .on-shot-wait.on-shot-seen .on-shot .on-phone { opacity: 1; transform: none; }\n}\n/* The story opens by itself once its first paragraph has been on screen long\n   enough to read slowly. Without the script, or in print, all of it shows. */\n@media screen {\n  .on-story-wait .on-story-rest { display: grid; grid-template-rows: 0fr; margin-top: -20px; opacity: 0; transition: grid-template-rows 1.4s cubic-bezier(0.4, 0, 0.2, 1), margin-top 1.4s cubic-bezier(0.4, 0, 0.2, 1), opacity 1.4s ease 0.5s; }\n  .on-story-wait .on-story-inner { min-height: 0; overflow: hidden; }\n  .on-story-wait.on-story-open .on-story-rest { grid-template-rows: 1fr; margin-top: 0; opacity: 1; }\n}\n</style>\n<script>\nif (\"IntersectionObserver\" in window) {\n  document.documentElement.classList.add(\"on-shot-wait\");\n  document.addEventListener(\"DOMContentLoaded\", function () {\n    var root = document.documentElement, shot = document.querySelector(\".on-shot\");\n    if (!shot) return;\n    // Counts once its top has risen into the upper 70% of the screen.\n    var look = new IntersectionObserver(function (entries) {\n      if (entries[entries.length - 1].isIntersecting) { root.classList.add(\"on-shot-seen\"); look.disconnect(); }\n    }, { rootMargin: \"0px 0px -30% 0px\" });\n    look.observe(shot);\n  });\n}\ndocument.addEventListener(\"DOMContentLoaded\", function () {\n  var first = document.querySelector(\".on-story-first\");\n  if (!first || !(\"IntersectionObserver\" in window)) return;\n  var letter = first.parentElement;\n  // Two words a second is a slow, careful reader.\n  var left = first.textContent.trim().split(/\\s+/).length / 2 * 1000;\n  var seen = false, since = 0, timer;\n  letter.classList.add(\"on-story-wait\");\n  function open() { letter.classList.add(\"on-story-open\"); watch.disconnect(); document.removeEventListener(\"visibilitychange\", update); }\n  // Only time with the paragraph on screen and the tab in front counts.\n  function update() {\n    var reading = seen && !document.hidden;\n    if (reading && !since) { since = Date.now(); timer = setTimeout(open, left); }\n    if (!reading && since) { clearTimeout(timer); left = Math.max(0, left - (Date.now() - since)); since = 0; }\n  }\n  var watch = new IntersectionObserver(function (entries) { seen = entries[entries.length - 1].intersectionRatio >= 0.8; update(); }, { threshold: [0, 0.8, 1] });\n  watch.observe(first);\n  document.addEventListener(\"visibilitychange\", update);\n});\n</script>\n{% include \"open_notes_website/templates/includes/on_analytics.html\" %}",
+ "head_html": "<style>\n:root { --on-card: #ffffff; --on-fill: #f2f2f4; --on-lift: 0 1px 2px rgba(0, 0, 0, 0.04), 0 8px 24px rgba(0, 0, 0, 0.05); }\n@media (prefers-color-scheme: dark) { :root { --on-card: var(--on-surface); --on-fill: var(--on-bg); --on-lift: none; } }\nhtml:root { font-family: -apple-system, BlinkMacSystemFont, \"SF Pro Text\", \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif; }\nhtml, body { margin: 0; background: var(--on-bg); }\na:focus-visible { outline: 2px solid var(--on-accent); outline-offset: 3px; }\n@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }\nfooter a, .on-legal a:not(.on-choices) { color: inherit; text-decoration: underline; text-underline-offset: 2px; }\n.on-legal ul { margin: 0; padding-left: 1.25em; }\n.on-legal li + li { margin-top: 10px; }\n.on-legal strong { color: var(--on-text); font-weight: 600; }\n.on-choices { display: inline-flex; align-items: center; min-height: 44px; padding: 0 22px; border-radius: 980px; border: 1px solid var(--on-border); color: var(--on-text); text-decoration: none; font-weight: 600; }\nsection div { text-wrap: pretty; }\nh1 { text-wrap: balance; }\n.on-lead { display: block; text-wrap: balance; }\n.on-line:last-child { display: block; }\n@media (max-width: 576px) { .on-line { display: block; } }\n.on-smile img { display: block; width: 148px; height: auto; }\n.on-sign img { width: 56px; }\n.on-story-thought { text-wrap: balance; }\n.on-btn-icon { display: inline-flex; margin-right: 8px; }\n.on-btn-icon svg { width: 18px; height: 18px; }\n.on-labels a { color: inherit; padding: 12px 0; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }\n@media (max-width: 576px) { .on-foot-version { display: none; } }\n.on-choice-go { display: none; }\n@media (max-width: 576px) { .on-choice-icon { display: none; } .on-choice-go { display: inline-flex; color: var(--on-muted); opacity: 0.55; } .on-choice-go svg { width: 15px; height: 15px; } }\n.on-shot > * { position: relative; }\n.on-shot { position: relative; line-height: 0; }\n.on-shot img { display: block; width: 100%; height: auto; border: 1px solid var(--on-border); box-sizing: border-box; }\n.on-desktop img { border-radius: 16px; }\n.on-phone { display: none; }\n.on-phone img { border-radius: 26px; box-shadow: 0 18px 50px rgba(0, 0, 0, 0.35); }\n@media (max-width: 576px) { .on-smile img { width: 112px; } .on-sign img { width: 56px; } .on-desktop { display: none; } .on-shot .on-phone { display: block; position: static; width: 100%; max-width: 400px; aspect-ratio: 7 / 8; overflow: hidden; -webkit-mask-image: linear-gradient(#000 45%, transparent); mask-image: linear-gradient(#000 45%, transparent); } .on-phone img { border-radius: 26px 26px 0 0; box-shadow: none; } }\n/* On phones the picture eases in once you have scrolled to it. Without the\n   script, in print, or with reduced motion on, it is simply there. */\n@media screen and (max-width: 576px) and (prefers-reduced-motion: no-preference) {\n  .on-shot-wait .on-shot .on-phone { opacity: 0; transform: translateY(28px); transition: opacity 1.2s ease, transform 1.2s cubic-bezier(0.4, 0, 0.2, 1); }\n  .on-shot-wait.on-shot-seen .on-shot .on-phone { opacity: 1; transform: none; }\n}\n/* The story opens by itself once its first paragraph has been on screen long\n   enough to read slowly. Without the script, or in print, all of it shows. */\n@media screen {\n  .on-story-wait .on-story-rest { display: grid; grid-template-rows: 0fr; margin-top: -20px; opacity: 0; transition: grid-template-rows 1.4s cubic-bezier(0.4, 0, 0.2, 1), margin-top 1.4s cubic-bezier(0.4, 0, 0.2, 1), opacity 1.4s ease 0.5s; }\n  .on-story-wait .on-story-inner { min-height: 0; overflow: hidden; }\n  .on-story-wait.on-story-open .on-story-rest { grid-template-rows: 1fr; margin-top: 0; opacity: 1; }\n}\n</style>\n<script>\nif (\"IntersectionObserver\" in window) {\n  document.documentElement.classList.add(\"on-shot-wait\");\n  document.addEventListener(\"DOMContentLoaded\", function () {\n    var root = document.documentElement, shot = document.querySelector(\".on-shot\");\n    if (!shot) return;\n    // Counts once its top has risen into the upper 70% of the screen.\n    var look = new IntersectionObserver(function (entries) {\n      if (entries[entries.length - 1].isIntersecting) { root.classList.add(\"on-shot-seen\"); look.disconnect(); }\n    }, { rootMargin: \"0px 0px -30% 0px\" });\n    look.observe(shot);\n  });\n}\ndocument.addEventListener(\"DOMContentLoaded\", function () {\n  var first = document.querySelector(\".on-story-first\");\n  if (!first || !(\"IntersectionObserver\" in window)) return;\n  var letter = first.parentElement;\n  // Two words a second is a slow, careful reader.\n  var left = first.textContent.trim().split(/\\s+/).length / 2 * 1000;\n  var seen = false, since = 0, timer;\n  letter.classList.add(\"on-story-wait\");\n  function open() { letter.classList.add(\"on-story-open\"); watch.disconnect(); document.removeEventListener(\"visibilitychange\", update); }\n  // Only time with the paragraph on screen and the tab in front counts.\n  function update() {\n    var reading = seen && !document.hidden;\n    if (reading && !since) { since = Date.now(); timer = setTimeout(open, left); }\n    if (!reading && since) { clearTimeout(timer); left = Math.max(0, left - (Date.now() - since)); since = 0; }\n  }\n  var watch = new IntersectionObserver(function (entries) { seen = entries[entries.length - 1].intersectionRatio >= 0.8; update(); }, { threshold: [0, 0.8, 1] });\n  watch.observe(first);\n  document.addEventListener(\"visibilitychange\", update);\n});\n</script>\n{% include \"open_notes_website/templates/includes/on_analytics.html\" %}",
  "idx": 0,
  "is_standard": 1,
  "is_template": 0,
  "meta_description": "A minimal, private notes app for iPhone, iPad, Android and the web. Open source, free forever.",
- "modified": "2026-12-23 18:44:58.000000",
+ "modified": "2026-12-23 18:48:11.000000",
  "modified_by": "Administrator",
  "name": "open-notes",
  "owner": "Administrator",
