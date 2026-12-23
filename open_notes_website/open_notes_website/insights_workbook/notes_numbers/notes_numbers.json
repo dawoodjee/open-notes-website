@@ -1,0 +1,534 @@
+{
+ "creation": "2026-12-24 01:10:00.000000",
+ "modified": "2026-12-24 02:00:00.000000",
+ "modified_by": "Administrator",
+ "owner": "Administrator",
+ "docstatus": 0,
+ "doctype": "Insights Workbook",
+ "name": "notes-numbers",
+ "title": "Notes Numbers",
+ "is_standard": 1,
+ "module": "Open Notes Website",
+ "folders": [],
+ "queries": {
+  "notes-path-steps": {
+   "name": "notes-path-steps",
+   "title": "Visit to account",
+   "folder": null,
+   "sort_order": 0,
+   "use_live_connection": 1,
+   "is_script_query": 0,
+   "is_builder_query": 1,
+   "is_native_query": 0,
+   "operations": [
+    {
+     "type": "source",
+     "table": {
+      "type": "table",
+      "data_source": "Site DB",
+      "table_name": "tabNotes Daily Total"
+     }
+    },
+    {
+     "type": "select",
+     "column_names": [
+      "day",
+      "measure",
+      "detail",
+      "total"
+     ]
+    },
+    {
+     "type": "filter_group",
+     "logical_operator": "And",
+     "filters": [
+      {
+       "type": "filter",
+       "column": {
+        "type": "column",
+        "column_name": "measure"
+       },
+       "operator": "in",
+       "value": [
+        "visitors",
+        "clicks",
+        "signups"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "filter_group",
+     "logical_operator": "Or",
+     "filters": [
+      {
+       "type": "filter",
+       "column": {
+        "type": "column",
+        "column_name": "measure"
+       },
+       "operator": "in",
+       "value": [
+        "visitors",
+        "signups"
+       ]
+      },
+      {
+       "type": "filter",
+       "column": {
+        "type": "column",
+        "column_name": "detail"
+       },
+       "operator": "in",
+       "value": [
+        "Web",
+        "Android",
+        "iOS"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mutate",
+     "new_name": "step",
+     "data_type": "String",
+     "expression": {
+      "type": "expression",
+      "expression": "cases((measure == 'visitors', '1. Visited'), (measure == 'clicks', '2. Chose a version'), else_='3. Signed up')"
+     }
+    }
+   ]
+  },
+  "notes-source-days": {
+   "name": "notes-source-days",
+   "title": "Visitors by source",
+   "folder": null,
+   "sort_order": 1,
+   "use_live_connection": 1,
+   "is_script_query": 0,
+   "is_builder_query": 1,
+   "is_native_query": 0,
+   "operations": [
+    {
+     "type": "source",
+     "table": {
+      "type": "table",
+      "data_source": "Site DB",
+      "table_name": "tabNotes Daily Total"
+     }
+    },
+    {
+     "type": "select",
+     "column_names": [
+      "day",
+      "measure",
+      "detail",
+      "total"
+     ]
+    },
+    {
+     "type": "filter_group",
+     "logical_operator": "And",
+     "filters": [
+      {
+       "type": "filter",
+       "column": {
+        "type": "column",
+        "column_name": "measure"
+       },
+       "operator": "in",
+       "value": [
+        "source"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "notes-link-days": {
+   "name": "notes-link-days",
+   "title": "Visitors by share link",
+   "folder": null,
+   "sort_order": 2,
+   "use_live_connection": 1,
+   "is_script_query": 0,
+   "is_builder_query": 1,
+   "is_native_query": 0,
+   "operations": [
+    {
+     "type": "source",
+     "table": {
+      "type": "table",
+      "data_source": "Site DB",
+      "table_name": "tabNotes Daily Total"
+     }
+    },
+    {
+     "type": "select",
+     "column_names": [
+      "day",
+      "measure",
+      "detail",
+      "total"
+     ]
+    },
+    {
+     "type": "filter_group",
+     "logical_operator": "And",
+     "filters": [
+      {
+       "type": "filter",
+       "column": {
+        "type": "column",
+        "column_name": "measure"
+       },
+       "operator": "in",
+       "value": [
+        "campaign"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "notes-active-days": {
+   "name": "notes-active-days",
+   "title": "Active accounts",
+   "folder": null,
+   "sort_order": 3,
+   "use_live_connection": 1,
+   "is_script_query": 0,
+   "is_builder_query": 1,
+   "is_native_query": 0,
+   "operations": [
+    {
+     "type": "source",
+     "table": {
+      "type": "table",
+      "data_source": "Site DB",
+      "table_name": "tabNotes Daily Total"
+     }
+    },
+    {
+     "type": "select",
+     "column_names": [
+      "day",
+      "measure",
+      "detail",
+      "total"
+     ]
+    },
+    {
+     "type": "filter_group",
+     "logical_operator": "And",
+     "filters": [
+      {
+       "type": "filter",
+       "column": {
+        "type": "column",
+        "column_name": "measure"
+       },
+       "operator": "in",
+       "value": [
+        "active_1",
+        "active_7",
+        "active_30"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mutate",
+     "new_name": "active",
+     "data_type": "String",
+     "expression": {
+      "type": "expression",
+      "expression": "cases((measure == 'active_1', 'That day'), (measure == 'active_7', 'Last 7 days'), else_='Last 30 days')"
+     }
+    }
+   ]
+  }
+ },
+ "charts": {
+  "notes-path": {
+   "name": "notes-path",
+   "title": "From visit to account",
+   "query": "notes-path-steps",
+   "folder": null,
+   "sort_order": 0,
+   "chart_type": "Funnel",
+   "config": {
+    "filters": {
+     "filters": [],
+     "logical_operator": "And"
+    },
+    "limit": 100,
+    "order_by": [
+     {
+      "column": {
+       "type": "column",
+       "column_name": "step"
+      },
+      "direction": "asc"
+     }
+    ],
+    "label_column": {
+     "column_name": "step",
+     "data_type": "String",
+     "dimension_name": "step",
+     "label": "step",
+     "value": "step"
+    },
+    "value_column": {
+     "aggregation": "sum",
+     "column_name": "total",
+     "data_type": "Decimal",
+     "label": "People",
+     "measure_name": "People",
+     "value": "People"
+    }
+   }
+  },
+  "notes-sources": {
+   "name": "notes-sources",
+   "title": "Where visitors came from",
+   "query": "notes-source-days",
+   "folder": null,
+   "sort_order": 1,
+   "chart_type": "Row",
+   "config": {
+    "filters": {
+     "filters": [],
+     "logical_operator": "And"
+    },
+    "limit": 100,
+    "order_by": [
+     {
+      "column": {
+       "type": "column",
+       "column_name": "Visitors"
+      },
+      "direction": "desc"
+     }
+    ],
+    "x_axis": {
+     "dimension": {
+      "column_name": "detail",
+      "data_type": "String",
+      "dimension_name": "detail",
+      "label": "detail",
+      "value": "detail"
+     }
+    },
+    "y_axis": {
+     "series": [
+      {
+       "type": "bar",
+       "measure": {
+        "aggregation": "sum",
+        "column_name": "total",
+        "data_type": "Decimal",
+        "label": "Visitors",
+        "measure_name": "Visitors",
+        "value": "Visitors"
+       }
+      }
+     ],
+     "show_data_labels": true
+    },
+    "split_by": {}
+   }
+  },
+  "notes-active": {
+   "name": "notes-active",
+   "title": "Active accounts",
+   "query": "notes-active-days",
+   "folder": null,
+   "sort_order": 2,
+   "chart_type": "Line",
+   "config": {
+    "filters": {
+     "filters": [],
+     "logical_operator": "And"
+    },
+    "limit": 100,
+    "order_by": [
+     {
+      "column": {
+       "type": "column",
+       "column_name": "day"
+      },
+      "direction": "asc"
+     }
+    ],
+    "x_axis": {
+     "dimension": {
+      "column_name": "day",
+      "data_type": "Date",
+      "dimension_name": "day",
+      "label": "day",
+      "value": "day",
+      "granularity": "day"
+     }
+    },
+    "y_axis": {
+     "series": [
+      {
+       "type": "line",
+       "measure": {
+        "aggregation": "sum",
+        "column_name": "total",
+        "data_type": "Decimal",
+        "label": "Accounts",
+        "measure_name": "Accounts",
+        "value": "Accounts"
+       }
+      }
+     ],
+     "min": 0
+    },
+    "split_by": {
+     "dimension": {
+      "column_name": "active",
+      "data_type": "String",
+      "dimension_name": "active",
+      "label": "active",
+      "value": "active"
+     }
+    }
+   }
+  },
+  "notes-links": {
+   "name": "notes-links",
+   "title": "Share links compared",
+   "query": "notes-link-days",
+   "folder": null,
+   "sort_order": 3,
+   "chart_type": "Row",
+   "config": {
+    "filters": {
+     "filters": [],
+     "logical_operator": "And"
+    },
+    "limit": 100,
+    "order_by": [
+     {
+      "column": {
+       "type": "column",
+       "column_name": "Visitors"
+      },
+      "direction": "desc"
+     }
+    ],
+    "x_axis": {
+     "dimension": {
+      "column_name": "detail",
+      "data_type": "String",
+      "dimension_name": "detail",
+      "label": "detail",
+      "value": "detail"
+     }
+    },
+    "y_axis": {
+     "series": [
+      {
+       "type": "bar",
+       "measure": {
+        "aggregation": "sum",
+        "column_name": "total",
+        "data_type": "Decimal",
+        "label": "Visitors",
+        "measure_name": "Visitors",
+        "value": "Visitors"
+       }
+      }
+     ],
+     "show_data_labels": true
+    },
+    "split_by": {}
+   }
+  }
+ },
+ "dashboards": {
+  "notes-working": {
+   "name": "notes-working",
+   "title": "Is Notes working?",
+   "visible_to_roles": [
+    {
+     "role": "System Manager"
+    }
+   ],
+   "items": [
+    {
+     "layout": {
+      "i": "when",
+      "x": 0,
+      "y": 0,
+      "w": 5,
+      "h": 2,
+      "moved": false
+     },
+     "type": "filter",
+     "filter_name": "When",
+     "filter_type": "Date",
+     "links": {
+      "notes-path": "`notes-path-steps`.`day`",
+      "notes-sources": "`notes-source-days`.`day`",
+      "notes-active": "`notes-active-days`.`day`",
+      "notes-links": "`notes-link-days`.`day`"
+     },
+     "default_operator": "within",
+     "default_value": "Last 29 Days (include current)"
+    },
+    {
+     "layout": {
+      "i": "path",
+      "x": 0,
+      "y": 2,
+      "w": 10,
+      "h": 16,
+      "moved": false
+     },
+     "type": "chart",
+     "chart": "notes-path"
+    },
+    {
+     "layout": {
+      "i": "sources",
+      "x": 10,
+      "y": 2,
+      "w": 10,
+      "h": 16,
+      "moved": false
+     },
+     "type": "chart",
+     "chart": "notes-sources"
+    },
+    {
+     "layout": {
+      "i": "active",
+      "x": 0,
+      "y": 18,
+      "w": 20,
+      "h": 16,
+      "moved": false
+     },
+     "type": "chart",
+     "chart": "notes-active"
+    },
+    {
+     "layout": {
+      "i": "links",
+      "x": 0,
+      "y": 34,
+      "w": 20,
+      "h": 14,
+      "moved": false
+     },
+     "type": "chart",
+     "chart": "notes-links"
+    }
+   ]
+  }
+ }
+}

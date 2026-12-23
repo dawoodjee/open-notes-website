@@ -1,0 +1,18 @@
+{
+ "creation": "2026-12-24 02:40:00.000000",
+ "docstatus": 0,
+ "doctype": "Number Card",
+ "filters_json": "{\"show\": \"active_1\"}",
+ "idx": 0,
+ "is_public": 1,
+ "is_standard": 1,
+ "label": "Active today",
+ "method": "open_notes_website.numbers.desk.card",
+ "modified": "2026-12-24 02:40:00.000000",
+ "modified_by": "Administrator",
+ "module": "Open Notes Website",
+ "name": "Notes active 1",
+ "owner": "Administrator",
+ "show_percentage_stats": 0,
+ "type": "Custom"
+}
