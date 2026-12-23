@@ -70,7 +70,7 @@
         "fontSize": "clamp(33px, 10.6vw, 46px)",
         "fontWeight": "700",
         "lineHeight": "1.08",
-        "marginTop": "32px"
+        "marginTop": "40px"
        },
        "tabletStyles": {
         "fontSize": "clamp(52px, 9vw, 76px)",
@@ -94,7 +94,7 @@
        "innerHTML": "<span class=\"on-line\">Notes for all your devices.</span> <span class=\"on-line\">Minimal like Apple Notes.</span> <span class=\"on-line\">Private enough for your innermost secrets.</span>",
        "mobileStyles": {
         "fontSize": "clamp(15px, 4.5vw, 18px)",
-        "marginTop": "18px"
+        "marginTop": "20px"
        },
        "tabletStyles": {
         "fontSize": "clamp(19px, 2.7vw, 22px)",
@@ -254,7 +254,7 @@
        "element": "div",
        "mobileStyles": {
         "gap": "8px",
-        "marginTop": "32px"
+        "marginTop": "40px"
        },
        "tabletStyles": {
         "marginTop": "40px"
@@ -267,7 +267,7 @@
      "mobileStyles": {
       "alignItems": "flex-start",
       "textAlign": "left",
-      "padding": "72px 20px 56px",
+      "padding": "104px 20px 80px",
       "gap": "0",
       "justifyContent": "flex-start",
       "minHeight": "0"
@@ -1003,7 +1003,7 @@
  "is_standard": 1,
  "is_template": 0,
  "meta_description": "A minimal, private notes app for iPhone, iPad, Android and the web. Open source, free forever.",
- "modified": "2026-12-23 18:21:55.000000",
+ "modified": "2026-12-23 18:24:08.000000",
  "modified_by": "Administrator",
  "name": "open-notes",
  "owner": "Administrator",
