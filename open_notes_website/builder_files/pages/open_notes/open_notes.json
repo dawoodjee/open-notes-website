@@ -487,7 +487,7 @@
        "children": [],
        "classes": [],
        "element": "p",
-       "innerHTML": "<span class=\"on-pill\"><a class=\"on-version\" href=\"https://github.com/dawoodjee/notes/releases/latest\" rel=\"noopener\">Beta 0.3.3</a></span><span class=\"on-pill\">Open source</span><span class=\"on-pill\">Free forever</span>",
+       "innerHTML": "<span class=\"on-pill\"><a class=\"on-version\" href=\"https://github.com/dawoodjee/notes/releases/latest\" rel=\"noopener\">Beta 0.3.4</a></span><span class=\"on-pill\">Open source</span><span class=\"on-pill\">Free forever</span>",
        "mobileStyles": {
         "justifyContent": "center",
         "marginTop": "12px"
@@ -1217,7 +1217,7 @@
  "is_standard": 1,
  "is_template": 0,
  "meta_description": "A minimal, private notes app for iPhone, iPad, Android and the web. Open source, free forever.",
- "modified": "2026-12-23 17:52:24.000000",
+ "modified": "2026-12-23 18:00:25.000000",
  "modified_by": "Administrator",
  "name": "open-notes",
  "owner": "Administrator",
