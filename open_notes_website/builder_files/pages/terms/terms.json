@@ -13,7 +13,7 @@
  "is_standard": 1,
  "is_template": 0,
  "meta_description": "The terms for the Notes sync service and this website.",
- "modified": "2026-12-22 08:02:41.000000",
+ "modified": "2026-12-23 10:18:24.000000",
  "modified_by": "Administrator",
  "name": "terms",
  "owner": "Administrator",
@@ -667,6 +667,6 @@
    ]
   }
  ],
- "favicon": "/assets/open_notes_website/images/icon-192.png",
+ "favicon": "/assets/open_notes_website/images/favicon.svg",
  "meta_image": "/assets/open_notes_website/images/share-v033.jpg"
 }
