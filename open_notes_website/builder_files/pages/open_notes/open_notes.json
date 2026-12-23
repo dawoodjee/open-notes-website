@@ -1175,7 +1175,7 @@
  "is_standard": 1,
  "is_template": 0,
  "meta_description": "A minimal, private notes app for iPhone, iPad, Android and the web. Open source, free forever.",
- "modified": "2026-12-23 09:07:14.000000",
+ "modified": "2026-12-23 10:18:24.000000",
  "modified_by": "Administrator",
  "name": "open-notes",
  "owner": "Administrator",
@@ -1186,6 +1186,6 @@
  "project_folder": "open_notes_website",
  "published": 1,
  "route": "open-notes",
- "favicon": "/assets/open_notes_website/images/icon-192.png",
+ "favicon": "/assets/open_notes_website/images/favicon.svg",
  "meta_image": "/assets/open_notes_website/images/share-v033.jpg"
 }
