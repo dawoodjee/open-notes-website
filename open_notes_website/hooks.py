@@ -285,3 +285,7 @@ scheduler_events = {
 	"hourly": ["open_notes_website.numbers.count.save_waiting"],
 	"cron": {"15 */6 * * *": ["open_notes_website.numbers.fetch.fetch_all"]},
 }
+
+# The two text blocks on Desk's "Notes Numbers" page. Frappe imports the page,
+# its cards and its charts from files by itself, but not this kind.
+importable_doctypes = ["custom_html_block"]

@@ -1,0 +1,21 @@
+{
+ "app": "open_notes_website",
+ "creation": "2026-12-23 22:05:00.000000",
+ "docstatus": 0,
+ "doctype": "Desktop Icon",
+ "hidden": 0,
+ "icon": "chart",
+ "icon_type": "Link",
+ "idx": 0,
+ "label": "Notes Numbers",
+ "link_to": "Notes Numbers",
+ "link_type": "Workspace Sidebar",
+ "modified": "2026-12-23 22:05:00.000000",
+ "modified_by": "Administrator",
+ "name": "Notes Numbers",
+ "owner": "Administrator",
+ "parent_icon": "",
+ "restrict_removal": 0,
+ "roles": [],
+ "standard": 1
+}

@@ -1,0 +1,20 @@
+{
+ "creation": "2026-12-23 22:05:00.000000",
+ "docstatus": 0,
+ "doctype": "Custom HTML Block",
+ "html": "<div class=\"box\"><h3></h3><p class=\"why\"></p><p class=\"late\"></p></div>",
+ "idx": 0,
+ "modified": "2026-12-23 22:05:00.000000",
+ "modified_by": "Administrator",
+ "module": "Open Notes Website",
+ "name": "Notes fit",
+ "owner": "Administrator",
+ "private": 0,
+ "roles": [
+  {
+   "role": "System Manager"
+  }
+ ],
+ "script": "frappe.xcall(\"open_notes_website.numbers.desk.summary\").then((found) => {\n\troot_element.querySelector(\"h3\").textContent = found.fit.word;\n\troot_element.querySelector(\".why\").textContent = found.fit.why;\n\troot_element.querySelector(\".late\").textContent = [\n\t\tfound.counting_since ? `Counting visits since ${found.counting_since}.` : \"No visits counted yet.\",\n\t\t...found.late,\n\t].join(\" \");\n});\n",
+ "style": ".box { padding: 20px 24px; border: 1px solid var(--border-color); border-radius: 12px; color: var(--text-color); }\nh3 { margin: 0; font-size: 24px; line-height: 1.3; letter-spacing: -0.01em; font-weight: 600; }\np { margin: 6px 0 0; max-width: 68ch; font-size: 15px; line-height: 1.5; color: var(--text-muted); }\nul { margin: 0; padding-left: 1.2em; font-size: 15px; line-height: 1.5; }\nli + li { margin-top: 6px; }\n"
+}

@@ -11,8 +11,9 @@ import frappe
 from frappe.tests import IntegrationTestCase
 from frappe.utils import getdate, set_request, today
 
-from open_notes_website.numbers import count, fetch, totals
-from open_notes_website.www import numbers as page
+from open_notes_website.numbers import count, desk, fetch, totals
+from open_notes_website.numbers import story as page
+from open_notes_website.www import numbers as numbers_page
 
 PHONE = "Mozilla/5.0 (iPhone; CPU iPhone OS 27_0 like Mac OS X) AppleWebKit/605.1.15 Version/27.0 Safari/604.1"
 LAPTOP = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/146.0 Safari/537.36"
@@ -105,15 +106,15 @@ class IntegrationTestNotesDailyTotal(IntegrationTestCase):
 		self.assertNotIn("jo", json.dumps(frappe.get_all("Web Page View", fields=["*"]), default=str))
 
 	def test_every_share_link_is_counted_under_its_name(self):
-		for number, (_name, label) in enumerate(page.SHARE):
+		for number, (_name, label) in enumerate(numbers_page.SHARE):
 			self.browse(ip=f"203.0.113.{number}")
 			self.visit(source=label, campaign="launch")
 		self.browse(ip="203.0.113.99", agent=f"{PHONE} Telegram-Android/12.2")
 		self.visit(source="telegram")
 		count.save_waiting()
 		found = totals.between("source", today(), today())
-		self.assertEqual(found, {label: 2 if label == "telegram" else 1 for _name, label in page.SHARE})
-		self.assertEqual(self.total("campaign", "launch"), len(page.SHARE))
+		self.assertEqual(found, {label: 2 if label == "telegram" else 1 for _name, label in numbers_page.SHARE})
+		self.assertEqual(self.total("campaign", "launch"), len(numbers_page.SHARE))
 
 	def test_nothing_saved_says_who_or_when(self):
 		self.browse()
@@ -219,6 +220,59 @@ class IntegrationTestNotesDailyTotal(IntegrationTestCase):
 		self.assertIsNone(page.story(90)["visitors_change"])  # the period before is only half counted
 
 	def test_the_page_is_private(self):
-		self.assertRaises(frappe.Redirect, page.get_context, frappe._dict())
+		self.assertRaises(frappe.Redirect, numbers_page.get_context, frappe._dict())
 		frappe.set_user("test@example.com")
-		self.assertRaises(frappe.PermissionError, page.get_context, frappe._dict())
+		self.assertRaises(frappe.PermissionError, numbers_page.get_context, frappe._dict())
+
+	def test_desk_says_the_same_as_the_page(self):
+		for name, n in {"accounts": 40, "with_note": 30, "active_7": 12, "older_than_28": 20, "stayed_28": 9}.items():
+			totals.put(today(), name, count=n)
+		totals.put(today(), "signups", count=6)
+		totals.put(today(), "downloads", "Android", 25)
+		totals.add(today(), "visits", "/", 80)
+		totals.add(today(), "visitors", count=50)
+		totals.add(today(), "clicks", "Web", 10)
+		totals.add(today(), "clicks", "Source Code", 2)
+		frappe.set_user("Administrator")
+		found = page.story(30)
+
+		def card(name):
+			return desk.card({"show": name})
+
+		self.assertEqual((card("visitors"), card("chose"), card("with_note")), ("50", "10 (20%)", "30 (75%)"))
+		self.assertEqual((card("active_7"), card("stayed_28"), card("downloads")), ("12", "9 of 20", "25"))
+		self.assertEqual(card("quiet"), "–")  # never answered is not zero
+		self.assertEqual(desk.summary()["fit"], found["fit"])
+		steps = [("Visitors", 50), ("Chose Web, Android or iOS", 10), ("Downloads, ever", 25), ("Signed up", 6)]
+		self.assertEqual(desk.ranked("path"), steps)
+		self.assertEqual(desk.ranked("buttons"), [("Web", 10), ("Source Code", 2)])
+
+	def test_a_day_without_an_answer_keeps_the_last_number(self):
+		for days_ago, n in ((40, 7), (4, 9), (1, 11)):
+			totals.put(getdate(today()) - timedelta(days=days_ago), "active_7", count=n)
+		frappe.set_user("Administrator")
+		drawn = desk.chart({"show": "active", "days": "7"})
+		week = next(d["values"] for d in drawn["datasets"] if d["name"] == "Last 7 days")
+		self.assertEqual(week, [7, 7, 9, 9, 9, 11, 11])
+
+	def test_every_chart_and_card_draws_with_nothing_counted(self):
+		frappe.set_user("Administrator")
+		for name in desk.CHARTS:
+			self.assertIsInstance(desk.chart({"show": name}), dict)
+		for name in ("path", "sources", "campaigns", "buttons"):
+			self.assertIsInstance(desk.ranked(name), list)
+		for name in desk.FIGURES:
+			self.assertIsInstance(desk.card({"show": name}), str)
+
+	def test_desk_is_private(self):
+		from open_notes_website.open_notes_website.dashboard_chart_source.notes_numbers import notes_numbers
+
+		for user in ("Guest", "test@example.com"):
+			frappe.set_user(user)
+			for ask in (
+				desk.summary,
+				lambda: desk.card({"show": "visitors"}),
+				lambda: desk.ranked("sources"),
+				lambda: notes_numbers.get({"show": "visitors"}),
+			):
+				self.assertRaises(frappe.PermissionError, ask)

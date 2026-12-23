@@ -1,0 +1,77 @@
+{
+ "app": "open_notes_website",
+ "creation": "2026-12-23 22:05:00.000000",
+ "docstatus": 0,
+ "doctype": "Workspace Sidebar",
+ "header_icon": "chart",
+ "idx": 0,
+ "items": [
+  {
+   "child": 0,
+   "collapsible": 1,
+   "icon": "chart",
+   "indent": 0,
+   "keep_closed": 0,
+   "label": "Numbers",
+   "link_to": "Notes Numbers",
+   "link_type": "Workspace",
+   "show_arrow": 0,
+   "type": "Link"
+  },
+  {
+   "child": 0,
+   "collapsible": 1,
+   "icon": "list",
+   "indent": 0,
+   "keep_closed": 0,
+   "label": "Daily totals",
+   "link_to": "Notes Daily Total",
+   "link_type": "DocType",
+   "show_arrow": 0,
+   "type": "Link"
+  },
+  {
+   "child": 0,
+   "collapsible": 1,
+   "icon": "smartphone",
+   "indent": 0,
+   "keep_closed": 0,
+   "label": "At a glance",
+   "link_type": "URL",
+   "show_arrow": 0,
+   "type": "Link",
+   "url": "/numbers"
+  },
+  {
+   "child": 0,
+   "collapsible": 1,
+   "icon": "web",
+   "indent": 0,
+   "keep_closed": 0,
+   "label": "Website",
+   "link_type": "URL",
+   "show_arrow": 0,
+   "type": "Link",
+   "url": "/open-notes"
+  },
+  {
+   "child": 0,
+   "collapsible": 1,
+   "icon": "settings",
+   "indent": 0,
+   "keep_closed": 0,
+   "label": "Website settings",
+   "link_to": "Open Notes Website Settings",
+   "link_type": "DocType",
+   "show_arrow": 0,
+   "type": "Link"
+  }
+ ],
+ "modified": "2026-12-23 22:05:00.000000",
+ "modified_by": "Administrator",
+ "module": "Open Notes Website",
+ "name": "Notes Numbers",
+ "owner": "Administrator",
+ "standard": 1,
+ "title": "Notes Numbers"
+}
