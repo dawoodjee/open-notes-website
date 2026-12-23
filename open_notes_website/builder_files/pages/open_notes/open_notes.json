@@ -201,7 +201,10 @@
             "minWidth": "124px",
             "whiteSpace": "nowrap"
            },
-           "tabletStyles": {},
+           "tabletStyles": {
+            "padding": "12px clamp(14px, 2.6vw, 22px)",
+            "whiteSpace": "nowrap"
+           },
            "visibilityCondition": {
             "comesFrom": "dataScript",
             "key": "web_url"
@@ -229,7 +232,9 @@
           "borderBottom": "1px solid var(--on-border)",
           "boxShadow": "none"
          },
-         "tabletStyles": {},
+         "tabletStyles": {
+          "padding": "clamp(14px, calc(7.3vw - 28px), 28px)"
+         },
          "blockName": "Web"
         },
         {
@@ -330,7 +335,10 @@
             "minWidth": "124px",
             "whiteSpace": "nowrap"
            },
-           "tabletStyles": {},
+           "tabletStyles": {
+            "padding": "12px clamp(14px, 2.6vw, 22px)",
+            "whiteSpace": "nowrap"
+           },
            "visibilityCondition": {
             "comesFrom": "dataScript",
             "key": "android_url"
@@ -358,7 +366,9 @@
           "borderBottom": "1px solid var(--on-border)",
           "boxShadow": "none"
          },
-         "tabletStyles": {},
+         "tabletStyles": {
+          "padding": "clamp(14px, calc(7.3vw - 28px), 28px)"
+         },
          "blockName": "Android"
         },
         {
@@ -437,7 +447,10 @@
             "minWidth": "124px",
             "whiteSpace": "nowrap"
            },
-           "tabletStyles": {}
+           "tabletStyles": {
+            "padding": "12px clamp(14px, 2.6vw, 22px)",
+            "whiteSpace": "nowrap"
+           }
           }
          ],
          "classes": [],
@@ -452,7 +465,9 @@
           "borderRadius": "0",
           "boxShadow": "none"
          },
-         "tabletStyles": {},
+         "tabletStyles": {
+          "padding": "clamp(14px, calc(7.3vw - 28px), 28px)"
+         },
          "blockName": "iPhone and iPad"
         }
        ],
@@ -470,9 +485,7 @@
         "borderRadius": "22px",
         "boxShadow": "var(--on-lift)"
        },
-       "tabletStyles": {
-        "gridTemplateColumns": "1fr"
-       }
+       "tabletStyles": {}
       },
       {
        "attributes": {},
@@ -1175,7 +1188,7 @@
  "is_standard": 1,
  "is_template": 0,
  "meta_description": "A minimal, private notes app for iPhone, iPad, Android and the web. Open source, free forever.",
- "modified": "2026-12-23 17:54:20.000000",
+ "modified": "2026-12-23 17:56:29.000000",
  "modified_by": "Administrator",
  "name": "open-notes",
  "owner": "Administrator",
