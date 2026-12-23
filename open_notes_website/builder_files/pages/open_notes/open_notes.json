@@ -27,7 +27,7 @@
       "flexDirection": "column",
       "gap": "28px",
       "maxWidth": "960px",
-      "padding": "120px 24px 88px",
+      "padding": "112px 24px 88px",
       "width": "100%"
      },
      "blockId": "4b3ddea6c7",
@@ -45,9 +45,11 @@
        "element": "div",
        "innerHTML": "<picture class=\"on-smile\"><source srcset=\"/assets/open_notes_website/images/smile-dark.webp\" media=\"(prefers-color-scheme: dark)\"><img src=\"/assets/open_notes_website/images/smile-light.webp\" width=\"480\" height=\"107\" alt=\"Notes\"></picture>",
        "mobileStyles": {
-        "marginBottom": "24px"
+        "marginBottom": "0"
        },
-       "tabletStyles": {}
+       "tabletStyles": {
+        "marginBottom": "0"
+       }
       },
       {
        "attributes": {},
@@ -65,12 +67,15 @@
        "element": "h1",
        "innerHTML": "A calm place to think in the AI age.",
        "mobileStyles": {
-        "fontSize": "33px",
-        "fontWeight": "600",
-        "lineHeight": "1.15"
+        "fontSize": "clamp(33px, 10.6vw, 46px)",
+        "fontWeight": "700",
+        "lineHeight": "1.08",
+        "marginTop": "40px"
        },
        "tabletStyles": {
-        "fontSize": "56px"
+        "fontSize": "clamp(52px, 9vw, 76px)",
+        "lineHeight": "1.05",
+        "marginTop": "44px"
        }
       },
       {
@@ -88,435 +93,218 @@
        "element": "p",
        "innerHTML": "<span class=\"on-line\">Notes for all your devices.</span> <span class=\"on-line\">Minimal like Apple Notes.</span> <span class=\"on-line\">Private enough for your innermost secrets.</span>",
        "mobileStyles": {
-        "fontSize": "16px"
+        "fontSize": "clamp(15px, 4.5vw, 18px)",
+        "marginTop": "20px"
        },
-       "tabletStyles": {}
-      },
-      {
-       "attributes": {},
-       "baseStyles": {
-        "display": "grid",
-        "gap": "16px",
-        "gridTemplateColumns": "1fr 1fr 1fr",
-        "marginTop": "52px",
-        "width": "100%"
-       },
-       "blockId": "01d0cd8999",
-       "children": [
-        {
-         "attributes": {},
-         "baseStyles": {
-          "background": "var(--on-card)",
-          "border": "1px solid var(--on-border)",
-          "borderRadius": "20px",
-          "boxSizing": "border-box",
-          "display": "flex",
-          "flexDirection": "column",
-          "gap": "18px",
-          "padding": "28px",
-          "position": "relative",
-          "boxShadow": "var(--on-lift)"
-         },
-         "blockId": "7d95781d1c",
-         "children": [
-          {
-           "attributes": {},
-           "baseStyles": {
-            "color": "var(--on-text)",
-            "fontSize": "21px",
-            "fontWeight": "600",
-            "lineHeight": "1.3",
-            "margin": "0",
-            "display": "flex",
-            "alignItems": "center"
-           },
-           "blockId": "e7b17f7209",
-           "children": [],
-           "classes": [],
-           "element": "h2",
-           "innerHTML": "<span class=\"on-title-icon\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20\"/><path d=\"M2 12h20\"/></svg></span>Web",
-           "mobileStyles": {
-            "fontSize": "17px"
-           },
-           "tabletStyles": {}
-          },
-          {
-           "attributes": {},
-           "baseStyles": {
-            "color": "var(--on-muted)",
-            "fontSize": "17px",
-            "lineHeight": "1.55",
-            "margin": "0"
-           },
-           "blockId": "0cc4888931",
-           "children": [],
-           "classes": [],
-           "element": "p",
-           "innerHTML": "Built, and opening soon.",
-           "mobileStyles": {},
-           "tabletStyles": {},
-           "visibilityCondition": {
-            "comesFrom": "dataScript",
-            "key": "web_pending"
-           }
-          },
-          {
-           "attributes": {
-            "href": "#",
-            "rel": "noopener",
-            "target": "_blank",
-            "aria-label": "Open the web app"
-           },
-           "baseStyles": {
-            "alignItems": "center",
-            "background": "var(--on-accent)",
-            "border": "1px solid var(--on-accent)",
-            "borderRadius": "980px",
-            "boxSizing": "border-box",
-            "color": "var(--on-on-accent)",
-            "display": "inline-flex",
-            "fontSize": "17px",
-            "fontWeight": "600",
-            "hover:opacity": "0.75",
-            "justifyContent": "center",
-            "minHeight": "44px",
-            "padding": "12px 22px",
-            "textDecoration": "none",
-            "transition": "opacity 0.2s cubic-bezier(0.4, 0, 0.2, 1)",
-            "marginTop": "auto",
-            "alignSelf": "flex-start"
-           },
-           "blockId": "84bffe4fc0",
-           "blockName": "Open the web app",
-           "children": [],
-           "classes": [],
-           "element": "a",
-           "innerHTML": "Open",
-           "mobileStyles": {
-            "marginLeft": "auto",
-            "marginTop": "0",
-            "alignSelf": "center",
-            "fontSize": "15px",
-            "padding": "10px 14px",
-            "minWidth": "124px",
-            "whiteSpace": "nowrap"
-           },
-           "tabletStyles": {
-            "padding": "12px clamp(14px, 2.6vw, 22px)",
-            "whiteSpace": "nowrap"
-           },
-           "visibilityCondition": {
-            "comesFrom": "dataScript",
-            "key": "web_url"
-           },
-           "dynamicValues": [
-            {
-             "comesFrom": "dataScript",
-             "key": "web_url",
-             "property": "href",
-             "type": "attribute"
-            }
-           ]
-          }
-         ],
-         "classes": [],
-         "element": "div",
-         "mobileStyles": {
-          "flexDirection": "row",
-          "alignItems": "center",
-          "gap": "12px",
-          "padding": "14px 0",
-          "background": "transparent",
-          "border": "0",
-          "borderRadius": "0",
-          "borderBottom": "1px solid var(--on-border)",
-          "boxShadow": "none"
-         },
-         "tabletStyles": {
-          "padding": "clamp(14px, calc(7.3vw - 28px), 28px)"
-         },
-         "blockName": "Web"
-        },
-        {
-         "attributes": {},
-         "baseStyles": {
-          "background": "var(--on-card)",
-          "border": "1px solid var(--on-border)",
-          "borderRadius": "20px",
-          "boxSizing": "border-box",
-          "display": "flex",
-          "flexDirection": "column",
-          "gap": "18px",
-          "padding": "28px",
-          "position": "relative",
-          "boxShadow": "var(--on-lift)"
-         },
-         "blockId": "d2a391f703",
-         "children": [
-          {
-           "attributes": {},
-           "baseStyles": {
-            "color": "var(--on-text)",
-            "fontSize": "21px",
-            "fontWeight": "600",
-            "lineHeight": "1.3",
-            "margin": "0",
-            "display": "flex",
-            "alignItems": "center"
-           },
-           "blockId": "c6a08d813c",
-           "children": [],
-           "classes": [],
-           "element": "h2",
-           "innerHTML": "<span class=\"on-title-icon\"><svg viewBox=\"0 0 24 24\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M16.62 14.8Q15.85 14.73 15.78 13.96Q15.85 13.2 16.62 13.13Q17.35 13.2 17.45 13.96Q17.35 14.73 16.62 14.8ZM7.38 14.8Q6.65 14.73 6.55 13.96Q6.65 13.2 7.38 13.13Q8.15 13.2 8.22 13.96Q8.15 14.73 7.38 14.8ZM16.9 9.76 18.56 6.88 16.9 9.76 18.56 6.88Q18.67 6.7 18.6 6.53Q18.49 6.36 18.28 6.36Q18.08 6.36 17.97 6.53L16.27 9.48Q14.22 8.55 12 8.55Q9.78 8.55 7.73 9.48L6.03 6.53Q5.92 6.36 5.72 6.36Q5.51 6.36 5.4 6.53Q5.33 6.7 5.44 6.88L7.1 9.76Q4.92 10.98 3.6 13.02Q2.24 15.04 2 17.64H22Q21.76 15.04 20.4 13.02Q19.08 10.98 16.9 9.76Z\"/></svg></span>Android",
-           "mobileStyles": {
-            "fontSize": "17px"
-           },
-           "tabletStyles": {}
-          },
-          {
-           "attributes": {},
-           "baseStyles": {
-            "color": "var(--on-muted)",
-            "fontSize": "17px",
-            "lineHeight": "1.55",
-            "margin": "0"
-           },
-           "blockId": "098d12bb70",
-           "children": [],
-           "classes": [],
-           "element": "p",
-           "innerHTML": "Built. A public download is coming.",
-           "mobileStyles": {},
-           "tabletStyles": {},
-           "visibilityCondition": {
-            "comesFrom": "dataScript",
-            "key": "android_pending"
-           }
-          },
-          {
-           "attributes": {
-            "href": "#",
-            "rel": "noopener",
-            "target": "_blank",
-            "aria-label": "Download for Android"
-           },
-           "baseStyles": {
-            "alignItems": "center",
-            "background": "var(--on-fill)",
-            "border": "1px solid transparent",
-            "borderRadius": "980px",
-            "boxSizing": "border-box",
-            "color": "var(--on-text)",
-            "display": "inline-flex",
-            "fontSize": "17px",
-            "fontWeight": "500",
-            "hover:opacity": "0.75",
-            "justifyContent": "center",
-            "minHeight": "44px",
-            "padding": "12px 22px",
-            "textDecoration": "none",
-            "transition": "opacity 0.2s cubic-bezier(0.4, 0, 0.2, 1)",
-            "marginTop": "auto",
-            "alignSelf": "flex-start"
-           },
-           "blockId": "2492a132b2",
-           "blockName": "Download the APK",
-           "children": [],
-           "classes": [],
-           "element": "a",
-           "innerHTML": "Download",
-           "mobileStyles": {
-            "marginLeft": "auto",
-            "marginTop": "0",
-            "alignSelf": "center",
-            "fontSize": "15px",
-            "padding": "10px 14px",
-            "minWidth": "124px",
-            "whiteSpace": "nowrap"
-           },
-           "tabletStyles": {
-            "padding": "12px clamp(14px, 2.6vw, 22px)",
-            "whiteSpace": "nowrap"
-           },
-           "visibilityCondition": {
-            "comesFrom": "dataScript",
-            "key": "android_url"
-           },
-           "dynamicValues": [
-            {
-             "comesFrom": "dataScript",
-             "key": "android_url",
-             "property": "href",
-             "type": "attribute"
-            }
-           ]
-          }
-         ],
-         "classes": [],
-         "element": "div",
-         "mobileStyles": {
-          "flexDirection": "row",
-          "alignItems": "center",
-          "gap": "12px",
-          "padding": "14px 0",
-          "background": "transparent",
-          "border": "0",
-          "borderRadius": "0",
-          "borderBottom": "1px solid var(--on-border)",
-          "boxShadow": "none"
-         },
-         "tabletStyles": {
-          "padding": "clamp(14px, calc(7.3vw - 28px), 28px)"
-         },
-         "blockName": "Android"
-        },
-        {
-         "attributes": {},
-         "baseStyles": {
-          "background": "var(--on-card)",
-          "border": "1px solid var(--on-border)",
-          "borderRadius": "20px",
-          "boxSizing": "border-box",
-          "display": "flex",
-          "flexDirection": "column",
-          "gap": "18px",
-          "padding": "28px",
-          "position": "relative",
-          "boxShadow": "var(--on-lift)"
-         },
-         "blockId": "b4db214f54",
-         "children": [
-          {
-           "attributes": {},
-           "baseStyles": {
-            "color": "var(--on-text)",
-            "fontSize": "21px",
-            "fontWeight": "600",
-            "lineHeight": "1.3",
-            "margin": "0",
-            "display": "flex",
-            "alignItems": "center"
-           },
-           "blockId": "0da9f62b53",
-           "children": [],
-           "classes": [],
-           "element": "h2",
-           "innerHTML": "<span class=\"on-title-icon\"><svg viewBox=\"0 0 24 24\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M17.67 12.58Q17.62 10.12 19.9 8.79Q18.61 7 16.11 6.78Q15.35 6.73 14.59 6.96Q13.83 7.18 13.25 7.4Q12.54 7.67 12.18 7.71Q11.69 7.67 10.93 7.36Q9.86 6.91 8.74 6.82Q6.78 6.87 5.26 8.34Q3.7 9.81 3.61 12.8Q3.61 14.54 4.23 16.42Q4.54 17.27 5.26 18.61Q5.97 19.9 6.96 20.93Q7.94 21.96 9.05 22Q9.77 21.96 10.48 21.64Q11.29 21.24 12.4 21.2Q13.47 21.24 14.23 21.6Q14.95 21.96 15.84 22Q16.91 21.91 17.85 20.97Q18.79 19.99 19.46 18.79Q20.12 17.54 20.39 16.69Q18.38 15.57 17.98 14.19Q17.58 12.85 17.67 12.58Q17.67 12.58 17.67 12.58ZM15.12 5.26Q15.97 4.14 16.15 3.25Q16.29 2.4 16.2 2Q16.2 2 16.2 2Q15.39 2.04 14.54 2.49Q13.74 2.94 13.16 3.56Q11.96 4.9 12.04 6.78Q13.79 6.82 15.12 5.26Z\"/></svg></span>iOS",
-           "mobileStyles": {
-            "fontSize": "17px"
-           },
-           "tabletStyles": {}
-          },
-          {
-           "attributes": {
-            "href": "/apple",
-            "aria-label": "Show me how to install on iPhone and iPad"
-           },
-           "baseStyles": {
-            "alignItems": "center",
-            "background": "var(--on-fill)",
-            "border": "1px solid transparent",
-            "borderRadius": "980px",
-            "boxSizing": "border-box",
-            "color": "var(--on-text)",
-            "display": "inline-flex",
-            "fontSize": "17px",
-            "fontWeight": "500",
-            "hover:opacity": "0.75",
-            "justifyContent": "center",
-            "minHeight": "44px",
-            "padding": "12px 22px",
-            "textDecoration": "none",
-            "transition": "opacity 0.2s cubic-bezier(0.4, 0, 0.2, 1)",
-            "marginTop": "auto",
-            "alignSelf": "flex-start"
-           },
-           "blockId": "ccde40a440",
-           "blockName": "Show me how",
-           "children": [],
-           "classes": [],
-           "element": "a",
-           "innerHTML": "Show me how",
-           "mobileStyles": {
-            "marginLeft": "auto",
-            "marginTop": "0",
-            "alignSelf": "center",
-            "fontSize": "15px",
-            "padding": "10px 14px",
-            "minWidth": "124px",
-            "whiteSpace": "nowrap"
-           },
-           "tabletStyles": {
-            "padding": "12px clamp(14px, 2.6vw, 22px)",
-            "whiteSpace": "nowrap"
-           }
-          }
-         ],
-         "classes": [],
-         "element": "div",
-         "mobileStyles": {
-          "flexDirection": "row",
-          "alignItems": "center",
-          "gap": "12px",
-          "padding": "14px 0",
-          "background": "transparent",
-          "border": "0",
-          "borderRadius": "0",
-          "boxShadow": "none"
-         },
-         "tabletStyles": {
-          "padding": "clamp(14px, calc(7.3vw - 28px), 28px)"
-         },
-         "blockName": "iPhone and iPad"
-        }
-       ],
-       "classes": [],
-       "element": "div",
-       "mobileStyles": {
-        "gridTemplateColumns": "1fr",
-        "gap": "0",
-        "marginTop": "32px",
-        "maxWidth": "310px",
-        "boxSizing": "border-box",
-        "padding": "6px 18px",
-        "background": "var(--on-card)",
-        "border": "1px solid var(--on-border)",
-        "borderRadius": "22px",
-        "boxShadow": "var(--on-lift)"
-       },
-       "tabletStyles": {}
+       "tabletStyles": {
+        "fontSize": "clamp(19px, 2.7vw, 22px)",
+        "lineHeight": "1.5",
+        "marginTop": "24px"
+       }
       },
       {
        "attributes": {},
        "baseStyles": {
         "display": "flex",
         "flexWrap": "wrap",
-        "gap": "8px",
-        "margin": "0",
-        "marginTop": "16px"
+        "gap": "12px",
+        "marginTop": "16px",
+        "width": "100%"
        },
-       "blockId": "b9c1532e22",
-       "children": [],
+       "blockId": "01d0cd8999",
+       "children": [
+        {
+         "attributes": {
+          "href": "#",
+          "rel": "noopener",
+          "target": "_blank",
+          "aria-label": "Open Notes on the web"
+         },
+         "baseStyles": {
+          "alignItems": "center",
+          "background": "var(--on-accent)",
+          "border": "1px solid var(--on-accent)",
+          "borderRadius": "980px",
+          "boxSizing": "border-box",
+          "color": "var(--on-on-accent)",
+          "display": "inline-flex",
+          "fontSize": "17px",
+          "fontWeight": "600",
+          "hover:opacity": "0.75",
+          "justifyContent": "center",
+          "minHeight": "50px",
+          "padding": "0 26px",
+          "textDecoration": "none",
+          "transition": "opacity 0.2s cubic-bezier(0.4, 0, 0.2, 1)"
+         },
+         "blockId": "84bffe4fc0",
+         "blockName": "Open the web app",
+         "children": [],
+         "classes": [],
+         "element": "a",
+         "innerHTML": "<span class=\"on-btn-icon on-choice-icon\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20\"/><path d=\"M2 12h20\"/></svg></span>Web<span class=\"on-choice-go\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M9 6l6 6-6 6\"/></svg></span>",
+         "mobileStyles": {
+          "display": "flex",
+          "justifyContent": "space-between",
+          "width": "100%",
+          "minHeight": "48px",
+          "padding": "0",
+          "background": "transparent",
+          "border": "0",
+          "borderRadius": "0",
+          "color": "var(--on-text)",
+          "fontSize": "17px",
+          "fontWeight": "500"
+         },
+         "tabletStyles": {},
+         "visibilityCondition": {
+          "comesFrom": "dataScript",
+          "key": "web_url"
+         },
+         "dynamicValues": [
+          {
+           "comesFrom": "dataScript",
+           "key": "web_url",
+           "property": "href",
+           "type": "attribute"
+          }
+         ]
+        },
+        {
+         "attributes": {
+          "href": "#",
+          "rel": "noopener",
+          "target": "_blank",
+          "aria-label": "Download for Android"
+         },
+         "baseStyles": {
+          "alignItems": "center",
+          "background": "var(--on-card)",
+          "border": "1px solid var(--on-border)",
+          "borderRadius": "980px",
+          "boxSizing": "border-box",
+          "color": "var(--on-text)",
+          "display": "inline-flex",
+          "fontSize": "17px",
+          "fontWeight": "500",
+          "hover:opacity": "0.75",
+          "justifyContent": "center",
+          "minHeight": "50px",
+          "padding": "0 26px",
+          "textDecoration": "none",
+          "transition": "opacity 0.2s cubic-bezier(0.4, 0, 0.2, 1)"
+         },
+         "blockId": "2492a132b2",
+         "blockName": "Download the APK",
+         "children": [],
+         "classes": [],
+         "element": "a",
+         "innerHTML": "<span class=\"on-btn-icon on-choice-icon\"><svg viewBox=\"0 0 24 24\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M16.62 14.8Q15.85 14.73 15.78 13.96Q15.85 13.2 16.62 13.13Q17.35 13.2 17.45 13.96Q17.35 14.73 16.62 14.8ZM7.38 14.8Q6.65 14.73 6.55 13.96Q6.65 13.2 7.38 13.13Q8.15 13.2 8.22 13.96Q8.15 14.73 7.38 14.8ZM16.9 9.76 18.56 6.88 16.9 9.76 18.56 6.88Q18.67 6.7 18.6 6.53Q18.49 6.36 18.28 6.36Q18.08 6.36 17.97 6.53L16.27 9.48Q14.22 8.55 12 8.55Q9.78 8.55 7.73 9.48L6.03 6.53Q5.92 6.36 5.72 6.36Q5.51 6.36 5.4 6.53Q5.33 6.7 5.44 6.88L7.1 9.76Q4.92 10.98 3.6 13.02Q2.24 15.04 2 17.64H22Q21.76 15.04 20.4 13.02Q19.08 10.98 16.9 9.76Z\"/></svg></span>Android<span class=\"on-choice-go\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M9 6l6 6-6 6\"/></svg></span>",
+         "mobileStyles": {
+          "display": "flex",
+          "justifyContent": "space-between",
+          "width": "100%",
+          "minHeight": "48px",
+          "padding": "0",
+          "background": "transparent",
+          "border": "0",
+          "borderRadius": "0",
+          "color": "var(--on-text)",
+          "fontSize": "17px",
+          "fontWeight": "500"
+         },
+         "tabletStyles": {},
+         "visibilityCondition": {
+          "comesFrom": "dataScript",
+          "key": "android_url"
+         },
+         "dynamicValues": [
+          {
+           "comesFrom": "dataScript",
+           "key": "android_url",
+           "property": "href",
+           "type": "attribute"
+          }
+         ]
+        },
+        {
+         "attributes": {
+          "href": "/apple",
+          "aria-label": "Show me how to install on iOS, for iPhone and iPad"
+         },
+         "baseStyles": {
+          "alignItems": "center",
+          "background": "var(--on-card)",
+          "border": "1px solid var(--on-border)",
+          "borderRadius": "980px",
+          "boxSizing": "border-box",
+          "color": "var(--on-text)",
+          "display": "inline-flex",
+          "fontSize": "17px",
+          "fontWeight": "500",
+          "hover:opacity": "0.75",
+          "justifyContent": "center",
+          "minHeight": "50px",
+          "padding": "0 26px",
+          "textDecoration": "none",
+          "transition": "opacity 0.2s cubic-bezier(0.4, 0, 0.2, 1)"
+         },
+         "blockId": "ccde40a440",
+         "blockName": "Show me how",
+         "children": [],
+         "classes": [],
+         "element": "a",
+         "innerHTML": "<span class=\"on-btn-icon on-choice-icon\"><svg viewBox=\"0 0 24 24\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M17.67 12.58Q17.62 10.12 19.9 8.79Q18.61 7 16.11 6.78Q15.35 6.73 14.59 6.96Q13.83 7.18 13.25 7.4Q12.54 7.67 12.18 7.71Q11.69 7.67 10.93 7.36Q9.86 6.91 8.74 6.82Q6.78 6.87 5.26 8.34Q3.7 9.81 3.61 12.8Q3.61 14.54 4.23 16.42Q4.54 17.27 5.26 18.61Q5.97 19.9 6.96 20.93Q7.94 21.96 9.05 22Q9.77 21.96 10.48 21.64Q11.29 21.24 12.4 21.2Q13.47 21.24 14.23 21.6Q14.95 21.96 15.84 22Q16.91 21.91 17.85 20.97Q18.79 19.99 19.46 18.79Q20.12 17.54 20.39 16.69Q18.38 15.57 17.98 14.19Q17.58 12.85 17.67 12.58Q17.67 12.58 17.67 12.58ZM15.12 5.26Q15.97 4.14 16.15 3.25Q16.29 2.4 16.2 2Q16.2 2 16.2 2Q15.39 2.04 14.54 2.49Q13.74 2.94 13.16 3.56Q11.96 4.9 12.04 6.78Q13.79 6.82 15.12 5.26Z\"/></svg></span>iOS<span class=\"on-choice-go\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M9 6l6 6-6 6\"/></svg></span>",
+         "mobileStyles": {
+          "display": "flex",
+          "justifyContent": "space-between",
+          "width": "100%",
+          "minHeight": "48px",
+          "padding": "0",
+          "background": "transparent",
+          "border": "0",
+          "borderRadius": "0",
+          "color": "var(--on-text)",
+          "fontSize": "17px",
+          "fontWeight": "500"
+         },
+         "tabletStyles": {}
+        }
+       ],
        "classes": [],
-       "element": "p",
-       "innerHTML": "<span class=\"on-pill\"><a class=\"on-version\" href=\"https://github.com/dawoodjee/notes/releases/latest\" rel=\"noopener\">Beta 0.3.4</a></span><span class=\"on-pill\">Open source</span><span class=\"on-pill\">Free forever</span>",
+       "element": "div",
        "mobileStyles": {
-        "justifyContent": "center",
-        "marginTop": "12px"
+        "flexDirection": "column",
+        "flexWrap": "nowrap",
+        "gap": "0",
+        "marginTop": "40px",
+        "boxSizing": "border-box",
+        "padding": "10px 20px",
+        "borderRadius": "20px",
+        "background": "color-mix(in srgb, var(--on-text) 5%, var(--on-bg))"
        },
-       "tabletStyles": {}
+       "tabletStyles": {
+        "marginTop": "40px"
+       },
+       "blockName": "Choices"
       }
      ],
      "classes": [],
      "element": "section",
      "mobileStyles": {
-      "alignItems": "center",
-      "textAlign": "center",
-      "padding": "88px 20px 72px",
-      "gap": "24px"
+      "alignItems": "flex-start",
+      "textAlign": "left",
+      "padding": "104px 20px 80px",
+      "gap": "0",
+      "justifyContent": "flex-start",
+      "minHeight": "0"
      },
-     "tabletStyles": {}
+     "tabletStyles": {
+      "padding": "64px 40px",
+      "gap": "0",
+      "justifyContent": "center",
+      "minHeight": "calc(100svh - (100vw - 80px) * 0.578 - 52px)"
+     }
     },
     {
      "attributes": {},
@@ -533,8 +321,12 @@
      ],
      "element": "div",
      "innerHTML": "<picture class=\"on-desktop\"><source srcset=\"/assets/open_notes_website/images/app-desktop-dark-v033.webp\" media=\"(prefers-color-scheme: dark)\"><img src=\"/assets/open_notes_website/images/app-desktop-light-v033.webp\" width=\"1920\" height=\"1110\" alt=\"Notes on a computer: folders, a list of notes, and a travel note open beside them\"></picture><picture class=\"on-phone\"><source srcset=\"/assets/open_notes_website/images/app-phone-dark-v033.webp\" media=\"(prefers-color-scheme: dark)\"><img src=\"/assets/open_notes_website/images/app-phone-light-v033.webp\" width=\"780\" height=\"1688\" alt=\"A packing list on a phone, with two of its four circles ticked\"></picture>",
-     "mobileStyles": {},
-     "tabletStyles": {},
+     "mobileStyles": {
+      "padding": "0 20px"
+     },
+     "tabletStyles": {
+      "padding": "0 40px"
+     },
      "blockName": "The app"
     },
     {
@@ -810,7 +602,9 @@
       "padding": "104px 20px 64px",
       "gap": "36px"
      },
-     "tabletStyles": {}
+     "tabletStyles": {
+      "padding": "168px 40px 96px"
+     }
     },
     {
      "attributes": {},
@@ -830,7 +624,9 @@
      "mobileStyles": {
       "padding": "64px 20px 80px"
      },
-     "tabletStyles": {},
+     "tabletStyles": {
+      "padding": "96px 40px 112px"
+     },
      "children": [
       {
        "attributes": {},
@@ -1172,7 +968,9 @@
      "mobileStyles": {
       "padding": "40px 20px 56px"
      },
-     "tabletStyles": {}
+     "tabletStyles": {
+      "padding": "56px 40px 88px"
+     }
     },
     {
      "attributes": {},
@@ -1189,7 +987,9 @@
      "mobileStyles": {
       "padding": "24px 20px 40px"
      },
-     "tabletStyles": {},
+     "tabletStyles": {
+      "padding": "32px 40px 48px"
+     },
      "children": [
       {
        "attributes": {},
@@ -1205,7 +1005,7 @@
        "mobileStyles": {},
        "tabletStyles": {},
        "children": [],
-       "innerHTML": "Notes by Adam Dawoodjee · <a href=\"/privacy\">Privacy</a> · <a href=\"/terms\">Terms</a>"
+       "innerHTML": "Notes by Adam Dawoodjee · <a href=\"https://github.com/dawoodjee/notes/releases/latest\" rel=\"noopener\">Beta 0.3.4</a> · <a href=\"/privacy\">Privacy</a> · <a href=\"/terms\">Terms</a>"
       }
      ],
      "blockName": "Footer"
@@ -1225,12 +1025,12 @@
  "doctype": "Builder Page",
  "draft_blocks": null,
  "dynamic_route": 0,
- "head_html": "<style>\n:root { --on-card: #ffffff; --on-fill: #f2f2f4; --on-lift: 0 1px 2px rgba(0, 0, 0, 0.04), 0 8px 24px rgba(0, 0, 0, 0.05); }\n@media (prefers-color-scheme: dark) { :root { --on-card: var(--on-surface); --on-fill: var(--on-bg); --on-lift: none; } }\nhtml:root { font-family: -apple-system, BlinkMacSystemFont, \"SF Pro Text\", \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif; }\nhtml, body { margin: 0; background: var(--on-bg); }\na:focus-visible { outline: 2px solid var(--on-accent); outline-offset: 3px; }\n@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }\nfooter a, .on-legal a:not(.on-choices) { color: inherit; text-decoration: underline; text-underline-offset: 2px; }\n.on-legal ul { margin: 0; padding-left: 1.25em; }\n.on-legal li + li { margin-top: 10px; }\n.on-legal strong { color: var(--on-text); font-weight: 600; }\n.on-choices { display: inline-flex; align-items: center; min-height: 44px; padding: 0 22px; border-radius: 980px; border: 1px solid var(--on-border); color: var(--on-text); text-decoration: none; font-weight: 600; }\nsection div { text-wrap: pretty; }\nh1 { text-wrap: balance; }\n.on-lead { display: block; text-wrap: balance; }\n.on-line:last-child { display: block; }\n.on-callout { display: flex; gap: 18px; text-wrap: pretty; }\n/* The app's quote icon, turned round to be an opening mark, in the app's moss. */\n.on-callout svg { flex: none; width: 26px; height: 26px; margin-top: 5px; transform: rotate(180deg); color: #5c7330; }\n@media (prefers-color-scheme: dark) { .on-callout svg { color: #aebf7a; } }\n@media (max-width: 640px) { .on-callout { gap: 12px; } .on-callout svg { width: 22px; height: 22px; margin-top: 3px; } }\n@media (max-width: 640px) { .on-line { display: block; } }\n.on-pill { color: var(--on-text); font-size: 17px; font-weight: 500; line-height: 1.4; }\n.on-pill + .on-pill::before { content: \"·\"; margin-right: 8px; color: var(--on-muted); }\n@media (max-width: 359px) { .on-pill { font-size: 15px; } }\n.on-version { color: inherit; padding: 12px 0; text-decoration: underline; text-decoration-color: var(--on-muted); text-decoration-thickness: 1px; text-underline-offset: 4px; }\n.on-title-icon { display: inline-flex; margin-right: 10px; }\n.on-title-icon svg { width: 22px; height: 22px; }\n.on-smile img { display: block; width: 148px; height: auto; }\n.on-sign img { width: 72px; }\n#get-started h2 + p + a::after, #get-started h2 + a::after { content: \"\"; position: absolute; inset: 0; border-radius: 20px; }\n.on-btn-icon { display: inline-flex; margin-right: 8px; }\n.on-btn-icon svg { width: 18px; height: 18px; }\n.on-shot > * { position: relative; }\n.on-shot { position: relative; line-height: 0; }\n.on-shot img { display: block; width: 100%; height: auto; border: 1px solid var(--on-border); box-sizing: border-box; }\n.on-desktop img { border-radius: 16px; }\n.on-phone { position: absolute; right: 44px; bottom: -36px; width: 22%; }\n.on-phone img { border-radius: 26px; box-shadow: 0 18px 50px rgba(0, 0, 0, 0.35); }\n@media (max-width: 640px) { .on-desktop { display: none; } .on-shot .on-phone { display: block; position: static; width: 74%; max-width: 300px; margin: 0 auto; } }\n/* The story opens by itself once its first paragraph has been on screen long\n   enough to read slowly. Without the script, or in print, all of it shows. */\n@media screen {\n  .on-story-wait .on-story-rest { display: grid; grid-template-rows: 0fr; margin-top: -20px; opacity: 0; transition: grid-template-rows 1.4s cubic-bezier(0.4, 0, 0.2, 1), margin-top 1.4s cubic-bezier(0.4, 0, 0.2, 1), opacity 1.4s ease 0.5s; }\n  .on-story-wait .on-story-inner { min-height: 0; overflow: hidden; }\n  .on-story-wait.on-story-open .on-story-rest { grid-template-rows: 1fr; margin-top: 0; opacity: 1; }\n}\n</style>\n<script>\ndocument.addEventListener(\"DOMContentLoaded\", function () {\n  var first = document.querySelector(\".on-story-first\");\n  if (!first || !(\"IntersectionObserver\" in window)) return;\n  var letter = first.parentElement;\n  // Two words a second is a slow, careful reader.\n  var left = first.textContent.trim().split(/\\s+/).length / 2 * 1000;\n  var seen = false, since = 0, timer;\n  letter.classList.add(\"on-story-wait\");\n  function open() { letter.classList.add(\"on-story-open\"); watch.disconnect(); document.removeEventListener(\"visibilitychange\", update); }\n  // Only time with the paragraph on screen and the tab in front counts.\n  function update() {\n    var reading = seen && !document.hidden;\n    if (reading && !since) { since = Date.now(); timer = setTimeout(open, left); }\n    if (!reading && since) { clearTimeout(timer); left = Math.max(0, left - (Date.now() - since)); since = 0; }\n  }\n  var watch = new IntersectionObserver(function (entries) { seen = entries[entries.length - 1].intersectionRatio >= 0.8; update(); }, { threshold: [0, 0.8, 1] });\n  watch.observe(first);\n  document.addEventListener(\"visibilitychange\", update);\n});\n</script>\n{% include \"open_notes_website/templates/includes/on_analytics.html\" %}",
+ "head_html": "<style>\n:root { --on-card: #ffffff; --on-fill: #f2f2f4; --on-lift: 0 1px 2px rgba(0, 0, 0, 0.04), 0 8px 24px rgba(0, 0, 0, 0.05); }\n@media (prefers-color-scheme: dark) { :root { --on-card: var(--on-surface); --on-fill: var(--on-bg); --on-lift: none; } }\nhtml:root { font-family: -apple-system, BlinkMacSystemFont, \"SF Pro Text\", \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif; }\nhtml, body { margin: 0; background: var(--on-bg); }\na:focus-visible { outline: 2px solid var(--on-accent); outline-offset: 3px; }\n@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }\nfooter a, .on-legal a:not(.on-choices) { color: inherit; text-decoration: underline; text-underline-offset: 2px; }\n.on-legal ul { margin: 0; padding-left: 1.25em; }\n.on-legal li + li { margin-top: 10px; }\n.on-legal strong { color: var(--on-text); font-weight: 600; }\n.on-choices { display: inline-flex; align-items: center; min-height: 44px; padding: 0 22px; border-radius: 980px; border: 1px solid var(--on-border); color: var(--on-text); text-decoration: none; font-weight: 600; }\nsection div { text-wrap: pretty; }\nh1 { text-wrap: balance; }\n.on-lead { display: block; text-wrap: balance; }\n.on-line:last-child { display: block; }\n.on-callout { display: flex; gap: 18px; text-wrap: pretty; }\n/* The app's quote icon, turned round to be an opening mark, in the app's moss. */\n.on-callout svg { flex: none; width: 26px; height: 26px; margin-top: 5px; transform: rotate(180deg); color: #5c7330; }\n@media (prefers-color-scheme: dark) { .on-callout svg { color: #aebf7a; } }\n@media (max-width: 640px) { .on-callout { gap: 12px; } .on-callout svg { width: 22px; height: 22px; margin-top: 3px; } }\n@media (max-width: 576px) { .on-line { display: block; } }\n.on-smile img { display: block; width: 148px; height: auto; }\n.on-sign img { width: 72px; }\n.on-btn-icon { display: inline-flex; margin-right: 8px; }\n.on-btn-icon svg { width: 18px; height: 18px; }\n.on-choice-go { display: none; }\n@media (max-width: 576px) { .on-choice-icon { display: none; } .on-choice-go { display: inline-flex; color: var(--on-muted); opacity: 0.55; } .on-choice-go svg { width: 15px; height: 15px; } }\n.on-shot > * { position: relative; }\n.on-shot { position: relative; line-height: 0; }\n.on-shot img { display: block; width: 100%; height: auto; border: 1px solid var(--on-border); box-sizing: border-box; }\n.on-desktop img { border-radius: 16px; }\n.on-phone { display: none; }\n.on-phone img { border-radius: 26px; box-shadow: 0 18px 50px rgba(0, 0, 0, 0.35); }\n@media (max-width: 576px) { .on-smile img { width: 112px; } .on-sign img { width: 72px; } .on-desktop { display: none; } .on-shot .on-phone { display: block; position: static; width: 100%; max-width: 400px; } }\n/* The story opens by itself once its first paragraph has been on screen long\n   enough to read slowly. Without the script, or in print, all of it shows. */\n@media screen {\n  .on-story-wait .on-story-rest { display: grid; grid-template-rows: 0fr; margin-top: -20px; opacity: 0; transition: grid-template-rows 1.4s cubic-bezier(0.4, 0, 0.2, 1), margin-top 1.4s cubic-bezier(0.4, 0, 0.2, 1), opacity 1.4s ease 0.5s; }\n  .on-story-wait .on-story-inner { min-height: 0; overflow: hidden; }\n  .on-story-wait.on-story-open .on-story-rest { grid-template-rows: 1fr; margin-top: 0; opacity: 1; }\n}\n</style>\n<script>\ndocument.addEventListener(\"DOMContentLoaded\", function () {\n  var first = document.querySelector(\".on-story-first\");\n  if (!first || !(\"IntersectionObserver\" in window)) return;\n  var letter = first.parentElement;\n  // Two words a second is a slow, careful reader.\n  var left = first.textContent.trim().split(/\\s+/).length / 2 * 1000;\n  var seen = false, since = 0, timer;\n  letter.classList.add(\"on-story-wait\");\n  function open() { letter.classList.add(\"on-story-open\"); watch.disconnect(); document.removeEventListener(\"visibilitychange\", update); }\n  // Only time with the paragraph on screen and the tab in front counts.\n  function update() {\n    var reading = seen && !document.hidden;\n    if (reading && !since) { since = Date.now(); timer = setTimeout(open, left); }\n    if (!reading && since) { clearTimeout(timer); left = Math.max(0, left - (Date.now() - since)); since = 0; }\n  }\n  var watch = new IntersectionObserver(function (entries) { seen = entries[entries.length - 1].intersectionRatio >= 0.8; update(); }, { threshold: [0, 0.8, 1] });\n  watch.observe(first);\n  document.addEventListener(\"visibilitychange\", update);\n});\n</script>\n{% include \"open_notes_website/templates/includes/on_analytics.html\" %}",
  "idx": 0,
  "is_standard": 1,
  "is_template": 0,
  "meta_description": "A minimal, private notes app for iPhone, iPad, Android and the web. Open source, free forever.",
- "modified": "2026-12-23 18:03:02.000000",
+ "modified": "2026-12-23 18:31:01.000000",
  "modified_by": "Administrator",
  "name": "open-notes",
  "owner": "Administrator",
