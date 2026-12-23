@@ -92,6 +92,14 @@ lead nowhere until it is installed. Its dashboard is a file here
 change made on the live site is refused. "Last 29 days, including the current
 one" is on purpose: Insights' "last 30 days" leaves today out.
 
+Installing or updating Insights on the live server: build its screens on a Mac
+(Node 24, about 1.5 GB of memory) and copy them over. The build writes to two
+places and git ignores both, so copy both: `insights/public/{dist,frontend}` and
+`insights/www/_insights.html`. Without the second, `/insights` is a 404 and
+nothing is logged. Pack with `COPYFILE_DISABLE=1 tar`, or macOS adds a `._` file
+beside every real one. Add the app's files and restart the site's processes
+before `install-app`: a running process can't load an app it hasn't seen.
+
 #### How analytics consent works
 
 `templates/includes/on_analytics.html`, included from each page's head HTML.
