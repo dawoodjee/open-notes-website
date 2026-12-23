@@ -45,9 +45,11 @@
        "element": "div",
        "innerHTML": "<picture class=\"on-smile\"><source srcset=\"/assets/open_notes_website/images/smile-dark.webp\" media=\"(prefers-color-scheme: dark)\"><img src=\"/assets/open_notes_website/images/smile-light.webp\" width=\"480\" height=\"107\" alt=\"Notes\"></picture>",
        "mobileStyles": {
-        "marginBottom": "24px"
+        "marginBottom": "8px"
        },
-       "tabletStyles": {}
+       "tabletStyles": {
+        "marginBottom": "0"
+       }
       },
       {
        "attributes": {},
@@ -65,12 +67,15 @@
        "element": "h1",
        "innerHTML": "A calm place to think in the AI age.",
        "mobileStyles": {
-        "fontSize": "33px",
-        "fontWeight": "600",
-        "lineHeight": "1.15"
+        "fontSize": "clamp(33px, 10.6vw, 46px)",
+        "fontWeight": "700",
+        "lineHeight": "1.08",
+        "marginTop": "0"
        },
        "tabletStyles": {
-        "fontSize": "56px"
+        "fontSize": "clamp(52px, 9vw, 76px)",
+        "lineHeight": "1.05",
+        "marginTop": "28px"
        }
       },
       {
@@ -88,9 +93,14 @@
        "element": "p",
        "innerHTML": "<span class=\"on-line\">Notes for all your devices.</span> <span class=\"on-line\">Minimal like Apple Notes.</span> <span class=\"on-line\">Private enough for your innermost secrets.</span>",
        "mobileStyles": {
-        "fontSize": "16px"
+        "fontSize": "clamp(15px, 4.5vw, 18px)",
+        "marginTop": "0"
        },
-       "tabletStyles": {}
+       "tabletStyles": {
+        "fontSize": "clamp(19px, 2.7vw, 22px)",
+        "lineHeight": "1.5",
+        "marginTop": "20px"
+       }
       },
       {
        "attributes": {},
@@ -233,7 +243,11 @@
           "boxShadow": "none"
          },
          "tabletStyles": {
-          "padding": "clamp(14px, calc(7.3vw - 28px), 28px)"
+          "padding": "2px clamp(14px, calc(7.3vw - 28px), 28px)",
+          "background": "transparent",
+          "border": "0",
+          "borderRadius": "0",
+          "boxShadow": "none"
          },
          "blockName": "Web"
         },
@@ -364,10 +378,16 @@
           "border": "0",
           "borderRadius": "0",
           "borderBottom": "1px solid var(--on-border)",
-          "boxShadow": "none"
+          "boxShadow": "none",
+          "borderLeft": "0"
          },
          "tabletStyles": {
-          "padding": "clamp(14px, calc(7.3vw - 28px), 28px)"
+          "padding": "2px clamp(14px, calc(7.3vw - 28px), 28px)",
+          "background": "transparent",
+          "border": "0",
+          "borderRadius": "0",
+          "boxShadow": "none",
+          "borderLeft": "1px solid var(--on-border)"
          },
          "blockName": "Android"
         },
@@ -463,10 +483,16 @@
           "background": "transparent",
           "border": "0",
           "borderRadius": "0",
-          "boxShadow": "none"
+          "boxShadow": "none",
+          "borderLeft": "0"
          },
          "tabletStyles": {
-          "padding": "clamp(14px, calc(7.3vw - 28px), 28px)"
+          "padding": "2px clamp(14px, calc(7.3vw - 28px), 28px)",
+          "background": "transparent",
+          "border": "0",
+          "borderRadius": "0",
+          "boxShadow": "none",
+          "borderLeft": "1px solid var(--on-border)"
          },
          "blockName": "iPhone and iPad"
         }
@@ -476,8 +502,8 @@
        "mobileStyles": {
         "gridTemplateColumns": "1fr",
         "gap": "0",
-        "marginTop": "32px",
-        "maxWidth": "310px",
+        "marginTop": "18px",
+        "maxWidth": "none",
         "boxSizing": "border-box",
         "padding": "6px 18px",
         "background": "var(--on-card)",
@@ -485,7 +511,16 @@
         "borderRadius": "22px",
         "boxShadow": "var(--on-lift)"
        },
-       "tabletStyles": {}
+       "tabletStyles": {
+        "marginTop": "34px",
+        "gap": "0",
+        "background": "var(--on-card)",
+        "border": "1px solid var(--on-border)",
+        "borderRadius": "22px",
+        "boxShadow": "var(--on-lift)",
+        "boxSizing": "border-box",
+        "padding": "24px 0"
+       }
       },
       {
        "attributes": {},
@@ -502,21 +537,30 @@
        "element": "p",
        "innerHTML": "<span class=\"on-pill\"><a class=\"on-version\" href=\"https://github.com/dawoodjee/notes/releases/latest\" rel=\"noopener\">Beta 0.3.4</a></span><span class=\"on-pill\">Open source</span><span class=\"on-pill\">Free forever</span>",
        "mobileStyles": {
-        "justifyContent": "center",
-        "marginTop": "12px"
+        "justifyContent": "flex-start",
+        "marginTop": "4px"
        },
-       "tabletStyles": {}
+       "tabletStyles": {
+        "marginTop": "26px"
+       }
       }
      ],
      "classes": [],
      "element": "section",
      "mobileStyles": {
-      "alignItems": "center",
-      "textAlign": "center",
-      "padding": "88px 20px 72px",
-      "gap": "24px"
+      "alignItems": "flex-start",
+      "textAlign": "left",
+      "padding": "48px 20px 40px",
+      "gap": "18px",
+      "justifyContent": "center",
+      "minHeight": "100svh"
      },
-     "tabletStyles": {}
+     "tabletStyles": {
+      "padding": "48px 40px 40px",
+      "gap": "0",
+      "justifyContent": "space-between",
+      "minHeight": "calc(100svh - (100vw - 80px) * 0.578 - 52px)"
+     }
     },
     {
      "attributes": {},
@@ -533,8 +577,13 @@
      ],
      "element": "div",
      "innerHTML": "<picture class=\"on-desktop\"><source srcset=\"/assets/open_notes_website/images/app-desktop-dark-v033.webp\" media=\"(prefers-color-scheme: dark)\"><img src=\"/assets/open_notes_website/images/app-desktop-light-v033.webp\" width=\"1920\" height=\"1110\" alt=\"Notes on a computer: folders, a list of notes, and a travel note open beside them\"></picture><picture class=\"on-phone\"><source srcset=\"/assets/open_notes_website/images/app-phone-dark-v033.webp\" media=\"(prefers-color-scheme: dark)\"><img src=\"/assets/open_notes_website/images/app-phone-light-v033.webp\" width=\"780\" height=\"1688\" alt=\"A packing list on a phone, with two of its four circles ticked\"></picture>",
-     "mobileStyles": {},
-     "tabletStyles": {},
+     "mobileStyles": {
+      "padding": "0 24px",
+      "marginTop": "56px"
+     },
+     "tabletStyles": {
+      "padding": "0 40px"
+     },
      "blockName": "The app"
     },
     {
@@ -810,7 +859,9 @@
       "padding": "104px 20px 64px",
       "gap": "36px"
      },
-     "tabletStyles": {}
+     "tabletStyles": {
+      "padding": "168px 40px 96px"
+     }
     },
     {
      "attributes": {},
@@ -830,7 +881,9 @@
      "mobileStyles": {
       "padding": "64px 20px 80px"
      },
-     "tabletStyles": {},
+     "tabletStyles": {
+      "padding": "96px 40px 112px"
+     },
      "children": [
       {
        "attributes": {},
@@ -1172,7 +1225,9 @@
      "mobileStyles": {
       "padding": "40px 20px 56px"
      },
-     "tabletStyles": {}
+     "tabletStyles": {
+      "padding": "56px 40px 88px"
+     }
     },
     {
      "attributes": {},
@@ -1189,7 +1244,9 @@
      "mobileStyles": {
       "padding": "24px 20px 40px"
      },
-     "tabletStyles": {},
+     "tabletStyles": {
+      "padding": "32px 40px 48px"
+     },
      "children": [
       {
        "attributes": {},
@@ -1225,12 +1282,12 @@
  "doctype": "Builder Page",
  "draft_blocks": null,
  "dynamic_route": 0,
- "head_html": "<style>\n:root { --on-card: #ffffff; --on-fill: #f2f2f4; --on-lift: 0 1px 2px rgba(0, 0, 0, 0.04), 0 8px 24px rgba(0, 0, 0, 0.05); }\n@media (prefers-color-scheme: dark) { :root { --on-card: var(--on-surface); --on-fill: var(--on-bg); --on-lift: none; } }\nhtml:root { font-family: -apple-system, BlinkMacSystemFont, \"SF Pro Text\", \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif; }\nhtml, body { margin: 0; background: var(--on-bg); }\na:focus-visible { outline: 2px solid var(--on-accent); outline-offset: 3px; }\n@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }\nfooter a, .on-legal a:not(.on-choices) { color: inherit; text-decoration: underline; text-underline-offset: 2px; }\n.on-legal ul { margin: 0; padding-left: 1.25em; }\n.on-legal li + li { margin-top: 10px; }\n.on-legal strong { color: var(--on-text); font-weight: 600; }\n.on-choices { display: inline-flex; align-items: center; min-height: 44px; padding: 0 22px; border-radius: 980px; border: 1px solid var(--on-border); color: var(--on-text); text-decoration: none; font-weight: 600; }\nsection div { text-wrap: pretty; }\nh1 { text-wrap: balance; }\n.on-lead { display: block; text-wrap: balance; }\n.on-line:last-child { display: block; }\n.on-callout { display: flex; gap: 18px; text-wrap: pretty; }\n/* The app's quote icon, turned round to be an opening mark, in the app's moss. */\n.on-callout svg { flex: none; width: 26px; height: 26px; margin-top: 5px; transform: rotate(180deg); color: #5c7330; }\n@media (prefers-color-scheme: dark) { .on-callout svg { color: #aebf7a; } }\n@media (max-width: 640px) { .on-callout { gap: 12px; } .on-callout svg { width: 22px; height: 22px; margin-top: 3px; } }\n@media (max-width: 640px) { .on-line { display: block; } }\n.on-pill { color: var(--on-text); font-size: 17px; font-weight: 500; line-height: 1.4; }\n.on-pill + .on-pill::before { content: \"·\"; margin-right: 8px; color: var(--on-muted); }\n@media (max-width: 359px) { .on-pill { font-size: 15px; } }\n.on-version { color: inherit; padding: 12px 0; text-decoration: underline; text-decoration-color: var(--on-muted); text-decoration-thickness: 1px; text-underline-offset: 4px; }\n.on-title-icon { display: inline-flex; margin-right: 10px; }\n.on-title-icon svg { width: 22px; height: 22px; }\n.on-smile img { display: block; width: 148px; height: auto; }\n.on-sign img { width: 72px; }\n#get-started h2 + p + a::after, #get-started h2 + a::after { content: \"\"; position: absolute; inset: 0; border-radius: 20px; }\n.on-btn-icon { display: inline-flex; margin-right: 8px; }\n.on-btn-icon svg { width: 18px; height: 18px; }\n.on-shot > * { position: relative; }\n.on-shot { position: relative; line-height: 0; }\n.on-shot img { display: block; width: 100%; height: auto; border: 1px solid var(--on-border); box-sizing: border-box; }\n.on-desktop img { border-radius: 16px; }\n.on-phone { position: absolute; right: 44px; bottom: -36px; width: 22%; }\n.on-phone img { border-radius: 26px; box-shadow: 0 18px 50px rgba(0, 0, 0, 0.35); }\n@media (max-width: 640px) { .on-desktop { display: none; } .on-shot .on-phone { display: block; position: static; width: 74%; max-width: 300px; margin: 0 auto; } }\n/* The story opens by itself once its first paragraph has been on screen long\n   enough to read slowly. Without the script, or in print, all of it shows. */\n@media screen {\n  .on-story-wait .on-story-rest { display: grid; grid-template-rows: 0fr; margin-top: -20px; opacity: 0; transition: grid-template-rows 1.4s cubic-bezier(0.4, 0, 0.2, 1), margin-top 1.4s cubic-bezier(0.4, 0, 0.2, 1), opacity 1.4s ease 0.5s; }\n  .on-story-wait .on-story-inner { min-height: 0; overflow: hidden; }\n  .on-story-wait.on-story-open .on-story-rest { grid-template-rows: 1fr; margin-top: 0; opacity: 1; }\n}\n</style>\n<script>\ndocument.addEventListener(\"DOMContentLoaded\", function () {\n  var first = document.querySelector(\".on-story-first\");\n  if (!first || !(\"IntersectionObserver\" in window)) return;\n  var letter = first.parentElement;\n  // Two words a second is a slow, careful reader.\n  var left = first.textContent.trim().split(/\\s+/).length / 2 * 1000;\n  var seen = false, since = 0, timer;\n  letter.classList.add(\"on-story-wait\");\n  function open() { letter.classList.add(\"on-story-open\"); watch.disconnect(); document.removeEventListener(\"visibilitychange\", update); }\n  // Only time with the paragraph on screen and the tab in front counts.\n  function update() {\n    var reading = seen && !document.hidden;\n    if (reading && !since) { since = Date.now(); timer = setTimeout(open, left); }\n    if (!reading && since) { clearTimeout(timer); left = Math.max(0, left - (Date.now() - since)); since = 0; }\n  }\n  var watch = new IntersectionObserver(function (entries) { seen = entries[entries.length - 1].intersectionRatio >= 0.8; update(); }, { threshold: [0, 0.8, 1] });\n  watch.observe(first);\n  document.addEventListener(\"visibilitychange\", update);\n});\n</script>\n{% include \"open_notes_website/templates/includes/on_analytics.html\" %}",
+ "head_html": "<style>\n:root { --on-card: #ffffff; --on-fill: #f2f2f4; --on-lift: 0 1px 2px rgba(0, 0, 0, 0.04), 0 8px 24px rgba(0, 0, 0, 0.05); }\n@media (prefers-color-scheme: dark) { :root { --on-card: var(--on-surface); --on-fill: var(--on-bg); --on-lift: none; } }\nhtml:root { font-family: -apple-system, BlinkMacSystemFont, \"SF Pro Text\", \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif; }\nhtml, body { margin: 0; background: var(--on-bg); }\na:focus-visible { outline: 2px solid var(--on-accent); outline-offset: 3px; }\n@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }\nfooter a, .on-legal a:not(.on-choices) { color: inherit; text-decoration: underline; text-underline-offset: 2px; }\n.on-legal ul { margin: 0; padding-left: 1.25em; }\n.on-legal li + li { margin-top: 10px; }\n.on-legal strong { color: var(--on-text); font-weight: 600; }\n.on-choices { display: inline-flex; align-items: center; min-height: 44px; padding: 0 22px; border-radius: 980px; border: 1px solid var(--on-border); color: var(--on-text); text-decoration: none; font-weight: 600; }\nsection div { text-wrap: pretty; }\nh1 { text-wrap: balance; }\n.on-lead { display: block; text-wrap: balance; }\n.on-line:last-child { display: block; }\n.on-callout { display: flex; gap: 18px; text-wrap: pretty; }\n/* The app's quote icon, turned round to be an opening mark, in the app's moss. */\n.on-callout svg { flex: none; width: 26px; height: 26px; margin-top: 5px; transform: rotate(180deg); color: #5c7330; }\n@media (prefers-color-scheme: dark) { .on-callout svg { color: #aebf7a; } }\n@media (max-width: 640px) { .on-callout { gap: 12px; } .on-callout svg { width: 22px; height: 22px; margin-top: 3px; } }\n@media (max-width: 576px) { .on-line { display: block; } }\n.on-pill { color: var(--on-text); font-size: 17px; font-weight: 500; line-height: 1.4; }\n.on-pill + .on-pill::before { content: \"·\"; margin-right: 8px; color: var(--on-muted); }\n@media (max-width: 359px) { .on-pill { font-size: 15px; } }\n.on-version { color: inherit; padding: 12px 0; text-decoration: underline; text-decoration-color: var(--on-muted); text-decoration-thickness: 1px; text-underline-offset: 4px; }\n.on-title-icon { display: inline-flex; margin-right: 10px; }\n.on-title-icon svg { width: 22px; height: 22px; }\n.on-smile img { display: block; width: 148px; height: auto; }\n.on-sign img { width: 72px; }\n#get-started h2 + p + a::after, #get-started h2 + a::after { content: \"\"; position: absolute; inset: 0; border-radius: 20px; }\n.on-btn-icon { display: inline-flex; margin-right: 8px; }\n.on-btn-icon svg { width: 18px; height: 18px; }\n.on-shot > * { position: relative; }\n.on-shot { position: relative; line-height: 0; }\n.on-shot img { display: block; width: 100%; height: auto; border: 1px solid var(--on-border); box-sizing: border-box; }\n.on-desktop img { border-radius: 16px; }\n.on-phone { position: absolute; right: 44px; bottom: -36px; width: 22%; }\n.on-phone img { border-radius: 26px; box-shadow: 0 18px 50px rgba(0, 0, 0, 0.35); }\n@media (max-width: 1023px) { .on-phone { right: 60px; bottom: -20px; } }\n@media (max-width: 576px) { .on-smile img { width: 112px; } .on-sign img { width: 72px; } .on-desktop { display: none; } .on-shot .on-phone { display: block; position: static; width: 74%; max-width: 300px; margin: 0 auto; } }\n/* The story opens by itself once its first paragraph has been on screen long\n   enough to read slowly. Without the script, or in print, all of it shows. */\n@media screen {\n  .on-story-wait .on-story-rest { display: grid; grid-template-rows: 0fr; margin-top: -20px; opacity: 0; transition: grid-template-rows 1.4s cubic-bezier(0.4, 0, 0.2, 1), margin-top 1.4s cubic-bezier(0.4, 0, 0.2, 1), opacity 1.4s ease 0.5s; }\n  .on-story-wait .on-story-inner { min-height: 0; overflow: hidden; }\n  .on-story-wait.on-story-open .on-story-rest { grid-template-rows: 1fr; margin-top: 0; opacity: 1; }\n}\n</style>\n<script>\ndocument.addEventListener(\"DOMContentLoaded\", function () {\n  var first = document.querySelector(\".on-story-first\");\n  if (!first || !(\"IntersectionObserver\" in window)) return;\n  var letter = first.parentElement;\n  // Two words a second is a slow, careful reader.\n  var left = first.textContent.trim().split(/\\s+/).length / 2 * 1000;\n  var seen = false, since = 0, timer;\n  letter.classList.add(\"on-story-wait\");\n  function open() { letter.classList.add(\"on-story-open\"); watch.disconnect(); document.removeEventListener(\"visibilitychange\", update); }\n  // Only time with the paragraph on screen and the tab in front counts.\n  function update() {\n    var reading = seen && !document.hidden;\n    if (reading && !since) { since = Date.now(); timer = setTimeout(open, left); }\n    if (!reading && since) { clearTimeout(timer); left = Math.max(0, left - (Date.now() - since)); since = 0; }\n  }\n  var watch = new IntersectionObserver(function (entries) { seen = entries[entries.length - 1].intersectionRatio >= 0.8; update(); }, { threshold: [0, 0.8, 1] });\n  watch.observe(first);\n  document.addEventListener(\"visibilitychange\", update);\n});\n</script>\n{% include \"open_notes_website/templates/includes/on_analytics.html\" %}",
  "idx": 0,
  "is_standard": 1,
  "is_template": 0,
  "meta_description": "A minimal, private notes app for iPhone, iPad, Android and the web. Open source, free forever.",
- "modified": "2026-12-23 18:03:02.000000",
+ "modified": "2026-12-23 18:08:19.000000",
  "modified_by": "Administrator",
  "name": "open-notes",
  "owner": "Administrator",
