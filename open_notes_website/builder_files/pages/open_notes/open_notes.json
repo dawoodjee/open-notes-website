@@ -975,7 +975,7 @@
              },
              "tabletStyles": {},
              "children": [],
-             "innerHTML": "I'm not comfortable giving any company that much access to my life. That's why privacy is really important."
+             "innerHTML": "I'm not comfortable giving any company that much access to my life. So privacy is really important."
             },
             {
              "attributes": {},
@@ -1230,7 +1230,7 @@
  "is_standard": 1,
  "is_template": 0,
  "meta_description": "A minimal, private notes app for iPhone, iPad, Android and the web. Open source, free forever.",
- "modified": "2026-12-23 18:03:02.000000",
+ "modified": "2026-12-23 18:20:30.000000",
  "modified_by": "Administrator",
  "name": "open-notes",
  "owner": "Administrator",
