@@ -13,7 +13,7 @@
  "is_standard": 1,
  "is_template": 0,
  "meta_description": "What the Notes app and this website collect, in plain language.",
- "modified": "2026-12-23 10:18:24.000000",
+ "modified": "2026-12-23 19:17:46.000000",
  "modified_by": "Administrator",
  "name": "privacy",
  "owner": "Administrator",
@@ -117,7 +117,7 @@
        "mobileStyles": {},
        "tabletStyles": {},
        "children": [],
-       "innerHTML": "Last updated 19 December 2026"
+       "innerHTML": "Last updated 23 December 2026"
       }
      ],
      "blockName": "Heading"
@@ -184,7 +184,7 @@
        },
        "tabletStyles": {},
        "children": [],
-       "innerHTML": "The short version: <strong>neither the app nor this website uses analytics or tracking</strong>, and your notes are encrypted on your device before they go anywhere. I'm Adam Dawoodjee, and I run both.",
+       "innerHTML": "The short version: <strong>the Notes app has no analytics and no tracking</strong>, and your notes are encrypted on your device before they go anywhere. <strong>This website counts visits without identifying anyone.</strong> I'm Adam Dawoodjee, and I run both.",
        "visibilityCondition": {
         "comesFrom": "dataScript",
         "key": "analytics_off"
@@ -254,7 +254,7 @@
        },
        "tabletStyles": {},
        "children": [],
-       "innerHTML": "<ul><li><strong>Without an account</strong>, your notes stay on your device. The app sends nothing anywhere.</li><li><strong>With sync on</strong>, you sign in with an emailed link or code, or with Google. The sync service I run (on Supabase) then holds your email address, your sign-in records, and your notes and folders in encrypted form.</li><li><strong>What the server can and can't see.</strong> Titles, note text and folder names are encrypted on your device with a key only you hold, so neither the server nor I can read them. The server sees what it needs to sync: when notes and folders were created and changed, how folders nest, and flags such as whether a note is in Recently Deleted.</li><li><strong>Signing in with Google</strong> gives the service your email address and the name and picture on your Google account, and Google knows you signed in.</li><li><strong>Deleting your account</strong> in Settings removes it, with your encrypted notes and keys, from the server 30 days later. You can cancel during those 30 days. You can export your notes at any time as a zip of Markdown files.</li><li><strong>If you host your own server</strong>, it's yours, and none of this involves me.</li></ul>"
+       "innerHTML": "<ul><li><strong>Without an account</strong>, your notes stay on your device. The app sends nothing anywhere.</li><li><strong>With sync on</strong>, you sign in with an emailed link or code, or with Google. The sync service I run (on Supabase) then holds your email address, your sign-in records, and your notes and folders in encrypted form.</li><li><strong>What the server can and can't see.</strong> Titles, note text and folder names are encrypted on your device with a key only you hold, so neither the server nor I can read them. The server sees what it needs to sync: when notes and folders were created and changed, how folders nest, and flags such as whether a note is in Recently Deleted.</li><li><strong>What I look at.</strong> I look at totals, such as how many accounts were active this week, to know whether Notes is working. I never look at one person's activity, and I can't read your notes.</li><li><strong>Signing in with Google</strong> gives the service your email address and the name and picture on your Google account, and Google knows you signed in.</li><li><strong>Deleting your account</strong> in Settings removes it, with your encrypted notes and keys, from the server 30 days later. You can cancel during those 30 days. You can export your notes at any time as a zip of Markdown files.</li><li><strong>If you host your own server</strong>, it's yours, and none of this involves me.</li></ul>"
       }
      ],
      "blockName": "The app"
@@ -343,7 +343,7 @@
        },
        "tabletStyles": {},
        "children": [],
-       "innerHTML": "This website has no analytics and no ads. It sets a few basic cookies to work, and they don't identify you. Like most websites, its server also keeps a record of visits, including IP addresses, for about two weeks to keep things running safely.",
+       "innerHTML": "I count visits, which site people came from, and which buttons they use. There are no analytics cookies, no visitor profiles and no other company involved. To avoid counting you twice in a day, the server keeps a scrambled code in memory and discards it within a day. Only totals are saved.<br><br>The site shows no ads. It sets a few basic cookies to work, and they don't identify you. Like most websites, its server also keeps a record of visits, including IP addresses, for about two weeks to keep things running safely.",
        "visibilityCondition": {
         "comesFrom": "dataScript",
         "key": "analytics_off"
@@ -549,7 +549,7 @@
        },
        "tabletStyles": {},
        "children": [],
-       "innerHTML": "You can ask what I hold about you, or ask me to delete it. Your notes are encrypted, so I can't see or hand over what they say, only that they exist."
+       "innerHTML": "You can ask what I hold about you, or ask me to delete it. Your notes are encrypted, so I can't see or hand over what they say, only that they exist.<br><br><strong>If I'm ever forced to hand over data:</strong> the analytics holds nothing about you. The sync service does hold your email, sign-in records and encrypted notes, as described above. I can't decrypt them."
       }
      ],
      "blockName": "Your rights"

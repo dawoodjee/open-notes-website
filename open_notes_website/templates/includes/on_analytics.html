@@ -1,8 +1,9 @@
 {#-
   Website analytics and the consent banner. Included from each page's head HTML.
 
-  Renders NOTHING unless an ID is set in Open Notes Website Settings, so a fresh
-  install loads no analytics and makes no location lookup.
+  Our own anonymous counter (on_count.html) always comes along. Everything below
+  it renders NOTHING unless an ID is set in Open Notes Website Settings, so a
+  fresh install loads no outside analytics and makes no location lookup.
 
   With an ID set (behaviour chosen in the notes repo's iteration-2 Decisions Log,
   2026-10-16, ported from the old IDEAS site):
@@ -17,6 +18,7 @@
     reopens the banner (the privacy page has one).
   The privacy page describes exactly this; change both together.
 -#}
+{% include "open_notes_website/templates/includes/on_count.html" %}
 {%- set on_ga_id = frappe.db.get_single_value("Open Notes Website Settings", "ga_measurement_id") or "" -%}
 {%- set on_clarity_id = frappe.db.get_single_value("Open Notes Website Settings", "clarity_project_id") or "" -%}
 {%- if on_ga_id or on_clarity_id %}
