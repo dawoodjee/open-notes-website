@@ -553,7 +553,7 @@
        "children": [],
        "classes": [],
        "element": "h2",
-       "innerHTML": "Made for peace of mind",
+       "innerHTML": "Made for your peace&nbsp;of&nbsp;mind",
        "mobileStyles": {
         "fontSize": "28px"
        },
@@ -596,7 +596,7 @@
            "children": [],
            "classes": [],
            "element": "h3",
-           "innerHTML": "Minimal but powerful",
+           "innerHTML": "Minimal yet powerful",
            "mobileStyles": {},
            "tabletStyles": {}
           },
@@ -612,7 +612,7 @@
            "children": [],
            "classes": [],
            "element": "p",
-           "innerHTML": "Confidently start writing, no sign-in required. Set up sync, AI and connected apps when needed.",
+           "innerHTML": "Just start writing, no distractions, no sign-in required. Connect your other devices, AI and apps as you need them.",
            "mobileStyles": {},
            "tabletStyles": {}
           }
@@ -1175,7 +1175,7 @@
  "is_standard": 1,
  "is_template": 0,
  "meta_description": "A minimal, private notes app for iPhone, iPad, Android and the web. Open source, free forever.",
- "modified": "2026-12-23 06:13:02.000000",
+ "modified": "2026-12-23 06:30:00.000000",
  "modified_by": "Administrator",
  "name": "open-notes",
  "owner": "Administrator",
