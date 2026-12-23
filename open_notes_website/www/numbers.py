@@ -13,6 +13,22 @@ sitemap = 0
 RANGES = (7, 30, 90)
 CHOICES = ("Web", "Android", "iOS")
 
+# Where a link gets shared: the name on the button, and the label in the link.
+SHARE = (
+	("WhatsApp", "whatsapp"),
+	("Reddit", "reddit"),
+	("X", "x"),
+	("LinkedIn", "linkedin"),
+	("Instagram", "instagram"),
+	("Facebook", "facebook"),
+	("TikTok", "tiktok"),
+	("YouTube", "youtube"),
+	("Telegram", "telegram"),
+	("Email", "email"),
+	("Hacker News", "hacker-news"),
+	("Product Hunt", "product-hunt"),
+)
+
 # Below this, a percentage is about a handful of people, not about the product.
 ENOUGH_ACCOUNTS = 30
 ENOUGH_GROWN = 10
@@ -27,7 +43,7 @@ def get_context(context):
 
 	days = cint(frappe.form_dict.get("days"))
 	days = days if days in RANGES else 30
-	context.days, context.ranges = days, RANGES
+	context.days, context.ranges, context.share = days, RANGES, SHARE
 	context.update(story(days))
 	return context
 

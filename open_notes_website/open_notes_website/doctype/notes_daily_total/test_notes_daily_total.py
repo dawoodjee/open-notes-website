@@ -104,6 +104,17 @@ class IntegrationTestNotesDailyTotal(IntegrationTestCase):
 		self.assertEqual(self.total("campaign"), 0)
 		self.assertNotIn("jo", json.dumps(frappe.get_all("Web Page View", fields=["*"]), default=str))
 
+	def test_every_share_link_is_counted_under_its_name(self):
+		for number, (_name, label) in enumerate(page.SHARE):
+			self.browse(ip=f"203.0.113.{number}")
+			self.visit(source=label, campaign="launch")
+		self.browse(ip="203.0.113.99", agent=f"{PHONE} Telegram-Android/12.2")
+		self.visit(source="telegram")
+		count.save_waiting()
+		found = totals.between("source", today(), today())
+		self.assertEqual(found, {label: 2 if label == "telegram" else 1 for _name, label in page.SHARE})
+		self.assertEqual(self.total("campaign", "launch"), len(page.SHARE))
+
 	def test_nothing_saved_says_who_or_when(self):
 		self.browse()
 		self.visit()
