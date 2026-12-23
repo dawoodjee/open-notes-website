@@ -48,6 +48,28 @@ them:
   consent banner and no location lookup. Saving checks each ID's format,
   because they're written into a script on every page.
 
+#### The numbers page
+
+`/numbers` (System Managers only) answers one question: is Notes working? It
+reads one table, **Notes Daily Total**: a day, what was counted, how many.
+
+- **Visits and clicks** come from our own counter (`numbers/count.py`). It sets
+  no cookie and saves nothing about a visitor. Builder's own charts (Settings →
+  Analytics) read the same visits. Builder's fingerprinting script is kept off
+  by `website_context` in `hooks.py`: leave that there.
+- **Downloads** come from GitHub's public counts, every six hours.
+- **Accounts** come from the sync server's `product-totals` function, as counts
+  only. Set its address and secret in the site's config, or leave them out and
+  the page says it has heard nothing:
+
+  ```bash
+  bench --site <site> set-config notes_totals_url https://<project>.supabase.co/functions/v1/product-totals
+  bench --site <site> set-config notes_totals_secret <the function's NUMBERS_SECRET>
+  ```
+
+To count something new, call `totals.add(day, "what", "detail")`. To share a
+link you can measure, add `?utm_source=reddit&utm_campaign=launch`.
+
 #### How analytics consent works
 
 `templates/includes/on_analytics.html`, included from each page's head HTML.

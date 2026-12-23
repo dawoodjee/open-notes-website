@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Numbers · Notes</title>
+<link rel="icon" type="image/svg+xml" href="/assets/open_notes_website/images/favicon.svg">
+<style>
+:root { color-scheme: light dark; --bg: #fbfbfd; --card: #fff; --text: #1d1d1f; --muted: #6e6e73; --line: rgba(0,0,0,.1); --moss: #5c7330; --bar: #dfe6cd; --lift: 0 1px 2px rgba(0,0,0,.04), 0 8px 24px rgba(0,0,0,.05); }
+@media (prefers-color-scheme: dark) { :root { --bg: #0a0a0c; --card: #1d1d1f; --text: #f5f5f7; --muted: #a1a1a6; --line: rgba(255,255,255,.12); --moss: #aebf7a; --bar: #3b4426; --lift: none; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.5 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, "Helvetica Neue", sans-serif; -webkit-font-smoothing: antialiased; }
+main { max-width: 860px; margin: 0 auto; padding: 56px 24px 96px; }
+header { display: flex; flex-wrap: wrap; gap: 16px; align-items: end; justify-content: space-between; margin-bottom: 32px; }
+h1 { margin: 0; font-size: 34px; line-height: 1.15; letter-spacing: -.02em; }
+h2 { margin: 0 0 20px; font-size: 21px; line-height: 1.3; letter-spacing: -.01em; }
+h3 { margin: 28px 0 8px; font-size: 15px; font-weight: 600; color: var(--muted); }
+p { margin: 0; }
+.muted { color: var(--muted); }
+.small { font-size: 15px; }
+nav { display: flex; gap: 4px; padding: 4px; border-radius: 980px; background: var(--card); border: 1px solid var(--line); }
+nav a { min-height: 36px; padding: 0 16px; display: flex; align-items: center; border-radius: 980px; color: var(--muted); text-decoration: none; font-size: 15px; }
+nav a[aria-current] { background: var(--bar); color: var(--text); font-weight: 600; }
+a:focus-visible { outline: 2px solid var(--moss); outline-offset: 2px; }
+section { background: var(--card); border: 1px solid var(--line); border-radius: 24px; box-shadow: var(--lift); padding: 32px; margin-top: 20px; }
+.row { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 24px; }
+.stat b { display: block; font-size: 32px; line-height: 1.2; font-weight: 600; letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
+.stat span { display: block; }
+.stat .muted { font-size: 15px; }
+.fit b { font-size: 28px; line-height: 1.25; letter-spacing: -.02em; }
+.fit p { margin-top: 8px; max-width: 60ch; }
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 0 40px; }
+ul.bars { list-style: none; margin: 0; padding: 0; }
+.bars li { position: relative; display: flex; justify-content: space-between; gap: 12px; padding: 7px 10px; margin-bottom: 4px; font-size: 15px; }
+.bars li > * { position: relative; overflow-wrap: anywhere; }
+.bars i { position: absolute; inset: 0 auto 0 0; background: var(--bar); border-radius: 8px; }
+table { width: 100%; border-collapse: collapse; font-size: 15px; font-variant-numeric: tabular-nums; }
+th { text-align: left; font-weight: 400; color: var(--muted); }
+th, td { padding: 10px 0; border-bottom: 1px solid var(--line); }
+tr:last-child td { border-bottom: 0; }
+td:not(:first-child), th:not(:first-child) { text-align: right; }
+code { font: 14px/1.5 ui-monospace, Menlo, monospace; overflow-wrap: anywhere; }
+.gaps { margin: 0; padding-left: 1.2em; }
+.gaps li + li { margin-top: 8px; }
+.late { margin-top: 20px; color: var(--muted); font-size: 15px; }
+@media (max-width: 576px) { main { padding: 32px 16px 64px; } section { padding: 24px 20px; border-radius: 22px; } .row { grid-template-columns: 1fr 1fr; gap: 20px 16px; } .two { grid-template-columns: 1fr; } .stat b { font-size: 28px; } nav { width: 100%; } nav a { flex: 1; justify-content: center; } }
+</style>
+</head>
+<body>
+{%- macro stat(number, name, note="") %}
+<div class="stat"><b>{{ "–" if number is none else frappe.format(number, "Int") }}</b><span>{{ name }}</span>{% if note %}<span class="muted">{{ note }}</span>{% endif %}</div>
+{%- endmacro %}
+{%- macro ranked(items, empty) %}
+{% if items %}<ul class="bars">{% for item in items %}<li><i style="width: {{ item.width }}%"></i><span>{{ item.name|e }}</span><span>{{ item.count }}</span></li>{% endfor %}</ul>{% else %}<p class="muted small">{{ empty }}</p>{% endif %}
+{%- endmacro %}
+<main>
+<header>
+	<div><h1>Is Notes working?</h1><p class="muted">{{ period }}</p></div>
+	<nav aria-label="Period">{% for r in ranges %}<a href="/numbers?days={{ r }}"{% if r == days %} aria-current="page"{% endif %}>{{ r }} days</a>{% endfor %}</nav>
+</header>
+
+<section class="fit">
+	<h2 class="muted">Is it a fit?</h2>
+	<b>{{ fit.word }}</b>
+	<p class="muted">{{ fit.why }}</p>
+</section>
+
+<section>
+	<h2>1. Are people finding it?</h2>
+	<div class="row">{{ stat(visitors, "visitors", visitors_change) }}</div>
+	<div class="two">
+		<div><h3>Where they came from</h3>{{ ranked(sources, "No visits in this period yet.") }}</div>
+		<div><h3>Campaign links</h3>{{ ranked(campaigns, "None used yet. To measure a link you share, end it with:") }}{% if not campaigns %}<code>?utm_source=reddit&amp;utm_campaign=launch</code>{% endif %}</div>
+	</div>
+</section>
+
+<section>
+	<h2>2. Do they start?</h2>
+	<div class="row">
+		{{ stat(chose, "chose Web, Android or iOS", (chose_rate ~ "% of visitors") if chose_rate is not none else "") }}
+		{{ stat(downloads.total if downloads else none, "downloads", "ever, updates included" if downloads and downloads.ever else "updates included") }}
+		{{ stat(signups if has_accounts else none, "signed up", (signups_rate ~ "% of visitors") if signups_rate is not none else (signups_change or "")) }}
+		{{ stat(with_note, "accounts with a synced note", (note_rate ~ "% of all") if note_rate is not none else "") }}
+	</div>
+	<div class="two">
+		<div><h3>Which one</h3><table><tr><th></th><th>Chose</th><th>Downloads</th></tr>{% for c in chosen %}<tr><td>{{ c.name }}</td><td>{{ c.count }}</td><td>{{ downloads.each.get(c.name, "") if downloads else "" }}</td></tr>{% endfor %}</table></div>
+		<div><h3>Other buttons</h3>{{ ranked(clicks, "None pressed in this period.") }}</div>
+	</div>
+</section>
+
+<section>
+	<h2>3. Do they use it?</h2>
+	<div class="row">
+		{{ stat(active_1, "active today") }}
+		{{ stat(active_7, "active this week", active_change) }}
+		{{ stat(active_30, "active this month") }}
+		{{ stat(with_5_notes, "with 5 notes or more", (five_rate ~ "% of all") if five_rate is not none else "") }}
+	</div>
+	<p class="late">Active means they opened Notes while signed in. {{ accounts if accounts is not none else "No" }} accounts in all.</p>
+</section>
+
+<section>
+	<h2>4. Do they stay?</h2>
+	<div class="row">
+		{{ stat(stayed_28, "still here after 4 weeks", "of " ~ older_than_28 if older_than_28 is not none else "") }}
+		{{ stat(quiet, "quiet for 2 weeks") }}
+		{{ stat(leaving, "deleting their account") }}
+		{{ stat(deleted, "deleted, ever") }}
+	</div>
+	{% if weeks and not weeks|selectattr("joined")|list %}
+	<p class="late">Sign-ups by week show here once a week has five or more. Smaller groups stay hidden, so they can't point at one person.</p>
+	{% elif weeks %}
+	<h3>By the week they signed up</h3>
+	<table><tr><th>Week of</th><th>Signed up</th><th>Active in the last 7 days</th></tr>
+	{% for w in weeks %}<tr><td>{{ w.week }}</td>{% if w.joined is none %}<td class="muted" colspan="2">fewer than 5, so not shown</td>{% else %}<td>{{ w.joined }}</td><td>{{ w.rate }}%</td>{% endif %}</tr>{% endfor %}</table>
+	{% endif %}
+</section>
+
+<section>
+	<h2>What we can't see</h2>
+	<ul class="gaps">
+		<li>People who never sign in: whether they use Notes, stay or leave.</li>
+		<li>Opens of the web app. We see the click on Web, not what follows.</li>
+		<li>Whether a download is a new person, an update or one of our tests.</li>
+		<li>Whether a visitor came back on another day. Each day starts from nothing.</li>
+		<li>Which visit led to which sign-up. We compare totals, never people.</li>
+		<li>Your own accounts are in these numbers. Your visits aren't, while you're signed in here.</li>
+	</ul>
+</section>
+
+<p class="late">{% if counting_since %}Counting visits since {{ counting_since }}.{% else %}No visits counted yet.{% endif %}{% if not can_compare %} Changes show once there is an earlier period to compare with.{% endif %} Visits are saved once an hour. {{ late|join(" ") }}</p>
+</main>
+</body>
+</html>

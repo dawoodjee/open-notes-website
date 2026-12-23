@@ -263,3 +263,25 @@ required_apps = ["builder"]
 # List of apps whose translatable strings should be excluded from this app's translations.
 # ignore_translatable_strings_from = []
 
+
+# ─── The numbers page (/numbers) ───────────────────────────────────────────
+# Counting without watching anyone: open_notes_website/numbers/count.py.
+
+# Builder shows its charts only while Website Settings' tracking switch is on.
+# That switch also puts a browser-fingerprinting script on every page. This says
+# "off" to every page, whatever the switch says. The two addresses that script
+# reports to don't look at website_context, so they are closed separately.
+# Builder's charts are then fed by our counter and nothing else.
+website_context = {"enable_view_tracking": 0}
+
+override_whitelisted_methods = {
+	"frappe.website.doctype.web_page_view.web_page_view.make_view_log": "open_notes_website.numbers.count.ignored",
+	"builder.api.make_click_log": "open_notes_website.numbers.count.ignored",
+}
+
+after_install = "open_notes_website.numbers.setup.turn_on_builder_charts"
+
+scheduler_events = {
+	"hourly": ["open_notes_website.numbers.count.save_waiting"],
+	"cron": {"15 */6 * * *": ["open_notes_website.numbers.fetch.fetch_all"]},
+}
