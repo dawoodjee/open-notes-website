@@ -70,7 +70,7 @@
         "fontSize": "clamp(33px, 10.6vw, 46px)",
         "fontWeight": "700",
         "lineHeight": "1.08",
-        "marginTop": "40px"
+        "marginTop": "48px"
        },
        "tabletStyles": {
         "fontSize": "clamp(52px, 9vw, 76px)",
@@ -94,7 +94,7 @@
        "innerHTML": "<span class=\"on-line\">Notes for all your devices.</span> <span class=\"on-line\">Minimal like Apple Notes.</span> <span class=\"on-line\">Private enough for your innermost secrets.</span>",
        "mobileStyles": {
         "fontSize": "clamp(15px, 4.5vw, 18px)",
-        "marginTop": "20px"
+        "marginTop": "24px"
        },
        "tabletStyles": {
         "fontSize": "clamp(19px, 2.7vw, 22px)",
@@ -277,7 +277,7 @@
         "flexDirection": "column",
         "flexWrap": "nowrap",
         "gap": "0",
-        "marginTop": "40px",
+        "marginTop": "48px",
         "boxSizing": "border-box",
         "padding": "10px 20px",
         "borderRadius": "20px",
@@ -306,8 +306,8 @@
        "innerHTML": "<a href=\"https://github.com/dawoodjee/notes/releases/latest\" rel=\"noopener\">Beta 0.3.4</a> · Open source · Free forever",
        "mobileStyles": {
         "display": "block",
-        "marginTop": "auto",
-        "paddingTop": "32px"
+        "marginTop": "20px",
+        "paddingLeft": "20px"
        },
        "tabletStyles": {},
        "blockName": "Labels, phones only"
@@ -318,9 +318,9 @@
      "mobileStyles": {
       "alignItems": "flex-start",
       "textAlign": "left",
-      "padding": "clamp(72px, 13svh, 112px) 20px 32px",
+      "padding": "40px 20px 56px",
       "gap": "0",
-      "justifyContent": "flex-start",
+      "justifyContent": "center",
       "minHeight": "100svh"
      },
      "tabletStyles": {
@@ -1025,7 +1025,7 @@
  "is_standard": 1,
  "is_template": 0,
  "meta_description": "A minimal, private notes app for iPhone, iPad, Android and the web. Open source, free forever.",
- "modified": "2026-12-23 18:48:11.000000",
+ "modified": "2026-12-23 19:10:56.000000",
  "modified_by": "Administrator",
  "name": "open-notes",
  "owner": "Administrator",
