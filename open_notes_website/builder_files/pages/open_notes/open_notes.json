@@ -201,7 +201,10 @@
             "minWidth": "124px",
             "whiteSpace": "nowrap"
            },
-           "tabletStyles": {},
+           "tabletStyles": {
+            "padding": "12px clamp(14px, 2.6vw, 22px)",
+            "whiteSpace": "nowrap"
+           },
            "visibilityCondition": {
             "comesFrom": "dataScript",
             "key": "web_url"
@@ -229,7 +232,9 @@
           "borderBottom": "1px solid var(--on-border)",
           "boxShadow": "none"
          },
-         "tabletStyles": {},
+         "tabletStyles": {
+          "padding": "clamp(14px, calc(7.3vw - 28px), 28px)"
+         },
          "blockName": "Web"
         },
         {
@@ -330,7 +335,10 @@
             "minWidth": "124px",
             "whiteSpace": "nowrap"
            },
-           "tabletStyles": {},
+           "tabletStyles": {
+            "padding": "12px clamp(14px, 2.6vw, 22px)",
+            "whiteSpace": "nowrap"
+           },
            "visibilityCondition": {
             "comesFrom": "dataScript",
             "key": "android_url"
@@ -358,7 +366,9 @@
           "borderBottom": "1px solid var(--on-border)",
           "boxShadow": "none"
          },
-         "tabletStyles": {},
+         "tabletStyles": {
+          "padding": "clamp(14px, calc(7.3vw - 28px), 28px)"
+         },
          "blockName": "Android"
         },
         {
@@ -437,7 +447,10 @@
             "minWidth": "124px",
             "whiteSpace": "nowrap"
            },
-           "tabletStyles": {}
+           "tabletStyles": {
+            "padding": "12px clamp(14px, 2.6vw, 22px)",
+            "whiteSpace": "nowrap"
+           }
           }
          ],
          "classes": [],
@@ -452,7 +465,9 @@
           "borderRadius": "0",
           "boxShadow": "none"
          },
-         "tabletStyles": {},
+         "tabletStyles": {
+          "padding": "clamp(14px, calc(7.3vw - 28px), 28px)"
+         },
          "blockName": "iPhone and iPad"
         }
        ],
@@ -470,9 +485,7 @@
         "borderRadius": "22px",
         "boxShadow": "var(--on-lift)"
        },
-       "tabletStyles": {
-        "gridTemplateColumns": "1fr"
-       }
+       "tabletStyles": {}
       },
       {
        "attributes": {},
@@ -1170,12 +1183,12 @@
  "doctype": "Builder Page",
  "draft_blocks": null,
  "dynamic_route": 0,
- "head_html": "<style>\n:root { --on-card: #ffffff; --on-fill: #f2f2f4; --on-lift: 0 1px 2px rgba(0, 0, 0, 0.04), 0 8px 24px rgba(0, 0, 0, 0.05); }\n@media (prefers-color-scheme: dark) { :root { --on-card: var(--on-surface); --on-fill: var(--on-bg); --on-lift: none; } }\nhtml:root { font-family: -apple-system, BlinkMacSystemFont, \"SF Pro Text\", \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif; }\nhtml, body { margin: 0; background: var(--on-bg); }\na:focus-visible { outline: 2px solid var(--on-accent); outline-offset: 3px; }\n@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }\nfooter a, .on-legal a:not(.on-choices) { color: inherit; text-decoration: underline; text-underline-offset: 2px; }\n.on-legal ul { margin: 0; padding-left: 1.25em; }\n.on-legal li + li { margin-top: 10px; }\n.on-legal strong { color: var(--on-text); font-weight: 600; }\n.on-choices { display: inline-flex; align-items: center; min-height: 44px; padding: 0 22px; border-radius: 980px; border: 1px solid var(--on-border); color: var(--on-text); text-decoration: none; font-weight: 600; }\nsection div { text-wrap: pretty; }\nh1 { text-wrap: balance; }\n.on-lead { display: block; text-wrap: balance; }\n@media (max-width: 640px) { .on-line { display: block; } }\n.on-pill { color: var(--on-text); font-size: 17px; font-weight: 500; line-height: 1.4; }\n.on-pill + .on-pill::before { content: \"·\"; margin-right: 8px; color: var(--on-muted); }\n@media (max-width: 359px) { .on-pill { font-size: 15px; } }\n.on-version { color: inherit; padding: 12px 0; text-decoration: underline; text-decoration-color: var(--on-muted); text-decoration-thickness: 1px; text-underline-offset: 4px; }\n.on-title-icon { display: inline-flex; margin-right: 10px; }\n.on-title-icon svg { width: 22px; height: 22px; }\n.on-smile img { display: block; width: 148px; height: auto; }\n.on-sign img { width: 72px; }\n#get-started h2 + p + a::after, #get-started h2 + a::after { content: \"\"; position: absolute; inset: 0; border-radius: 20px; }\n.on-btn-icon { display: inline-flex; margin-right: 8px; }\n.on-btn-icon svg { width: 18px; height: 18px; }\n.on-shot > * { position: relative; }\n.on-shot { position: relative; line-height: 0; }\n.on-shot img { display: block; width: 100%; height: auto; border: 1px solid var(--on-border); box-sizing: border-box; }\n.on-desktop img { border-radius: 16px; }\n.on-phone { position: absolute; right: 44px; bottom: -36px; width: 22%; }\n.on-phone img { border-radius: 26px; box-shadow: 0 18px 50px rgba(0, 0, 0, 0.35); }\n@media (max-width: 640px) { .on-desktop { display: none; } .on-shot .on-phone { display: block; position: static; width: 74%; max-width: 300px; margin: 0 auto; } }\n</style>\n{% include \"open_notes_website/templates/includes/on_analytics.html\" %}",
+ "head_html": "<style>\n:root { --on-card: #ffffff; --on-fill: #f2f2f4; --on-lift: 0 1px 2px rgba(0, 0, 0, 0.04), 0 8px 24px rgba(0, 0, 0, 0.05); }\n@media (prefers-color-scheme: dark) { :root { --on-card: var(--on-surface); --on-fill: var(--on-bg); --on-lift: none; } }\nhtml:root { font-family: -apple-system, BlinkMacSystemFont, \"SF Pro Text\", \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif; }\nhtml, body { margin: 0; background: var(--on-bg); }\na:focus-visible { outline: 2px solid var(--on-accent); outline-offset: 3px; }\n@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }\nfooter a, .on-legal a:not(.on-choices) { color: inherit; text-decoration: underline; text-underline-offset: 2px; }\n.on-legal ul { margin: 0; padding-left: 1.25em; }\n.on-legal li + li { margin-top: 10px; }\n.on-legal strong { color: var(--on-text); font-weight: 600; }\n.on-choices { display: inline-flex; align-items: center; min-height: 44px; padding: 0 22px; border-radius: 980px; border: 1px solid var(--on-border); color: var(--on-text); text-decoration: none; font-weight: 600; }\nsection div { text-wrap: pretty; }\nh1 { text-wrap: balance; }\n.on-lead { display: block; text-wrap: balance; }\n.on-line:last-child { display: block; }\n@media (max-width: 640px) { .on-line { display: block; } }\n.on-pill { color: var(--on-text); font-size: 17px; font-weight: 500; line-height: 1.4; }\n.on-pill + .on-pill::before { content: \"·\"; margin-right: 8px; color: var(--on-muted); }\n@media (max-width: 359px) { .on-pill { font-size: 15px; } }\n.on-version { color: inherit; padding: 12px 0; text-decoration: underline; text-decoration-color: var(--on-muted); text-decoration-thickness: 1px; text-underline-offset: 4px; }\n.on-title-icon { display: inline-flex; margin-right: 10px; }\n.on-title-icon svg { width: 22px; height: 22px; }\n.on-smile img { display: block; width: 148px; height: auto; }\n.on-sign img { width: 72px; }\n#get-started h2 + p + a::after, #get-started h2 + a::after { content: \"\"; position: absolute; inset: 0; border-radius: 20px; }\n.on-btn-icon { display: inline-flex; margin-right: 8px; }\n.on-btn-icon svg { width: 18px; height: 18px; }\n.on-shot > * { position: relative; }\n.on-shot { position: relative; line-height: 0; }\n.on-shot img { display: block; width: 100%; height: auto; border: 1px solid var(--on-border); box-sizing: border-box; }\n.on-desktop img { border-radius: 16px; }\n.on-phone { position: absolute; right: 44px; bottom: -36px; width: 22%; }\n.on-phone img { border-radius: 26px; box-shadow: 0 18px 50px rgba(0, 0, 0, 0.35); }\n@media (max-width: 640px) { .on-desktop { display: none; } .on-shot .on-phone { display: block; position: static; width: 74%; max-width: 300px; margin: 0 auto; } }\n</style>\n{% include \"open_notes_website/templates/includes/on_analytics.html\" %}",
  "idx": 0,
  "is_standard": 1,
  "is_template": 0,
  "meta_description": "A minimal, private notes app for iPhone, iPad, Android and the web. Open source, free forever.",
- "modified": "2026-12-23 17:31:52.000000",
+ "modified": "2026-12-23 17:56:29.000000",
  "modified_by": "Administrator",
  "name": "open-notes",
  "owner": "Administrator",
