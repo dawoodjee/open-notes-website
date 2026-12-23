@@ -38,9 +38,11 @@ from open_notes_website.numbers.totals import add
 # The only clicks counted: the page's script can't name anything else.
 CLICKS = ("Web", "Android", "iOS", "Copy install line", "Source Code", "Contribute", "Reach out", "Version")
 
+# No chat apps here: their link previews never run the page's script, while people
+# who tap a link inside Telegram do, in a browser that has "Telegram" in its name.
 BOTS = re.compile(
 	r"bot|crawl|spider|slurp|preview|headless|lighthouse|pagespeed|monitor|uptime|scan|fetch|curl|wget|python|"
-	r"go-http|java/|okhttp|axios|node|facebookexternalhit|whatsapp|telegram|discord|slack|embed",
+	r"go-http|java/|okhttp|axios|node|facebookexternalhit|embed",
 	re.I,
 )
 

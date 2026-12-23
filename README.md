@@ -68,7 +68,8 @@ reads one table, **Notes Daily Total**: a day, what was counted, how many.
   ```
 
 To count something new, call `totals.add(day, "what", "detail")`. To share a
-link you can measure, add `?utm_source=reddit&utm_campaign=launch`.
+link you can measure, make it on the page, under **Share Notes**. The places
+offered are `SHARE` in `www/numbers.py`.
 
 #### How analytics consent works
 

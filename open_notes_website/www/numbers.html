@@ -40,7 +40,20 @@ th { text-align: left; font-weight: 400; color: var(--muted); }
 th, td { padding: 10px 0; border-bottom: 1px solid var(--line); }
 tr:last-child td { border-bottom: 0; }
 td:not(:first-child), th:not(:first-child) { text-align: right; }
-code { font: 14px/1.5 ui-monospace, Menlo, monospace; overflow-wrap: anywhere; }
+fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
+.chips input { position: absolute; opacity: 0; pointer-events: none; }
+.chips span { display: flex; align-items: center; min-height: 44px; padding: 0 16px; border: 1px solid var(--line); border-radius: 980px; font-size: 15px; cursor: pointer; }
+.chips input:checked + span { background: var(--bar); border-color: transparent; font-weight: 600; }
+.chips input:focus-visible + span, .field input:focus-visible, .copy button:focus-visible { outline: 2px solid var(--moss); outline-offset: 2px; }
+.fields { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin-top: 20px; }
+.field { display: block; font-size: 15px; color: var(--muted); }
+.field[hidden] { display: none; }
+.field input { display: block; width: 100%; height: 44px; margin-top: 6px; padding: 0 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--bg); color: var(--text); font: inherit; font-size: 17px; }
+.copy { display: flex; align-items: center; gap: 12px; margin-top: 20px; padding: 8px 8px 8px 16px; border-radius: 16px; background: var(--bg); border: 1px solid var(--line); }
+.copy output { flex: 1; min-width: 0; font-size: 15px; overflow-wrap: anywhere; user-select: all; -webkit-user-select: all; }
+.copy button { flex: none; min-width: 92px; min-height: 44px; border: 0; border-radius: 980px; background: var(--moss); color: var(--card); font: inherit; font-size: 15px; font-weight: 600; cursor: pointer; }
+.copy button:disabled { opacity: .4; cursor: default; }
 .gaps { margin: 0; padding-left: 1.2em; }
 .gaps li + li { margin-top: 8px; }
 .late { margin-top: 20px; color: var(--muted); font-size: 15px; }
@@ -71,8 +84,22 @@ code { font: 14px/1.5 ui-monospace, Menlo, monospace; overflow-wrap: anywhere; }
 	<div class="row">{{ stat(visitors, "visitors", visitors_change) }}</div>
 	<div class="two">
 		<div><h3>Where they came from</h3>{{ ranked(sources, "No visits in this period yet.") }}</div>
-		<div><h3>Campaign links</h3>{{ ranked(campaigns, "None used yet. To measure a link you share, end it with:") }}{% if not campaigns %}<code>?utm_source=reddit&amp;utm_campaign=launch</code>{% endif %}</div>
+		<div><h3>Campaign links</h3>{{ ranked(campaigns, "None named yet. Make one below, under Share Notes.") }}</div>
 	</div>
+</section>
+
+<section id="share">
+	<h2>Share Notes</h2>
+	<p class="muted small">Pick where you're posting, then copy. Visits from that link show up above, under its name.</p>
+	<fieldset class="chips" aria-label="Where you're posting">
+		{% for name, label in share %}<label><input type="radio" name="source" value="{{ label }}"{% if loop.first %} checked{% endif %}><span>{{ name }}</span></label>{% endfor %}
+		<label><input type="radio" name="source" value=""><span>Custom</span></label>
+	</fieldset>
+	<div class="fields">
+		<label class="field" id="custom" hidden>Where<input maxlength="40" placeholder="Friend's blog" autocomplete="off" autocapitalize="off"></label>
+		<label class="field" id="campaign">Name this post (optional)<input maxlength="40" placeholder="launch" autocomplete="off" autocapitalize="off"></label>
+	</div>
+	<div class="copy"><output aria-live="off"></output><button type="button">Copy</button></div>
 </section>
 
 <section>
@@ -131,5 +158,45 @@ code { font: 14px/1.5 ui-monospace, Menlo, monospace; overflow-wrap: anywhere; }
 
 <p class="late">{% if counting_since %}Counting visits since {{ counting_since }}.{% else %}No visits counted yet.{% endif %}{% if not can_compare %} Changes show once there is an earlier period to compare with.{% endif %} Visits are saved once an hour. {{ late|join(" ") }}</p>
 </main>
+<script>
+(function () {
+	var card = document.getElementById('share');
+	var where = card.querySelector('#custom'), post = card.querySelector('#campaign input');
+	var link = card.querySelector('output'), copy = card.querySelector('button'), timer;
+
+	// The counter ignores labels with anything but letters, numbers, dots and
+	// dashes (LABEL in numbers/count.py), so whatever is typed becomes one it takes.
+	function label(text) {
+		return text.normalize('NFD').replace(/[\u0300-\u036f]/g, '').normalize('NFC').toLowerCase().replace(/['\u2019]/g, '').replace(/[^\p{L}\p{N}_.]+/gu, '-').replace(/^-+|-+$/g, '').slice(0, 40);
+	}
+	function show() {
+		var picked = card.querySelector('[name=source]:checked').value;
+		where.hidden = !!picked;
+		var source = picked || label(where.querySelector('input').value), campaign = label(post.value);
+		var query = new URLSearchParams();
+		if (source) query.set('utm_source', source);
+		if (campaign) query.set('utm_campaign', campaign);
+		link.textContent = location.origin + '/' + (source ? '?' + query : '');
+		copy.disabled = !source;
+		clearTimeout(timer);
+		copy.textContent = 'Copy';
+	}
+	card.addEventListener('input', show);
+	card.addEventListener('change', function (event) {
+		show();
+		if (event.target.name === 'source' && !event.target.value) where.querySelector('input').focus();
+	});
+	copy.addEventListener('click', function () {
+		navigator.clipboard.writeText(link.textContent).then(function () {
+			copy.textContent = 'Copied';
+			timer = setTimeout(show, 2000);
+		}, function () {
+			// Not allowed to copy: leave the link selected, ready to copy by hand.
+			getSelection().selectAllChildren(link);
+		});
+	});
+	show();
+})();
+</script>
 </body>
 </html>
