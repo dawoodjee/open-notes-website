@@ -71,6 +71,27 @@ To count something new, call `totals.add(day, "what", "detail")`. To share a
 link you can measure, make it on the page, under **Share Notes**. The places
 offered are `SHARE` in `www/numbers.py`.
 
+**The same numbers in three places**, all private to System Managers:
+
+| Where | For |
+|---|---|
+| `/numbers` | A ten-second look, on a phone |
+| Desk → Notes Numbers | The full story, with trends |
+| Insights → Is Notes working? | Your own questions |
+
+`numbers/story.py` works the sums out for the first two. `numbers/desk.py` hands
+them to Desk's cards and charts. Insights reads `Notes Daily Total` itself, and a
+test checks that it agrees with the page.
+
+To add a number: save it with `totals.put()`, add it to `story()`, then show it in
+`www/numbers.html` and `FIGURES` in `numbers/desk.py`, with a Number Card.
+
+Insights is optional. The site works without it, but the Insights links in Desk
+lead nowhere until it is installed. Its dashboard is a file here
+(`insights_workbook/`), loaded on migrate, so change it on a developer site: a
+change made on the live site is refused. "Last 29 days, including the current
+one" is on purpose: Insights' "last 30 days" leaves today out.
+
 #### How analytics consent works
 
 `templates/includes/on_analytics.html`, included from each page's head HTML.

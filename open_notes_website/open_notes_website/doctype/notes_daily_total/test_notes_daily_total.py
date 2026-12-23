@@ -276,3 +276,26 @@ class IntegrationTestNotesDailyTotal(IntegrationTestCase):
 				lambda: notes_numbers.get({"show": "visitors"}),
 			):
 				self.assertRaises(frappe.PermissionError, ask)
+
+	def test_insights_says_the_same_as_the_page(self):
+		if "insights" not in frappe.get_installed_apps():
+			self.skipTest("Insights isn't on this site")
+		from insights.api.view import get_chart_data
+
+		from open_notes_website.numbers.story import story
+
+		# Insights reads through its own connection, so it only sees what is saved.
+		frappe.db.rollback()
+		frappe.set_user("Administrator")
+		dashboard = frappe.get_doc("Insights Dashboard v3", "notes-working")
+		when = next(item for item in frappe.parse_json(dashboard.items) if item["type"] == "filter")
+		chosen = {"When": {"operator": when["default_operator"], "value": when["default_value"]}}
+		rows = get_chart_data("notes-path", "notes-working", chosen, force=True)["rows"]
+		page = story(30)
+		found = {row["step"]: row["People"] for row in rows}
+		for step, name in (("1. Visited", "visitors"), ("2. Chose a version", "chose"), ("3. Signed up", "signups")):
+			self.assertEqual(found.get(step, 0), page[name])
+
+		for user in ("Guest", "test@example.com"):
+			frappe.set_user(user)
+			self.assertRaises(frappe.PermissionError, get_chart_data, "notes-path", "notes-working")
