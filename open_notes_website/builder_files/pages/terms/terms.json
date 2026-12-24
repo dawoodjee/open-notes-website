@@ -13,7 +13,7 @@
  "is_standard": 1,
  "is_template": 0,
  "meta_description": "The terms for the Notes sync service and this website.",
- "modified": "2026-12-23 10:18:24.000000",
+ "modified": "2026-12-24 19:00:00.000000",
  "modified_by": "Administrator",
  "name": "terms",
  "owner": "Administrator",
@@ -659,7 +659,7 @@
        "mobileStyles": {},
        "tabletStyles": {},
        "children": [],
-       "innerHTML": "Open source · Built with love by Adam Dawoodjee · <a href=\"/privacy\">Privacy</a> · <a href=\"/terms\">Terms</a>"
+       "innerHTML": "Open source · Built with love by <a href=\"https://adam.dawoodjee.com\" rel=\"noopener\">Adam Dawoodjee</a> · <a href=\"/privacy\">Privacy</a> · <a href=\"/terms\">Terms</a>"
       }
      ],
      "blockName": "Footer"
