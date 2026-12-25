@@ -116,14 +116,21 @@ before `install-app`: a running process can't load an app it hasn't seen.
 
 #### How analytics consent works
 
-`templates/includes/on_analytics.html`, included from each page's head HTML.
-On a first visit the browser asks `ipapi.co` for the visitor's country. In the
-EU or California, or if the lookup fails, a banner asks first; elsewhere the
-visitor is opted in. Until then (and after Refuse) Google Analytics runs with
-every consent type denied and Clarity doesn't load. Accept grants analytics
-storage only, never Google's ad flags. Any element with `data-analytics-choices`
-reopens the banner. The privacy page describes exactly this: change the two
-together.
+`public/js/analytics.js` loads Google Analytics and Clarity and shows the banner.
+The top of that file says who is asked first, and what loads before they answer.
+`templates/includes/on_analytics.html` puts it on these pages when an ID is set.
+The privacy page describes the same rules, so change them together.
+
+Test it, with every outside address faked:
+
+```bash
+node web_tests/analytics.mjs <folder that has node_modules/playwright>
+```
+
+**The other sites on the bench** (adam.dawoodjee.com with Road Rager, and
+mii.bantoo.app) use the same file. `deploy/other_sites/put.py` puts the tag and a
+privacy page on them, and `--undo` takes both off. This is temporary: it moves to
+the shared analytics app when that exists.
 
 ### Hosting the web app beside the site
 

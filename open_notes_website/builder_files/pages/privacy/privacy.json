@@ -13,7 +13,7 @@
  "is_standard": 1,
  "is_template": 0,
  "meta_description": "What the Notes app and this website collect, in plain language.",
- "modified": "2026-12-25 20:40:00.000000",
+ "modified": "2026-12-26 00:00:00.000000",
  "modified_by": "Administrator",
  "name": "privacy",
  "owner": "Administrator",
@@ -320,7 +320,7 @@
        },
        "tabletStyles": {},
        "children": [],
-       "innerHTML": "This website uses <strong>Google Analytics</strong> (which pages people visit and how they got there) and <strong>Microsoft Clarity</strong> (heatmaps and recordings of clicks and scrolling). They collect your IP address, device and browser details, and how you use the pages. The site shows no ads, and Google's advertising features are never turned on.",
+       "innerHTML": "This website uses <strong>Google Analytics</strong> (which pages people visit and how they got there) and <strong>Microsoft Clarity</strong> (heatmaps and recordings of clicks and scrolling). They collect your IP address, device and browser details, and how you use the pages. The site shows no ads, and Google's advertising features are never turned on. I also count visits and button presses myself, as totals that identify nobody. Like most websites, the server keeps a record of visits, including IP addresses, for about two weeks to keep things running safely.",
        "visibilityCondition": {
         "comesFrom": "dataScript",
         "key": "analytics_on"
@@ -366,7 +366,7 @@
        },
        "tabletStyles": {},
        "children": [],
-       "innerHTML": "<ul><li><strong>Who is asked.</strong> On your first visit, your browser asks ipapi.co to estimate your country from your IP address. If you're in the EU or California, or the estimate fails, you're asked before analytics run. Everywhere else, analytics are on by default and no banner appears.</li><li><strong>Before you answer, or if you refuse</strong>, Google Analytics runs with cookies denied: it sends cookieless pings without identifiers. Clarity doesn't load at all.</li><li><strong>Your choice</strong> is stored in your browser, not on a server. Clearing this site's data resets it.</li></ul>",
+       "innerHTML": "<ul><li><strong>Who is asked.</strong> If your device is set to a time zone in Europe, the UK or US Pacific time, or doesn't say, you're asked first. Everywhere else, analytics are on by default and no banner appears. If your browser asks sites not to track you, neither loads unless you accept here.</li><li><strong>Before you answer, or if you refuse</strong>, Google Analytics runs with cookies denied: it sends cookieless pings without identifiers. Clarity doesn't load at all.</li><li><strong>Your choice</strong> is stored in your browser, not on a server. Clearing this site's data resets it.</li></ul>",
        "visibilityCondition": {
         "comesFrom": "dataScript",
         "key": "analytics_on"
@@ -456,7 +456,7 @@
        },
        "tabletStyles": {},
        "children": [],
-       "innerHTML": "I don't sell or rent anyone's data. These services process it for me, each under its own privacy policy: Supabase (the sync service), Google (sign-in, if you choose it, and analytics), Microsoft (Clarity), ipapi.co (the country estimate), and the company that hosts this website.",
+       "innerHTML": "I don't sell or rent anyone's data. These services process it for me, each under its own privacy policy: Supabase (the sync service), Google (sign-in, if you choose it, and analytics), Microsoft (Clarity), and the company that hosts this website.",
        "visibilityCondition": {
         "comesFrom": "dataScript",
         "key": "analytics_on"
