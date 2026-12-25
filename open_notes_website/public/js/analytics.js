@@ -49,10 +49,11 @@
 	function gtag() { window.dataLayer.push(arguments); }
 	window.gtag = window.gtag || gtag;
 	var started = false, granted = false;
-	function start() {
-		if (started) return;
+	// Consent has to be there before the first page view: Google leaves views sent without it out of its reports.
+	function start(consent) {
+		if (started) return gtag('consent', 'update', { analytics_storage: consent });
 		started = true;
-		gtag('consent', 'default', { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied' });
+		gtag('consent', 'default', { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: consent });
 		if (!GA_ID) return;
 		gtag('js', new Date());
 		gtag('config', GA_ID, { allow_google_signals: false, allow_ad_personalization_signals: false });
@@ -65,9 +66,8 @@
 		document.head.appendChild(script);
 	}
 	function grant() {
-		start();
+		start('granted');
 		granted = true;
-		gtag('consent', 'update', { analytics_storage: 'granted' });
 		if (!CLARITY_ID || window.clarity) return;
 		window.clarity = function () { (window.clarity.q = window.clarity.q || []).push(arguments); };
 		window.clarity('consentv2', { ad_Storage: 'denied', analytics_Storage: 'granted' });
@@ -135,7 +135,7 @@
 		if (stored === 'accepted') return grant();
 		if (saysNo) return;
 		if (stored !== 'refused' && !isAskedFirst()) return grant(); // not remembered: nobody answered
-		start();
+		start('denied');
 		if (stored !== 'refused' && !(tag.quiet && under(tag.quiet))) show();
 	});
 })();

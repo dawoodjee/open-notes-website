@@ -40,7 +40,7 @@ const tests = {
 	async 'outside the asked places: both run, no banner'() {
 		const v = await visit();
 		assert.deepEqual([v.google(), v.clarity(), await v.banner()], [['G-HOME'], ['clarityhome'], false]);
-		assert.deepEqual(await v.consent(), ['denied', 'granted']);
+		assert.deepEqual(await v.consent(), ['granted']); // from the start, or Google leaves the first page view out
 	},
 	async 'Europe, the UK, Switzerland, California and an unknown zone are asked, and Clarity waits'() {
 		for (const zone of ['Europe/Paris', 'Europe/London', 'Europe/Zurich', 'Atlantic/Reykjavik', 'Asia/Nicosia', 'America/Los_Angeles', 'UTC']) {
