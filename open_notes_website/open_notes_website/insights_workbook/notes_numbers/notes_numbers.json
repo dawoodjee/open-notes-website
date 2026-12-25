@@ -1,6 +1,6 @@
 {
  "creation": "2026-12-24 01:10:00.000000",
- "modified": "2026-12-25 19:40:00.000000",
+ "modified": "2026-12-25 19:50:00.000000",
  "modified_by": "Administrator",
  "owner": "Administrator",
  "docstatus": 0,
@@ -601,7 +601,7 @@
   },
   "notes-app-time": {
    "name": "notes-app-time",
-   "title": "Time in Notes, a week",
+   "title": "Time in Notes a week, weeks added up",
    "query": "notes-app-parts",
    "folder": null,
    "sort_order": 6,
@@ -660,7 +660,7 @@
   },
   "notes-app-used": {
    "name": "notes-app-used",
-   "title": "Used at least once",
+   "title": "Used in a week, weeks added up",
    "query": "notes-app-parts",
    "folder": null,
    "sort_order": 7,
