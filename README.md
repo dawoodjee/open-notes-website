@@ -43,20 +43,18 @@ them:
 - **Web App URL**: wherever the hosted web app lives (e.g. `https://web.notes.casa`).
 - **Android Download URL**: `https://github.com/dawoodjee/notes/releases/latest`
   once a release with the APK attached exists.
-- **Google Analytics Measurement ID** and **Microsoft Clarity Project ID**:
-  website analytics. Both empty (the default) means no analytics script, no
-  consent banner and no location lookup. Saving checks each ID's format,
-  because they're written into a script on every page.
 
 #### The numbers page
 
 `/numbers` (System Managers only) answers one question: is Notes working? It
 reads one table, **Notes Daily Total**: a day, what was counted, how many.
 
-- **Visits and clicks** come from our own counter (`numbers/count.py`). It sets
-  no cookie and saves nothing about a visitor. Builder's own charts (Settings →
-  Analytics) read the same visits. Builder's fingerprinting script is kept off
-  by `website_context` in `hooks.py`: leave that there.
+- **Visits and clicks** come from the [audience app](https://github.com/dawoodjee/audience),
+  when it is installed on the same site. It keeps one row for each visit, without
+  a name or an ID, and `numbers/count.py` adds those up every hour. Without that
+  app the website counts nobody and has no analytics at all. Builder's
+  fingerprinting script is kept off by `website_context` in `hooks.py`: leave
+  that there.
 - **Downloads** come from GitHub's public counts, every six hours.
 - **Accounts** come from the sync server's `product-totals` function, as counts
   only. Set its address and secret in the site's config, or leave them out and
@@ -114,23 +112,12 @@ nothing is logged. Pack with `COPYFILE_DISABLE=1 tar`, or macOS adds a `._` file
 beside every real one. Add the app's files and restart the site's processes
 before `install-app`: a running process can't load an app it hasn't seen.
 
-#### How analytics consent works
+#### Google Analytics, Clarity and the banner
 
-`public/js/analytics.js` loads Google Analytics and Clarity and shows the banner.
-The top of that file says who is asked first, and what loads before they answer.
-`templates/includes/on_analytics.html` puts it on these pages when an ID is set.
-The privacy page describes the same rules, so change them together.
-
-Test it, with every outside address faked:
-
-```bash
-node web_tests/analytics.mjs <folder that has node_modules/playwright>
-```
-
-**The other sites on the bench** (adam.dawoodjee.com with Road Rager, and
-mii.bantoo.app) use the same file. `deploy/other_sites/put.py` puts the tag and a
-privacy page on them, and `--undo` takes both off. This is temporary: it moves to
-the shared analytics app when that exists.
+They come from the audience app too: its Audience Settings hold the IDs, and the
+top of its `analytics.js` says who is asked first and what loads before they
+answer. The privacy page describes the same rules, so change them together.
+`templates/includes/on_analytics.html` only gives the buttons their names.
 
 ### Hosting the web app beside the site
 

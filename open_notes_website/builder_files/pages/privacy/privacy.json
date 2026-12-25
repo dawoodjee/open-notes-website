@@ -13,11 +13,11 @@
  "is_standard": 1,
  "is_template": 0,
  "meta_description": "What the Notes app and this website collect, in plain language.",
- "modified": "2026-12-26 00:00:00.000000",
+ "modified": "2026-12-26 15:30:00.000000",
  "modified_by": "Administrator",
  "name": "privacy",
  "owner": "Administrator",
- "page_data_script": "# The \"change your choice\" button only means something when analytics are set up.\ndata.analytics_on = bool(\n\tfrappe.db.get_single_value(\"Open Notes Website Settings\", \"ga_measurement_id\")\n\tor frappe.db.get_single_value(\"Open Notes Website Settings\", \"clarity_project_id\")\n)\n# Visibility conditions only test truthiness, so \"no analytics\" needs its own key.\ndata.analytics_off = not data.analytics_on\n",
+ "page_data_script": "# The audience app is what counts and loads Google Analytics and Clarity. Without it there is nothing to choose.\ndata.analytics_on = bool(frappe.db.exists(\"DocType\", \"Audience Settings\"))\n# Visibility conditions only test truthiness, so \"no analytics\" needs its own key.\ndata.analytics_off = not data.analytics_on\n",
  "page_name": "privacy",
  "page_title": "Privacy — Notes",
  "preview": "/assets/builder/images/fallback.png",
@@ -117,7 +117,7 @@
        "mobileStyles": {},
        "tabletStyles": {},
        "children": [],
-       "innerHTML": "Last updated 25 December 2026"
+       "innerHTML": "Last updated 26 December 2026"
       }
      ],
      "blockName": "Heading"
@@ -184,7 +184,7 @@
        },
        "tabletStyles": {},
        "children": [],
-       "innerHTML": "The short version: <strong>The Notes app has no tracking, and it sends nothing about how you use it unless you say yes.</strong> Your notes are encrypted on your device before they go anywhere. <strong>This website counts visits without identifying anyone.</strong> I'm Adam Dawoodjee, and I run both.",
+       "innerHTML": "The short version: <strong>The Notes app has no tracking, and it sends nothing about how you use it unless you say yes.</strong> Your notes are encrypted on your device before they go anywhere. <strong>This website has no analytics.</strong> I'm Adam Dawoodjee, and I run both.",
        "visibilityCondition": {
         "comesFrom": "dataScript",
         "key": "analytics_off"
@@ -320,7 +320,7 @@
        },
        "tabletStyles": {},
        "children": [],
-       "innerHTML": "This website uses <strong>Google Analytics</strong> (which pages people visit and how they got there) and <strong>Microsoft Clarity</strong> (heatmaps and recordings of clicks and scrolling). They collect your IP address, device and browser details, and how you use the pages. The site shows no ads, and Google's advertising features are never turned on. I also count visits and button presses myself, as totals that identify nobody. Like most websites, the server keeps a record of visits, including IP addresses, for about two weeks to keep things running safely.",
+       "innerHTML": "This website uses <strong>Google Analytics</strong> (which pages people visit and how they got there) and <strong>Microsoft Clarity</strong> (heatmaps and recordings of clicks and scrolling). They collect your IP address, device and browser details, and how you use the pages. The site shows no ads, and Google's advertising features are never turned on.<br><br>I also count visits myself: the day and hour, your country (from your time zone), the kind of device, where you came from, and which pages you open and buttons you press. It's one line per visit, with no name and no ID, and after 13 months only totals are kept. Outside Europe, your browser remembers when you first and last came, so I can tell how many people return.<br><br>Like most websites, the server keeps a record of visits, including IP addresses, for about two weeks to keep things running safely.",
        "visibilityCondition": {
         "comesFrom": "dataScript",
         "key": "analytics_on"
@@ -343,7 +343,7 @@
        },
        "tabletStyles": {},
        "children": [],
-       "innerHTML": "I count visits, which site people came from, and which buttons they use. There are no analytics cookies, no visitor profiles and no other company involved. To avoid counting you twice in a day, the server keeps a scrambled code in memory and discards it within a day. Only totals are saved.<br><br>The site shows no ads. It sets a few basic cookies to work, and they don't identify you. Like most websites, its server also keeps a record of visits, including IP addresses, for about two weeks to keep things running safely.",
+       "innerHTML": "This website doesn't count or track its visitors, and it shows no ads. It sets a few basic cookies to work, and they don't identify you. Like most websites, its server also keeps a record of visits, including IP addresses, for about two weeks to keep things running safely.",
        "visibilityCondition": {
         "comesFrom": "dataScript",
         "key": "analytics_off"
@@ -549,7 +549,7 @@
        },
        "tabletStyles": {},
        "children": [],
-       "innerHTML": "You can ask what I hold about you, or ask me to delete it. Your notes are encrypted, so I can't see or hand over what they say, only that they exist.<br><br><strong>If I'm ever forced to hand over data:</strong> the weekly counts hold nothing about you. Google and Microsoft hold what this website's analytics collected, under their own policies. The sync service does hold your email, sign-in records and encrypted notes, as described above. I can't decrypt them.",
+       "innerHTML": "You can ask what I hold about you, or ask me to delete it. Your notes are encrypted, so I can't see or hand over what they say, only that they exist.<br><br><strong>If I'm ever forced to hand over data:</strong> the weekly counts hold nothing about you, and my own visit counts have no name, address or ID in them. Google and Microsoft hold what this website's analytics collected, under their own policies. The sync service does hold your email, sign-in records and encrypted notes, as described above. I can't decrypt them.",
        "visibilityCondition": {
         "comesFrom": "dataScript",
         "key": "analytics_on"
@@ -572,7 +572,7 @@
        },
        "tabletStyles": {},
        "children": [],
-       "innerHTML": "You can ask what I hold about you, or ask me to delete it. Your notes are encrypted, so I can't see or hand over what they say, only that they exist.<br><br><strong>If I'm ever forced to hand over data:</strong> the analytics holds nothing about you, and neither do the weekly counts. The sync service does hold your email, sign-in records and encrypted notes, as described above. I can't decrypt them.",
+       "innerHTML": "You can ask what I hold about you, or ask me to delete it. Your notes are encrypted, so I can't see or hand over what they say, only that they exist.<br><br><strong>If I'm ever forced to hand over data:</strong> the weekly counts hold nothing about you. The sync service does hold your email, sign-in records and encrypted notes, as described above. I can't decrypt them.",
        "visibilityCondition": {
         "comesFrom": "dataScript",
         "key": "analytics_off"

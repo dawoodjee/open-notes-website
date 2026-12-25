@@ -36,8 +36,7 @@ class IntegrationTestNotesDailyTotal(IntegrationTestCase):
 		self.enterContext(patch.object(frappe.db, "commit"))
 		self.forget()
 		self.addCleanup(self.forget)
-		for table in (totals.TABLE, "Web Page View", "Builder Page Click"):
-			frappe.db.delete(table)
+		frappe.db.delete(totals.TABLE)
 		frappe.set_user("Guest")
 		self.addCleanup(frappe.set_user, "Administrator")
 
@@ -45,130 +44,91 @@ class IntegrationTestNotesDailyTotal(IntegrationTestCase):
 		for found in frappe.cache.execute_command("KEYS", "notes-numbers-test|*"):
 			frappe.cache.execute_command("DEL", found)
 
-	def browse(self, ip="203.0.113.7", agent=PHONE, page="open-notes", **headers):
-		"""Everything after this comes from that browser."""
-		set_request(method="POST", path="/")
-		headers = {"User-Agent": agent, "Referer": frappe.utils.get_url(page), **headers}
-		set_request(method="POST", path="/", headers=headers)
-		frappe.local.request_ip = ip
-		# The limit on how fast one address may send is Frappe's own code.
-		self.visit, self.click = count.visit.__wrapped__, count.click.__wrapped__
-
 	def total(self, measure, detail=None):
 		found = totals.between(measure, today(), today())
 		return sum(found.values()) if detail is None else found.get(detail, 0)
 
-	def test_people_are_counted_once_a_day_and_visits_every_time(self):
-		self.browse()
-		self.visit(came_from="https://www.reddit.com")
-		self.visit()
-		self.browse(page="apple")
-		self.visit()
-		self.browse(agent=LAPTOP)
-		self.visit(source="Newsletter", campaign="launch")
-		self.browse(ip="203.0.113.8")
-		self.visit()
-		count.save_waiting()
+	# ─── Visits, counted by the audience app ────────────────────────────────
 
-		self.assertEqual(self.total("visits"), 5)
+	def visitors(self):
+		"""The audience app, set up for this website, with a memory of its own."""
+		if "audience" not in frappe.get_installed_apps():
+			self.skipTest("The audience app isn't on this site")
+		from audience import count as audience
+		from audience import projects
+		from audience.tests.test_projects import NOTES, uncached, use
+
+		self.enterContext(patch.object(audience, "memory", lambda name: f"notes-numbers-test|{name}"))
+		self.enterContext(uncached())
+		self.enterContext(patch.object(projects, "published", lambda: {"/", "/apple"}))
+		self.addCleanup(frappe.clear_document_cache, "Audience Settings")
+		frappe.db.delete("Audience Visit")
+		frappe.set_user("Administrator")
+		use(NOTES)
+		frappe.set_user("Guest")
+		self.keys = 0
+
+		def come(page="", pressed=(), ip="203.0.113.7", agent=PHONE, over=True, **facts):
+			"""One page looked at. `over`: long enough after the last for a new visit."""
+			set_request(method="POST", path="/")  # so that get_url knows this site's address
+			set_request(method="POST", path="/", headers={"User-Agent": agent, "Referer": frappe.utils.get_url(f"/{page}")})
+			frappe.local.request_ip = ip
+			self.keys += 1
+			key = f"{self.keys:016x}"
+			if over:
+				for found in frappe.cache.execute_command("KEYS", "notes-numbers-test|last|*"):
+					frappe.cache.execute_command("DEL", found)
+			audience.hear.__wrapped__.__wrapped__([["visit", key, facts], ["more", key, {"clicks": list(pressed)}]])
+
+		return come
+
+	def test_people_are_counted_once_a_day_and_visits_every_time(self):
+		come = self.visitors()
+		come(**{"from": "https://www.reddit.com"})
+		come()
+		come("apple", over=False)
+		come(agent=LAPTOP, source="Newsletter", campaign="launch")
+		come(ip="203.0.113.8")
+		for _again in range(2):  # it runs every hour, and must not add up twice
+			count.add_up()
+		self.assertEqual(totals.between("visits", today(), today()), {"/": 4, "apple": 1})
 		self.assertEqual(self.total("visitors"), 3)
-		self.assertEqual(totals.between("source", today(), today()), {"Direct": 1, "newsletter": 1, "reddit.com": 1})
+		self.assertEqual(totals.between("source", today(), today()), {"Direct": 1, "newsletter": 1, "Reddit": 1})
 		self.assertEqual(self.total("campaign", "launch"), 1)
-		# What Builder's own charts read.
-		self.assertEqual(frappe.db.count("Web Page View"), 5)
-		self.assertEqual(frappe.db.count("Web Page View", {"is_unique": 1}), 3)
 
 	def test_a_button_pressed_twice_is_one_person_choosing_it(self):
-		self.browse()
-		self.click(name="Web")
-		self.click(name="Web")
-		self.click(name="iOS")
-		self.click(name="<script>")
-		count.save_waiting()
+		come = self.visitors()
+		come(pressed=["Web", "Web", "iOS", "Privacy"])
+		come(pressed=["Web"])
+		count.add_up()
 		self.assertEqual(totals.between("clicks", today(), today()), {"Web": 1, "iOS": 1})
-		self.assertEqual(frappe.db.count("Builder Page Click"), 3)
-
-	def test_who_is_not_counted(self):
-		for headers in (
-			{"agent": "Mozilla/5.0 (compatible; Googlebot/2.1)"},
-			{"agent": ""},
-			{"DNT": "1"},
-			{"Sec-GPC": "1"},
-			{"page": "some-page-that-does-not-exist"},
-			{"Referer": "https://elsewhere.example/open-notes"},
-		):
-			self.browse(**headers)
-			self.visit()
-			self.click(name="Web")
-		self.browse()
-		frappe.set_user("Administrator")
-		self.visit()
-		count.save_waiting()
-		self.assertEqual(self.total("visits") + self.total("clicks"), 0)
-
-	def test_labels_cannot_carry_a_person(self):
-		self.browse()
-		self.visit(
-			came_from="https://mail.example/u/jo?id=42", source="jo@example.com", campaign="x" * 60, medium="a|b"
-		)
-		count.save_waiting()
-		self.assertEqual(totals.between("source", today(), today()), {"mail.example": 1})
-		self.assertEqual(self.total("campaign"), 0)
-		self.assertNotIn("jo", json.dumps(frappe.get_all("Web Page View", fields=["*"]), default=str))
 
 	def test_every_share_link_is_counted_under_its_name(self):
+		come = self.visitors()
 		for number, (_name, label) in enumerate(numbers_page.SHARE):
-			self.browse(ip=f"203.0.113.{number}")
-			self.visit(source=label, campaign="launch")
-		self.browse(ip="203.0.113.99", agent=f"{PHONE} Telegram-Android/12.2")
-		self.visit(source="telegram")
-		count.save_waiting()
+			come(ip=f"203.0.113.{number}", source=label, campaign="launch")
+		count.add_up()
 		found = totals.between("source", today(), today())
-		self.assertEqual(found, {label: 2 if label == "telegram" else 1 for _name, label in numbers_page.SHARE})
+		self.assertEqual(found, {name: 1 for name, _label in numbers_page.SHARE})
 		self.assertEqual(self.total("campaign", "launch"), len(numbers_page.SHARE))
 
-	def test_nothing_saved_says_who_or_when(self):
-		self.browse()
-		self.visit()
-		self.click(name="Web")
-		waiting = str(frappe.cache.execute_command("LRANGE", count.key("waiting"), 0, -1))
-		count.save_waiting()
-		rows = frappe.get_all("Web Page View", fields=["*"]) + frappe.get_all("Builder Page Click", fields=["*"])
-		saved = waiting + json.dumps(rows, default=str)
-		for trace in ("203.0.113", "Safari", "iPhone", "Mozilla"):
-			self.assertNotIn(trace, saved)
-		for row in rows:
-			for field in ("visitor_id", "browser", "browser_version", "time_zone", "user_agent"):
-				self.assertFalse(row.get(field))
-		self.assertEqual(len({row.creation for row in rows}), 2)  # one per table, not one per visit
+	def test_the_day_of_the_change_keeps_what_the_old_counter_had(self):
+		totals.add(today(), "visits", "/", 9)
+		totals.add(today(), "visitors", count=6)
+		totals.add(getdate(today()) - timedelta(days=40), "visitors", count=2)
+		totals.put(today(), "downloads", "Android", 12)
+		come = self.visitors()
+		come()
+		count.add_up()
+		count.add_up()
+		self.assertEqual((self.total("visits"), self.total("visitors")), (10, 7))
+		self.assertEqual(page.story(90)["visitors"], 9)
+		self.assertEqual(totals.as_of("downloads", today()), {"Android": 12})
 
-	def test_what_is_kept_in_memory_ends_with_the_day(self):
-		self.browse()
-		self.visit()
-		for name in ("salt", "seen"):
-			left = frappe.cache.execute_command("TTL", count.key(f"{name}|{today()}"))
-			self.assertTrue(0 < left <= 86_401, f"{name}: {left}")
-
-	def test_a_visit_just_before_midnight_stays_on_its_day(self):
-		self.browse()
-		yesterday = str(getdate(today()) - timedelta(days=1))
-		count.keep({"kind": "visit", "path": "/", "came_from": "", "source": "", "medium": "", "campaign": "", "first": True})
-		item = json.loads(frappe.cache.execute_command("LPOP", count.key("waiting")))
-		frappe.cache.execute_command("RPUSH", count.key("waiting"), json.dumps({**item, "day": yesterday}))
-		count.save_waiting()
-		self.assertEqual(totals.between("visitors", yesterday, yesterday), {"": 1})
-		self.assertEqual(self.total("visitors"), 0)
-
-	def test_a_failure_never_logs_who_it_was(self):
-		self.browse()
-		frappe.db.delete("Error Log")
-		with patch.object(count, "first_today", side_effect=ValueError("203.0.113.7")):
-			self.visit()
-			self.click(name="Web")
-		logged = json.dumps(frappe.get_all("Error Log", fields=["*"]), default=str)
-		self.assertIn("ValueError", logged)
-		for trace in ("203.0.113", "Safari", "iPhone"):
-			self.assertNotIn(trace, logged)
+	def test_without_the_audience_app_nothing_is_counted(self):
+		with patch.object(frappe, "get_installed_apps", lambda *a, **k: ["frappe", "builder", "open_notes_website"]):
+			count.add_up()
+		self.assertEqual(frappe.db.count(totals.TABLE), 0)
 
 	def test_a_failure_never_logs_the_secret(self):
 		frappe.db.delete("Error Log")
