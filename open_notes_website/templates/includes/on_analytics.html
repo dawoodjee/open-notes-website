@@ -10,5 +10,5 @@
 {%- set on_ga_id = frappe.db.get_single_value("Open Notes Website Settings", "ga_measurement_id") or "" -%}
 {%- set on_clarity_id = frappe.db.get_single_value("Open Notes Website Settings", "clarity_project_id") or "" -%}
 {%- if on_ga_id or on_clarity_id %}
-<script defer src="/assets/open_notes_website/js/analytics.js?v=1" data-projects='{{ [["/", on_ga_id, on_clarity_id]]|tojson }}' data-privacy="/privacy" data-note="The Notes app has no tracking."></script>
+<script defer src="/assets/open_notes_website/js/analytics.js?v=2" data-projects='{{ [["/", on_ga_id, on_clarity_id]]|tojson }}' data-privacy="/privacy" data-note="The Notes app has no tracking."></script>
 {%- endif %}
