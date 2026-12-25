@@ -1,6 +1,6 @@
 """Visits to this website, as daily totals.
 
-The audience app (github.com/dawoodjee/audience) counts them, one row for each
+The audience app counts them, one row for each
 visit without a name or an ID, on this same site. Here they are added up into
 `Notes Daily Total`, where the numbers page, Desk and Insights look. Without that
 app this website counts nobody.

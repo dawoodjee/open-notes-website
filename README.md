@@ -49,7 +49,7 @@ them:
 `/numbers` (System Managers only) answers one question: is Notes working? It
 reads one table, **Notes Daily Total**: a day, what was counted, how many.
 
-- **Visits and clicks** come from the [audience app](https://github.com/dawoodjee/audience),
+- **Visits and clicks** come from the audience app, which is private for now,
   when it is installed on the same site. It keeps one row for each visit, without
   a name or an ID, and `numbers/count.py` adds those up every hour. Without that
   app the website counts nobody and has no analytics at all. Builder's
