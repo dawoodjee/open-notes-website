@@ -67,6 +67,20 @@ reads one table, **Notes Daily Total**: a day, what was counted, how many.
   bench --site <site> set-config notes_totals_secret <the function's NUMBERS_SECRET>
   ```
 
+- **Weekly counts** come from the app, from people who said yes
+  (`numbers/app.py`, worked out in `numbers/app_story.py`). A message has no ID.
+  It is split into separate totals on arrival, dated to that week's Monday, and
+  rows carry no real time, so nothing shows which parts came together. The web
+  server takes the sender's address off first: `location = /count` in
+  `deploy/web-app.nginx.conf`. Both halves are needed for the promise on
+  `/privacy`.
+
+To add to the weekly message, change what people are told before what is sent:
+the privacy page, then `Message` in the notes repo's `lib/counts/diary.ts`, then
+`FIELDS` and `parts()` in `numbers/app.py`. Publish the website before the app: a
+message with a field this site doesn't know is thrown away. A new feature name is
+gentler. Until `FEATURES` has it, only that word is dropped.
+
 To count something new, call `totals.add(day, "what", "detail")`. To share a
 link you can measure, make it on the page, under **Share Notes**. The places
 offered are `SHARE` in `www/numbers.py`.
@@ -115,7 +129,7 @@ together.
 
 The web app isn't served by Frappe: it's a static folder (the notes repo's
 `npm run build:web` output) on its own subdomain, with a standalone nginx server
-block in `deploy/web-app.nginx.conf`. Fill in its three placeholders and put it
+block in `deploy/web-app.nginx.conf`. Fill in its five placeholders and put it
 in `/etc/nginx/conf.d/`. Bench never writes that file, so `bench setup nginx`
 leaves it alone.
 

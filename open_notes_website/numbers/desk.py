@@ -12,6 +12,7 @@ import frappe
 from frappe import _
 from frappe.utils import format_date, getdate, today
 
+from open_notes_website.numbers.app_story import STAYS
 from open_notes_website.numbers.story import GAPS, in_range, story
 from open_notes_website.numbers.totals import TABLE, between, first_day
 
@@ -33,12 +34,31 @@ FIGURES = (
 	"visitors", "chose", "downloads", "signups", "accounts", "with_note", "with_5_notes",
 	"active_1", "active_7", "active_30", "stayed_28", "quiet", "leaving", "deleted",
 )  # fmt: skip
+# From people who share weekly counts: what stands behind each figure.
+APP_FIGURES = {
+	"app_devices": lambda app: app["devices"],
+	"app_month": lambda app: app["month"],
+	"app_per_day": lambda app: app["per_day"],
+	"app_signed_out": lambda app: app["signed_out"] and f"{app['signed_out']} ({app['signed_out_rate']}%)",
+	**{
+		f"app_stay_{weeks}": lambda app, at=place: percent(app["stays"][at]["rate"])
+		for place, weeks in enumerate(STAYS)
+	},
+}
+
+
+def percent(rate) -> str | None:
+	return None if rate is None else f"{rate}%"
 
 
 @frappe.whitelist()
 def card(filters: str | dict | None = None) -> str:
 	frappe.only_for("System Manager")
 	name = (frappe.parse_json(filters) or {}).get("show")
+	if name in APP_FIGURES:
+		app = story(30)["app"]
+		value = APP_FIGURES[name](app) if app["since"] else None
+		return NOT_KNOWN if value is None else str(value)
 	if name not in FIGURES:
 		frappe.throw(_("There is no such number."))
 	found = story(30)
@@ -57,6 +77,8 @@ def card(filters: str | dict | None = None) -> str:
 
 # ─── A list with bars ──────────────────────────────────────────────────────
 
+APP_LISTS = {"app_time": "time", "app_used": "used", "app_notes": "notes", "app_versions": "versions", "app_on": "on"}
+
 
 @frappe.whitelist()
 def ranked(show: str) -> list[tuple[str, int]]:
@@ -64,6 +86,8 @@ def ranked(show: str) -> list[tuple[str, int]]:
 	frappe.only_for("System Manager")
 	if show == "path":
 		return path()
+	if show in APP_LISTS:
+		return [(item["name"], item["count"]) for item in story(30)["app"].get(APP_LISTS[show]) or []]
 	measure = {"sources": "source", "campaigns": "campaign", "buttons": "clicks"}.get(show)
 	if not measure:
 		frappe.throw(_("There is no such list."))
@@ -137,7 +161,17 @@ def weeks(start, end):
 	}
 
 
-CHARTS = {"visitors": visitors, "active": active, "weeks": weeks}
+def app_weeks(start, end):
+	shown = story(30)["app"].get("weeks")
+	if not shown:
+		return {}
+	return {
+		"labels": [week["week"] for week in shown],
+		"datasets": [{"name": _("Devices"), "values": [week["devices"] for week in shown]}],
+	}
+
+
+CHARTS = {"visitors": visitors, "active": active, "weeks": weeks, "app_weeks": app_weeks}
 
 
 def every_day(start, end) -> list:

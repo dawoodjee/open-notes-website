@@ -282,7 +282,10 @@ override_whitelisted_methods = {
 after_install = "open_notes_website.numbers.setup.turn_on_builder_charts"
 
 scheduler_events = {
-	"hourly": ["open_notes_website.numbers.count.save_waiting"],
+	"hourly": [
+		"open_notes_website.numbers.count.save_waiting",
+		"open_notes_website.numbers.app.save_waiting",
+	],
 	"cron": {"15 */6 * * *": ["open_notes_website.numbers.fetch.fetch_all"]},
 }
 

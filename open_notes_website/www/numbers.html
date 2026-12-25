@@ -59,6 +59,7 @@ fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
 .copy button:disabled { opacity: .4; cursor: default; }
 .gaps { margin: 0; padding-left: 1.2em; }
 .gaps li + li { margin-top: 8px; }
+.two > div { min-width: 0; }
 .late { margin-top: 20px; color: var(--muted); font-size: 15px; }
 @media (max-width: 576px) { main { padding: 32px 16px 64px; } .ways { margin-top: -20px; } section { padding: 24px 20px; border-radius: 22px; } .row { grid-template-columns: 1fr 1fr; gap: 20px 16px; } .two { grid-template-columns: 1fr; } .stat b { font-size: 28px; } nav { width: 100%; } nav a { flex: 1; justify-content: center; } }
 </style>
@@ -145,6 +146,42 @@ fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
 	<h3>By the week they signed up</h3>
 	<table><tr><th>Week of</th><th>Signed up</th><th>Active in the last 7 days</th></tr>
 	{% for w in weeks %}<tr><td>{{ w.week }}</td>{% if w.joined is none %}<td class="muted" colspan="2">fewer than 5, so not shown</td>{% else %}<td>{{ w.joined }}</td><td>{{ w.rate }}%</td>{% endif %}</tr>{% endfor %}</table>
+	{% endif %}
+</section>
+
+<section>
+	<h2>5. Everyone who shares counts</h2>
+	{% if not app.since %}
+	<p class="muted small">Nobody has shared weekly counts yet. The app asks people first, and most won't answer.</p>
+	{% else %}
+	{% if app.week %}
+	<p class="muted small">Devices that said yes, signed in or not. The week of {{ app.week }}, and {{ app.so_far }} so far this week.</p>
+	<div class="row" style="margin-top: 20px">
+		{{ stat(app.devices, "devices that week", app.devices_change or "") }}
+		{{ stat(app.month, "in " ~ app.month_name, "so far") }}
+		{{ stat(app.new, "started that week") }}
+		{{ stat(app.back, "back after a month away") }}
+		{% if not app.small %}
+		{{ stat(app.per_day, "on an average day", "about") }}
+		{{ stat(app.signed_out, "not signed in", app.signed_out_rate ~ "%") }}
+		{% endif %}
+	</div>
+	{% else %}
+	<p class="muted small">{{ app.so_far }} so far. The first full week ends on {{ app.first_full_week }}.</p>
+	{% endif %}
+	<h3>Still opening Notes after</h3>
+	<table>{% for s in app.stays %}<tr><td>{{ s.weeks }} week{{ "s" if s.weeks > 1 }}</td>{% if s.rate is not none %}<td>{{ s.rate }}% of {{ s.started }}</td>{% elif s.known_on %}<td class="muted">known on {{ s.known_on }}</td>{% else %}<td class="muted">fewer than 5 started, so not shown</td>{% endif %}</tr>{% endfor %}</table>
+	{% if app.small %}
+	<p class="late">Time, features and the rest show from five devices in a week. Smaller groups stay hidden, so they can't point at one person.</p>
+	{% elif app.week %}
+	<div class="two">
+		<div><h3>Time in Notes, a week</h3>{{ ranked(app.time, "Known after a second week.") }}</div>
+		<div><h3>Used at least once</h3>{{ ranked(app.used, "Known after a second week.") }}</div>
+		<div><h3>Notes they have</h3>{{ ranked(app.notes, "None yet.") }}</div>
+		<div><h3>On</h3>{{ ranked(app.on, "None yet.") }}<h3>Version</h3>{{ ranked(app.versions, "None yet.") }}</div>
+	</div>
+	{% endif %}
+	<p class="late">These are people who said yes, so probably the keener ones. Trust the direction more than the figure.</p>
 	{% endif %}
 </section>
 

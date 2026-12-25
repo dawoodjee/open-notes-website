@@ -9,7 +9,9 @@ import frappe
 from frappe import _
 from frappe.utils import format_date, get_datetime, getdate, now_datetime, today
 
+from open_notes_website.numbers.app_story import everyone
 from open_notes_website.numbers.fetch import heard_key
+from open_notes_website.numbers.figures import bars, change, rate
 from open_notes_website.numbers.totals import as_of, between, first_day
 
 RANGES = (7, 30, 90)
@@ -20,8 +22,10 @@ ENOUGH_ACCOUNTS = 30
 ENOUGH_GROWN = 10
 
 GAPS = (
-	"People who never sign in: whether they use Notes, stay or leave.",
-	"Opens of the web app. We see the click on Web, not what follows.",
+	"People who never sign in and don't share weekly counts.",
+	"How typical the people who share counts are. They are probably keener than most.",
+	"A leaver's last week. Counts for a week go out the next time Notes is opened.",
+	"Whether two devices belong to one person. Shared counts are about devices.",
 	"Whether a download is a new person, an update or one of our tests.",
 	"Whether a visitor came back on another day. Each day starts from nothing.",
 	"Which visit led to which sign-up. We compare totals, never people.",
@@ -91,23 +95,8 @@ def story(days: int) -> dict:
 		"weeks": weeks(end),
 		"fit": fit(levels),
 		"late": late_sources(),
+		"app": everyone(end),
 	}
-
-
-def rate(part, whole) -> int | None:
-	return round(100 * part / whole) if part is not None and whole else None
-
-
-def change(now, then) -> str | None:
-	if not then:
-		return None
-	percent = round(100 * (now - then) / then)
-	return _("same as before") if percent == 0 else f"{'+' if percent > 0 else '−'}{abs(percent)}%"
-
-
-def bars(found: dict[str, int], most=6) -> list[dict]:
-	top = max(found.values(), default=0)
-	return [{"name": n, "count": c, "width": max(2, round(100 * c / top))} for n, c in list(found.items())[:most]]
 
 
 def downloads(start, end) -> dict | None:

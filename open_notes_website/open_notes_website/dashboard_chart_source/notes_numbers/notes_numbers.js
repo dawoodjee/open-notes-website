@@ -7,7 +7,7 @@ frappe.dashboards.chart_sources["Notes Numbers"] = {
 			fieldname: "show",
 			label: __("Chart"),
 			fieldtype: "Select",
-			options: ["visitors", "active", "weeks"],
+			options: ["visitors", "active", "weeks", "app_weeks"],
 			reqd: 1,
 			hidden: 1,
 		},
