@@ -278,6 +278,9 @@ override_whitelisted_methods = {
 	"builder.api.make_click_log": "open_notes_website.numbers.count.ignored",
 }
 
+# What the audience app may collect from here, beside the visits it counts itself.
+audience_totals = ["open_notes_website.numbers.totals.for_audience"]
+
 scheduler_events = {
 	"hourly": [
 		"open_notes_website.numbers.count.add_up",

@@ -125,6 +125,15 @@ class IntegrationTestNotesDailyTotal(IntegrationTestCase):
 		self.assertEqual(page.story(90)["visitors"], 9)
 		self.assertEqual(totals.as_of("downloads", today()), {"Android": 12})
 
+	def test_the_audience_app_gets_the_totals_it_cannot_count(self):
+		come = self.visitors()
+		come()
+		count.add_up()
+		totals.put(today(), "app_devices", count=7)
+		totals.put(getdate(today()) - timedelta(days=9), "accounts", count=3)
+		found = totals.for_audience(getdate(today()) - timedelta(days=2))
+		self.assertEqual([tuple(row) for row in found], [(getdate(today()), "app_devices", "", 7)])
+
 	def test_without_the_audience_app_nothing_is_counted(self):
 		with patch.object(frappe, "get_installed_apps", lambda *a, **k: ["frappe", "builder", "open_notes_website"]):
 			count.add_up()

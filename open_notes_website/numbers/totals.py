@@ -61,5 +61,12 @@ def as_of(measure: str, day) -> dict[str, int] | None:
 	return {detail: int(total) for detail, total in rows}
 
 
+def for_audience(since) -> list[tuple]:
+	"""Everything but the visits, which that app has itself. Totals only, as they are here."""
+	return frappe.db.sql(
+		f"select day, measure, detail, total from `tab{TABLE}` where day >= %s and name not like %s order by day", (since, "visits %")
+	)
+
+
 def first_day(measure: str):
 	return frappe.db.sql(f"select min(day) from `tab{TABLE}` where measure = %s", measure)[0][0]
