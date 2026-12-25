@@ -12,9 +12,13 @@
   {
    "chart_name": "Notes weeks",
    "label": "Sign-ups by week"
+  },
+  {
+   "chart_name": "Notes app_weeks",
+   "label": "Devices each week"
   }
  ],
- "content": "[{\"id\": \"notes00001\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h4\\\"><b>Is it a fit?</b></span>\", \"col\": 12}}, {\"id\": \"notes00002\", \"type\": \"custom_block\", \"data\": {\"custom_block_name\": \"Notes fit\", \"col\": 12}}, {\"id\": \"notes00003\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Visitors, last 30 days\", \"col\": 6}}, {\"id\": \"notes00004\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Accounts in all\", \"col\": 6}}, {\"id\": \"notes00005\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h4\\\"><b>1. Are people finding it?</b></span>\", \"col\": 12}}, {\"id\": \"notes00006\", \"type\": \"chart\", \"data\": {\"chart_name\": \"Visitors each day\", \"col\": 12}}, {\"id\": \"notes00007\", \"type\": \"custom_block\", \"data\": {\"custom_block_name\": \"Notes sources\", \"col\": 12}}, {\"id\": \"notes00008\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h4\\\"><b>2. Do they start?</b></span>\", \"col\": 12}}, {\"id\": \"notes00009\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Chose a version\", \"col\": 3}}, {\"id\": \"notes00010\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Downloads\", \"col\": 3}}, {\"id\": \"notes00011\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Signed up\", \"col\": 3}}, {\"id\": \"notes00012\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Have a synced note\", \"col\": 3}}, {\"id\": \"notes00013\", \"type\": \"custom_block\", \"data\": {\"custom_block_name\": \"Notes steps\", \"col\": 12}}, {\"id\": \"notes00014\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h4\\\"><b>3. Do they use it?</b></span>\", \"col\": 12}}, {\"id\": \"notes00015\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Active today\", \"col\": 3}}, {\"id\": \"notes00016\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Active this week\", \"col\": 3}}, {\"id\": \"notes00017\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Active this month\", \"col\": 3}}, {\"id\": \"notes00018\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"With 5 notes or more\", \"col\": 3}}, {\"id\": \"notes00019\", \"type\": \"chart\", \"data\": {\"chart_name\": \"Active accounts\", \"col\": 12}}, {\"id\": \"notes00020\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h4\\\"><b>4. Do they stay?</b></span>\", \"col\": 12}}, {\"id\": \"notes00021\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Still here after 4 weeks\", \"col\": 3}}, {\"id\": \"notes00022\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Quiet for 2 weeks\", \"col\": 3}}, {\"id\": \"notes00023\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Deleting their account\", \"col\": 3}}, {\"id\": \"notes00024\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Deleted, ever\", \"col\": 3}}, {\"id\": \"notes00025\", \"type\": \"chart\", \"data\": {\"chart_name\": \"Sign-ups by week\", \"col\": 12}}, {\"id\": \"notes00026\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h4\\\"><b>What we can't see</b></span>\", \"col\": 12}}, {\"id\": \"notes00027\", \"type\": \"custom_block\", \"data\": {\"custom_block_name\": \"Notes gaps\", \"col\": 12}}, {\"id\": \"notes00028\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h4\\\"><b>Elsewhere</b></span>\", \"col\": 12}}, {\"id\": \"notes00029\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"At a glance\", \"col\": 3}}, {\"id\": \"notes00030\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Insights\", \"col\": 3}}, {\"id\": \"notes00031\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Website\", \"col\": 3}}, {\"id\": \"notes00032\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Daily totals\", \"col\": 3}}]",
+ "content": "[{\"id\": \"notes00001\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h4\\\"><b>Is it a fit?</b></span>\", \"col\": 12}}, {\"id\": \"notes00002\", \"type\": \"custom_block\", \"data\": {\"custom_block_name\": \"Notes fit\", \"col\": 12}}, {\"id\": \"notes00003\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Visitors, last 30 days\", \"col\": 6}}, {\"id\": \"notes00004\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Accounts in all\", \"col\": 6}}, {\"id\": \"notes00005\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h4\\\"><b>1. Are people finding it?</b></span>\", \"col\": 12}}, {\"id\": \"notes00006\", \"type\": \"chart\", \"data\": {\"chart_name\": \"Visitors each day\", \"col\": 12}}, {\"id\": \"notes00007\", \"type\": \"custom_block\", \"data\": {\"custom_block_name\": \"Notes sources\", \"col\": 12}}, {\"id\": \"notes00008\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h4\\\"><b>2. Do they start?</b></span>\", \"col\": 12}}, {\"id\": \"notes00009\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Chose a version\", \"col\": 3}}, {\"id\": \"notes00010\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Downloads\", \"col\": 3}}, {\"id\": \"notes00011\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Signed up\", \"col\": 3}}, {\"id\": \"notes00012\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Have a synced note\", \"col\": 3}}, {\"id\": \"notes00013\", \"type\": \"custom_block\", \"data\": {\"custom_block_name\": \"Notes steps\", \"col\": 12}}, {\"id\": \"notes00014\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h4\\\"><b>3. Do they use it?</b></span>\", \"col\": 12}}, {\"id\": \"notes00015\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Active today\", \"col\": 3}}, {\"id\": \"notes00016\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Active this week\", \"col\": 3}}, {\"id\": \"notes00017\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Active this month\", \"col\": 3}}, {\"id\": \"notes00018\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"With 5 notes or more\", \"col\": 3}}, {\"id\": \"notes00019\", \"type\": \"chart\", \"data\": {\"chart_name\": \"Active accounts\", \"col\": 12}}, {\"id\": \"notes00020\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h4\\\"><b>4. Do they stay?</b></span>\", \"col\": 12}}, {\"id\": \"notes00021\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Still here after 4 weeks\", \"col\": 3}}, {\"id\": \"notes00022\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Quiet for 2 weeks\", \"col\": 3}}, {\"id\": \"notes00023\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Deleting their account\", \"col\": 3}}, {\"id\": \"notes00024\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Deleted, ever\", \"col\": 3}}, {\"id\": \"notes00025\", \"type\": \"chart\", \"data\": {\"chart_name\": \"Sign-ups by week\", \"col\": 12}}, {\"id\": \"notes00026\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h4\\\"><b>5. Everyone who shares counts</b></span>\", \"col\": 12}}, {\"id\": \"notes00027\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Devices, last full week\", \"col\": 3}}, {\"id\": \"notes00028\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Devices this month\", \"col\": 3}}, {\"id\": \"notes00029\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"On an average day\", \"col\": 3}}, {\"id\": \"notes00030\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Not signed in\", \"col\": 3}}, {\"id\": \"notes00031\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Back 1 week later\", \"col\": 3}}, {\"id\": \"notes00032\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Back 4 weeks later\", \"col\": 3}}, {\"id\": \"notes00033\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Back 8 weeks later\", \"col\": 3}}, {\"id\": \"notes00034\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Back 12 weeks later\", \"col\": 3}}, {\"id\": \"notes00035\", \"type\": \"chart\", \"data\": {\"chart_name\": \"Devices each week\", \"col\": 12}}, {\"id\": \"notes00036\", \"type\": \"custom_block\", \"data\": {\"custom_block_name\": \"Notes app use\", \"col\": 12}}, {\"id\": \"notes00037\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h4\\\"><b>What we can't see</b></span>\", \"col\": 12}}, {\"id\": \"notes00038\", \"type\": \"custom_block\", \"data\": {\"custom_block_name\": \"Notes gaps\", \"col\": 12}}, {\"id\": \"notes00039\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h4\\\"><b>Elsewhere</b></span>\", \"col\": 12}}, {\"id\": \"notes00040\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"At a glance\", \"col\": 3}}, {\"id\": \"notes00041\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Insights\", \"col\": 3}}, {\"id\": \"notes00042\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Website\", \"col\": 3}}, {\"id\": \"notes00043\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Daily totals\", \"col\": 3}}]",
  "creation": "2026-12-24 02:40:00.000000",
  "custom_blocks": [
   {
@@ -28,6 +32,10 @@
   {
    "custom_block_name": "Notes steps",
    "label": "Notes steps"
+  },
+  {
+   "custom_block_name": "Notes app use",
+   "label": "Notes app use"
   },
   {
    "custom_block_name": "Notes gaps",
@@ -44,7 +52,7 @@
  "is_hidden": 0,
  "label": "Notes Numbers",
  "links": [],
- "modified": "2026-12-24 02:40:00.000000",
+ "modified": "2026-12-25 19:00:00.000000",
  "modified_by": "Administrator",
  "module": "Open Notes Website",
  "name": "Notes Numbers",
@@ -104,6 +112,38 @@
   {
    "label": "Accounts in all",
    "number_card_name": "Notes accounts"
+  },
+  {
+   "label": "Devices, last full week",
+   "number_card_name": "Notes app devices"
+  },
+  {
+   "label": "Devices this month",
+   "number_card_name": "Notes app month"
+  },
+  {
+   "label": "On an average day",
+   "number_card_name": "Notes app per day"
+  },
+  {
+   "label": "Not signed in",
+   "number_card_name": "Notes app signed out"
+  },
+  {
+   "label": "Back 1 week later",
+   "number_card_name": "Notes app stay 1"
+  },
+  {
+   "label": "Back 4 weeks later",
+   "number_card_name": "Notes app stay 4"
+  },
+  {
+   "label": "Back 8 weeks later",
+   "number_card_name": "Notes app stay 8"
+  },
+  {
+   "label": "Back 12 weeks later",
+   "number_card_name": "Notes app stay 12"
   }
  ],
  "owner": "Administrator",

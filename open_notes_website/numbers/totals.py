@@ -5,6 +5,7 @@ becomes `shares`, `shared note opened` and `clicks · Get Notes`.
 """
 
 import frappe
+from frappe.utils import now_datetime
 
 TABLE = "Notes Daily Total"
 
@@ -13,22 +14,23 @@ def _name(day, measure: str, detail: str) -> str:
 	return f"{day}|{measure}|{detail}"[:140]
 
 
-def add(day, measure: str, detail: str = "", count: int = 1):
-	"""One more of something that happened that day."""
-	_write(day, measure, detail, count, "`total` + VALUES(`total`)")
+def add(day, measure: str, detail: str = "", count: int = 1, at=None):
+	"""One more of something that happened that day. `at` is written in place of
+	the time, where the time itself would say too much."""
+	_write(day, measure, detail, count, "`total` + VALUES(`total`)", at or now_datetime())
 
 
 def put(day, measure: str, detail: str = "", count: int = 0):
 	"""How many there are, as of that day. Asking again replaces the answer."""
-	_write(day, measure, detail, count, "VALUES(`total`)")
+	_write(day, measure, detail, count, "VALUES(`total`)", now_datetime())
 
 
-def _write(day, measure, detail, count, on_repeat):
+def _write(day, measure, detail, count, on_repeat, at):
 	frappe.db.sql(
 		f"""insert into `tab{TABLE}` (name, creation, modified, owner, modified_by, day, measure, detail, total)
-		values (%s, now(), now(), 'Administrator', 'Administrator', %s, %s, %s, %s)
-		on duplicate key update `total` = {on_repeat}, modified = now()""",
-		(_name(day, measure, detail), day, measure, detail, int(count)),
+		values (%s, %s, %s, 'Administrator', 'Administrator', %s, %s, %s, %s)
+		on duplicate key update `total` = {on_repeat}, modified = VALUES(modified)""",
+		(_name(day, measure, detail), at, at, day, measure, detail, int(count)),
 	)
 
 

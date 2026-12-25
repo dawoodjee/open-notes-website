@@ -1,0 +1,20 @@
+{
+ "creation": "2026-12-25 19:00:00.000000",
+ "docstatus": 0,
+ "doctype": "Custom HTML Block",
+ "html": "<div class=\"box two\"><div data-show=\"app_time\"><h4>Time in Notes, a week</h4><ul></ul></div><div data-show=\"app_used\"><h4>Used at least once</h4><ul></ul></div><div data-show=\"app_notes\"><h4>Notes they have</h4><ul></ul></div><div data-show=\"app_on\"><h4>On</h4><ul></ul></div><div data-show=\"app_versions\"><h4>Version</h4><ul></ul></div></div>",
+ "idx": 0,
+ "modified": "2026-12-25 19:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Open Notes Website",
+ "name": "Notes app use",
+ "owner": "Administrator",
+ "private": 0,
+ "roles": [
+  {
+   "role": "System Manager"
+  }
+ ],
+ "script": "for (const part of root_element.querySelectorAll(\"[data-show]\")) {\n\tfrappe\n\t\t.xcall(\"open_notes_website.numbers.desk.ranked\", { show: part.dataset.show })\n\t\t.then((found) => {\n\t\t\tconst most = Math.max(...found.map(([, count]) => count), 1);\n\t\t\tconst rows = found.map(([name, count]) => {\n\t\t\t\tconst row = document.createElement(\"li\");\n\t\t\t\tconst bar = document.createElement(\"i\");\n\t\t\t\tbar.style.width = count ? `${Math.max(2, (100 * count) / most)}%` : 0;\n\t\t\t\tconst cells = [name, count].map((text) => {\n\t\t\t\t\tconst cell = document.createElement(\"span\");\n\t\t\t\t\tcell.textContent = text;\n\t\t\t\t\treturn cell;\n\t\t\t\t});\n\t\t\t\trow.append(bar, ...cells);\n\t\t\t\treturn row;\n\t\t\t});\n\t\t\tif (!rows.length) {\n\t\t\t\tconst none = document.createElement(\"p\");\n\t\t\t\tnone.className = \"none\";\n\t\t\t\tnone.textContent = \"None in the last 30 days.\";\n\t\t\t\trows.push(none);\n\t\t\t}\n\t\t\tpart.querySelector(\"ul\").replaceChildren(...rows);\n\t\t});\n}\n",
+ "style": ".box { padding: 20px 24px; border: 1px solid var(--border-color); border-radius: 12px; color: var(--text-color); }\n.two { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px 40px; }\nh4 { margin: 0 0 12px; font-size: 14px; font-weight: 600; color: var(--text-color); }\nul { margin: 0; padding: 0; list-style: none; }\nli { position: relative; display: flex; justify-content: space-between; gap: 12px; padding: 6px 10px; margin: 0 0 4px; font-size: 14px; }\nli > * { position: relative; overflow-wrap: anywhere; }\nli i { position: absolute; inset: 0 auto 0 0; border-radius: 6px; background: rgba(124, 148, 64, 0.28); }\n.none { color: var(--text-muted); font-size: 14px; }\n"
+}

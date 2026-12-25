@@ -11,11 +11,22 @@ import frappe
 from frappe.tests import IntegrationTestCase
 from frappe.utils import getdate, set_request, today
 
-from open_notes_website.numbers import count, desk, fetch, totals
+from open_notes_website.numbers import app, app_story, count, desk, fetch, totals
 from open_notes_website.numbers import story as page
 from open_notes_website.www import numbers as numbers_page
 
 PHONE = "Mozilla/5.0 (iPhone; CPU iPhone OS 27_0 like Mac OS X) AppleWebKit/605.1.15 Version/27.0 Safari/604.1"
+# What the app sends, whole: `Message` in the notes repo's lib/counts/diary.ts.
+MESSAGE = {
+	"on": "ios",
+	"version": "0.5.0",
+	"sync": False,
+	"started": "4 weeks ago",
+	"first_this_month": True,
+	"back_after_a_break": False,
+	"notes": "20-99",
+	"last_week": {"days": "4-5", "time": "30-120 min", "used": ["search", "checklists"]},
+}
 LAPTOP = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/146.0 Safari/537.36"
 
 
@@ -219,6 +230,174 @@ class IntegrationTestNotesDailyTotal(IntegrationTestCase):
 		self.assertEqual(page.fit({**found, "accounts": 5})["word"], "Too early to tell")
 		self.assertIsNone(page.story(90)["visitors_change"])  # the period before is only half counted
 
+	# ─── Weekly counts from the app ─────────────────────────────────────────
+
+	def send(self, **changes):
+		return app.week(**{**MESSAGE, **changes}).status_code
+
+	def counted(self):
+		app.save_waiting()
+		rows = frappe.get_all(totals.TABLE, fields=["measure", "detail", "total"])
+		return {(row.measure, row.detail): row.total for row in rows}
+
+	def test_a_weekly_message_becomes_separate_totals(self):
+		self.assertEqual(self.send(cmd="open_notes_website.numbers.app.week"), 204)
+		self.assertEqual(self.send(on="web", first_this_month=False, last_week=None), 204)
+		self.assertEqual(
+			self.counted(),
+			{
+				("app_devices", ""): 2,
+				("app_on", "ios"): 1,
+				("app_on", "web"): 1,
+				("app_version", "0.5.0"): 2,
+				("app_sync", "no"): 2,
+				("app_started", "4 weeks ago"): 2,
+				("app_month", ""): 1,
+				("app_notes", "20-99"): 2,
+				("app_days", "4-5"): 1,
+				("app_time", "30-120 min"): 1,
+				("app_used", "search"): 1,
+				("app_used", "checklists"): 1,
+			},
+		)
+
+	def test_nothing_ties_the_parts_of_a_message_together(self):
+		self.send()
+		held = str(frappe.cache.execute_command("HGETALL", count.key("app waiting")))
+		self.assertNotIn("20-99', 'ios", held)
+		for part in frappe.cache.execute_command("HKEYS", count.key("app waiting")):
+			self.assertEqual(len(json.loads(part)), 3)  # the week, what, which
+		app.save_waiting()
+		self.send(on="android")
+		app.save_waiting()
+		monday = app_story.week_of(app.today_utc())
+		rows = frappe.get_all(totals.TABLE, fields=["*"])
+		# A row that said when it last changed would give away which rows the
+		# last message touched, and when it came.
+		self.assertEqual({str(row.modified) for row in rows}, {f"{monday} 00:00:00"})
+		self.assertEqual({str(row.creation) for row in rows}, {f"{monday} 00:00:00"})
+		self.assertEqual({row.day for row in rows}, {monday})
+		self.assertFalse(frappe.cache.execute_command("EXISTS", count.key("app waiting")))
+
+	def test_a_strange_message_adds_nothing(self):
+		for changes in (
+			{"on": "jo@example.com"},
+			{"on": ["ios"]},
+			{"version": "0.5.0-jo"},
+			{"version": "0.5.0\n"},
+			{"version": 5},
+			{"sync": "yes"},
+			{"started": "2026-12-25"},
+			{"first_this_month": 1},
+			{"notes": "37"},
+			{"last_week": "x"},
+			{"last_week": {"days": "4", "time": "37 min", "used": []}},
+			{"last_week": {**MESSAGE["last_week"], "used": "search"}},
+			{"name": "Jo"},
+		):
+			# Taken and thrown away: refusing it would make the app send it for ever.
+			self.assertEqual(self.send(**changes), 204, changes)
+		self.assertEqual(app.week().status_code, 204)
+		self.assertEqual(self.counted(), {})
+
+	def test_a_feature_we_do_not_know_is_left_out(self):
+		self.send(last_week={**MESSAGE["last_week"], "used": ["search", "search", "my diary", {"a": 1}]})
+		self.assertEqual({k: n for k, n in self.counted().items() if k[0] == "app_used"}, {("app_used", "search"): 1})
+
+	def test_a_flood_is_turned_away_and_the_app_tries_again_later(self):
+		with patch.object(app, "MOST_A_MINUTE", 2):
+			self.assertEqual([self.send() for _ in range(4)], [204, 204, 503, 503])
+		self.assertEqual(self.counted()[("app_devices", "")], 2)
+
+	def test_a_failure_never_logs_the_message(self):
+		frappe.db.delete("Error Log")
+		with patch.object(app, "parts", side_effect=ValueError("20-99")):
+			self.assertEqual(self.send(), 503)
+		logged = json.dumps(frappe.get_all("Error Log", fields=["*"]), default=str)
+		self.assertIn("ValueError", logged)
+		for trace in ("20-99", "30-120", "checklists", "4 weeks ago"):
+			self.assertNotIn(trace, logged)
+
+	def test_a_save_that_breaks_off_is_finished_by_the_next(self):
+		self.send()
+		with patch.object(app, "add", side_effect=OSError):
+			self.assertRaises(OSError, app.save_waiting)
+		self.send()
+		app.save_waiting()  # finishes the first
+		self.assertEqual(self.counted()[("app_devices", "")], 2)
+
+	def fill_weeks(self, end):
+		"""Eight full weeks: ten start each week, four of them are back a week later, two after four."""
+		this = app_story.week_of(end)
+		for ago in range(8, 0, -1):
+			week = this - timedelta(weeks=ago)
+			started = {"this week": 10}
+			if ago <= 7:
+				started["1 week ago"] = 4
+			if ago <= 4:
+				started["4 weeks ago"] = 2
+			for label, n in started.items():
+				totals.add(week, "app_started", label, n)
+			totals.add(week, "app_devices", count=sum(started.values()))
+		last = this - timedelta(weeks=1)
+		totals.add(last, "app_sync", "no", 12)
+		totals.add(last, "app_sync", "yes", 4)
+		totals.add(last, "app_days", "2-3", 4)
+		totals.add(last, "app_days", "6-7", 2)
+		totals.add(last, "app_time", "over 2 hours", 2)
+		totals.add(last, "app_time", "under 5 min", 4)
+		totals.add(last, "app_used", "search", 5)
+		totals.add(last, "app_month", count=16)
+		totals.add(this, "app_devices", count=3)
+		return this
+
+	def test_the_story_of_everyone_who_shares_counts(self):
+		end = getdate("2027-03-17")  # a Wednesday
+		self.fill_weeks(end)
+		found = frappe._dict(app_story.everyone(end))
+		self.assertEqual((found.devices, found.devices_change, found.so_far, found.new), (16, "same as before", 3, 10))
+		self.assertEqual((found.month, found.month_name), (16, "March 2027"))
+		self.assertEqual(found.per_day, 3)  # (4 × 2.5 + 2 × 6.5) ÷ 7
+		self.assertEqual((found.signed_out, found.signed_out_rate), (12, 75))
+		self.assertEqual([b["name"] for b in found.time], ["under 5 min", "over 2 hours"])  # in order, not by size
+		stays = {s["weeks"]: (s["started"], s["returned"], s["rate"]) for s in found.stays if s["rate"] is not None}
+		self.assertEqual(stays, {1: (70, 28, 40), 4: (40, 8, 20)})
+		self.assertEqual([s["weeks"] for s in found.stays if s["known_on"]], [8, 12])
+
+	def test_a_group_under_five_stays_hidden(self):
+		end = getdate("2027-03-17")
+		last = app_story.week_of(end) - timedelta(weeks=1)
+		totals.add(last - timedelta(weeks=1), "app_devices", count=4)
+		totals.add(last - timedelta(weeks=1), "app_started", "this week", 4)
+		totals.add(last, "app_devices", count=4)
+		totals.add(last, "app_started", "1 week ago", 3)
+		for measure, detail in (("app_time", "over 2 hours"), ("app_used", "lock"), ("app_notes", "100+"), ("app_sync", "no")):
+			totals.add(last, measure, detail, 4)
+		found = frappe._dict(app_story.everyone(end))
+		self.assertEqual((found.devices, found.small), (4, True))
+		for hidden in (found.time, found.used, found.notes, found.versions, found.on, found.signed_out, found.per_day):
+			self.assertIsNone(hidden)
+		self.assertEqual([(s["rate"], s["returned"]) for s in found.stays], [(None, None)] * 4)
+
+	def test_before_the_first_full_week(self):
+		end = getdate("2027-03-17")
+		self.assertIsNone(app_story.everyone(end)["since"])
+		totals.add(app_story.week_of(end), "app_devices", count=2)
+		found = frappe._dict(app_story.everyone(end))
+		self.assertEqual((found.so_far, found.devices), (2, None))
+		self.assertEqual(str(found.first_full_week), "21 March")
+
+	def test_desk_and_the_page_agree_about_the_app(self):
+		self.fill_weeks(getdate(today()))
+		frappe.set_user("Administrator")
+		found = page.story(30)["app"]
+		card = lambda name: desk.card({"show": name})
+		self.assertEqual((card("app_devices"), card("app_stay_4")), (str(found["devices"]), "20%"))
+		self.assertEqual(card("app_signed_out"), "12 (75%)")
+		self.assertEqual(card("app_stay_12"), "–")
+		self.assertEqual(desk.ranked("app_time"), [("under 5 min", 4), ("over 2 hours", 2)])
+		self.assertEqual(desk.chart({"show": "app_weeks"})["datasets"][0]["values"][-1], 16)
+
 	def test_the_page_is_private(self):
 		self.assertRaises(frappe.Redirect, numbers_page.get_context, frappe._dict())
 		frappe.set_user("test@example.com")
@@ -295,6 +474,14 @@ class IntegrationTestNotesDailyTotal(IntegrationTestCase):
 		found = {row["step"]: row["People"] for row in rows}
 		for step, name in (("1. Visited", "visitors"), ("2. Chose a version", "chose"), ("3. Signed up", "signups")):
 			self.assertEqual(found.get(step, 0), page[name])
+
+		app = page["app"]
+		shown = lambda chart: get_chart_data(chart, "notes-working", {}, force=True)["rows"]
+		self.assertEqual([row["Devices"] for row in shown("notes-app-weeks")], [w["devices"] for w in app.get("weeks", [])])
+		self.assertEqual(
+			{int(row["after"][:2]): round(row["Out of 100"]) for row in shown("notes-app-back")},
+			{stay["weeks"]: stay["rate"] for stay in app.get("stays", []) if stay["rate"] is not None},
+		)
 
 		for user in ("Guest", "test@example.com"):
 			frappe.set_user(user)

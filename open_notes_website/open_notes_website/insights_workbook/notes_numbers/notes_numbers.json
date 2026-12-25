@@ -1,6 +1,6 @@
 {
  "creation": "2026-12-24 01:10:00.000000",
- "modified": "2026-12-24 02:00:00.000000",
+ "modified": "2026-12-25 19:40:00.000000",
  "modified_by": "Administrator",
  "owner": "Administrator",
  "docstatus": 0,
@@ -247,6 +247,57 @@
      }
     }
    ]
+  },
+  "notes-app-devices": {
+   "name": "notes-app-devices",
+   "title": "Devices that share counts",
+   "folder": null,
+   "sort_order": 4,
+   "use_live_connection": 1,
+   "is_script_query": 0,
+   "is_builder_query": 0,
+   "is_native_query": 1,
+   "operations": [
+    {
+     "type": "sql",
+     "data_source": "Site DB",
+     "raw_sql": "select day as week, sum(total) as total\nfrom `tabNotes Daily Total` where measure = 'app_devices' and day < date_sub(curdate(), interval weekday(curdate()) day)\ngroup by day"
+    }
+   ]
+  },
+  "notes-app-parts": {
+   "name": "notes-app-parts",
+   "title": "What they say, weeks with five devices or more",
+   "folder": null,
+   "sort_order": 5,
+   "use_live_connection": 1,
+   "is_script_query": 0,
+   "is_builder_query": 0,
+   "is_native_query": 1,
+   "operations": [
+    {
+     "type": "sql",
+     "data_source": "Site DB",
+     "raw_sql": "select t.day as week, t.measure, t.detail, t.total as total\nfrom `tabNotes Daily Total` t\njoin (select day from `tabNotes Daily Total` where measure = 'app_devices' and day < date_sub(curdate(), interval weekday(curdate()) day) group by day having sum(total) >= 5) enough on enough.day = t.day\nwhere t.measure in ('app_time', 'app_used', 'app_notes', 'app_on', 'app_version', 'app_sync')"
+    }
+   ]
+  },
+  "notes-app-stays": {
+   "name": "notes-app-stays",
+   "title": "Still opening Notes, out of 100 who started",
+   "folder": null,
+   "sort_order": 6,
+   "use_live_connection": 1,
+   "is_script_query": 0,
+   "is_builder_query": 0,
+   "is_native_query": 1,
+   "operations": [
+    {
+     "type": "sql",
+     "data_source": "Site DB",
+     "raw_sql": "select '01 weeks' as after, round(100 * sum(case when s.detail = '1 week ago' and s.day between date_add(greatest((select min(day) from `tabNotes Daily Total` where measure = 'app_devices'), date_sub(date_sub(curdate(), interval weekday(curdate()) day), interval 13 week)), interval 1 week) and date_add(date_sub(date_sub(curdate(), interval weekday(curdate()) day), interval 2 week), interval 1 week) then s.total else 0 end)\n  / sum(case when s.detail = 'this week' and s.day between greatest((select min(day) from `tabNotes Daily Total` where measure = 'app_devices'), date_sub(date_sub(curdate(), interval weekday(curdate()) day), interval 13 week)) and date_sub(date_sub(curdate(), interval weekday(curdate()) day), interval 2 week) then s.total else 0 end)) as total\nfrom `tabNotes Daily Total` s where s.measure = 'app_started'\nhaving sum(case when s.detail = 'this week' and s.day between greatest((select min(day) from `tabNotes Daily Total` where measure = 'app_devices'), date_sub(date_sub(curdate(), interval weekday(curdate()) day), interval 13 week)) and date_sub(date_sub(curdate(), interval weekday(curdate()) day), interval 2 week) then s.total else 0 end) >= 5\nunion all\nselect '04 weeks' as after, round(100 * sum(case when s.detail = '4 weeks ago' and s.day between date_add(greatest((select min(day) from `tabNotes Daily Total` where measure = 'app_devices'), date_sub(date_sub(curdate(), interval weekday(curdate()) day), interval 16 week)), interval 4 week) and date_add(date_sub(date_sub(curdate(), interval weekday(curdate()) day), interval 5 week), interval 4 week) then s.total else 0 end)\n  / sum(case when s.detail = 'this week' and s.day between greatest((select min(day) from `tabNotes Daily Total` where measure = 'app_devices'), date_sub(date_sub(curdate(), interval weekday(curdate()) day), interval 16 week)) and date_sub(date_sub(curdate(), interval weekday(curdate()) day), interval 5 week) then s.total else 0 end)) as total\nfrom `tabNotes Daily Total` s where s.measure = 'app_started'\nhaving sum(case when s.detail = 'this week' and s.day between greatest((select min(day) from `tabNotes Daily Total` where measure = 'app_devices'), date_sub(date_sub(curdate(), interval weekday(curdate()) day), interval 16 week)) and date_sub(date_sub(curdate(), interval weekday(curdate()) day), interval 5 week) then s.total else 0 end) >= 5\nunion all\nselect '08 weeks' as after, round(100 * sum(case when s.detail = '8 weeks ago' and s.day between date_add(greatest((select min(day) from `tabNotes Daily Total` where measure = 'app_devices'), date_sub(date_sub(curdate(), interval weekday(curdate()) day), interval 20 week)), interval 8 week) and date_add(date_sub(date_sub(curdate(), interval weekday(curdate()) day), interval 9 week), interval 8 week) then s.total else 0 end)\n  / sum(case when s.detail = 'this week' and s.day between greatest((select min(day) from `tabNotes Daily Total` where measure = 'app_devices'), date_sub(date_sub(curdate(), interval weekday(curdate()) day), interval 20 week)) and date_sub(date_sub(curdate(), interval weekday(curdate()) day), interval 9 week) then s.total else 0 end)) as total\nfrom `tabNotes Daily Total` s where s.measure = 'app_started'\nhaving sum(case when s.detail = 'this week' and s.day between greatest((select min(day) from `tabNotes Daily Total` where measure = 'app_devices'), date_sub(date_sub(curdate(), interval weekday(curdate()) day), interval 20 week)) and date_sub(date_sub(curdate(), interval weekday(curdate()) day), interval 9 week) then s.total else 0 end) >= 5\nunion all\nselect '12 weeks' as after, round(100 * sum(case when s.detail = '12 weeks ago' and s.day between date_add(greatest((select min(day) from `tabNotes Daily Total` where measure = 'app_devices'), date_sub(date_sub(curdate(), interval weekday(curdate()) day), interval 24 week)), interval 12 week) and date_add(date_sub(date_sub(curdate(), interval weekday(curdate()) day), interval 13 week), interval 12 week) then s.total else 0 end)\n  / sum(case when s.detail = 'this week' and s.day between greatest((select min(day) from `tabNotes Daily Total` where measure = 'app_devices'), date_sub(date_sub(curdate(), interval weekday(curdate()) day), interval 24 week)) and date_sub(date_sub(curdate(), interval weekday(curdate()) day), interval 13 week) then s.total else 0 end)) as total\nfrom `tabNotes Daily Total` s where s.measure = 'app_started'\nhaving sum(case when s.detail = 'this week' and s.day between greatest((select min(day) from `tabNotes Daily Total` where measure = 'app_devices'), date_sub(date_sub(curdate(), interval weekday(curdate()) day), interval 24 week)) and date_sub(date_sub(curdate(), interval weekday(curdate()) day), interval 13 week) then s.total else 0 end) >= 5"
+    }
+   ]
   }
  },
  "charts": {
@@ -447,6 +498,224 @@
     },
     "split_by": {}
    }
+  },
+  "notes-app-weeks": {
+   "name": "notes-app-weeks",
+   "title": "Devices that share counts, by week",
+   "query": "notes-app-devices",
+   "folder": null,
+   "sort_order": 4,
+   "chart_type": "Bar",
+   "config": {
+    "filters": {
+     "filters": [],
+     "logical_operator": "And"
+    },
+    "limit": 100,
+    "order_by": [
+     {
+      "column": {
+       "type": "column",
+       "column_name": "week"
+      },
+      "direction": "asc"
+     }
+    ],
+    "x_axis": {
+     "dimension": {
+      "column_name": "week",
+      "data_type": "Date",
+      "dimension_name": "week",
+      "label": "week",
+      "value": "week",
+      "granularity": "week"
+     }
+    },
+    "y_axis": {
+     "series": [
+      {
+       "type": "bar",
+       "measure": {
+        "aggregation": "sum",
+        "column_name": "total",
+        "data_type": "Decimal",
+        "label": "Devices",
+        "measure_name": "Devices",
+        "value": "Devices"
+       }
+      }
+     ]
+    },
+    "split_by": {}
+   }
+  },
+  "notes-app-back": {
+   "name": "notes-app-back",
+   "title": "Still opening Notes, out of 100 who started",
+   "query": "notes-app-stays",
+   "folder": null,
+   "sort_order": 5,
+   "chart_type": "Bar",
+   "config": {
+    "filters": {
+     "filters": [],
+     "logical_operator": "And"
+    },
+    "limit": 100,
+    "order_by": [
+     {
+      "column": {
+       "type": "column",
+       "column_name": "after"
+      },
+      "direction": "asc"
+     }
+    ],
+    "x_axis": {
+     "dimension": {
+      "column_name": "after",
+      "data_type": "String",
+      "dimension_name": "after",
+      "label": "after",
+      "value": "after"
+     }
+    },
+    "y_axis": {
+     "series": [
+      {
+       "type": "bar",
+       "measure": {
+        "aggregation": "sum",
+        "column_name": "total",
+        "data_type": "Decimal",
+        "label": "Out of 100",
+        "measure_name": "Out of 100",
+        "value": "Out of 100"
+       }
+      }
+     ],
+     "show_data_labels": true
+    },
+    "split_by": {}
+   }
+  },
+  "notes-app-time": {
+   "name": "notes-app-time",
+   "title": "Time in Notes, a week",
+   "query": "notes-app-parts",
+   "folder": null,
+   "sort_order": 6,
+   "chart_type": "Row",
+   "config": {
+    "filters": {
+     "filters": [
+      {
+       "column": {
+        "type": "column",
+        "column_name": "measure"
+       },
+       "operator": "=",
+       "value": "app_time"
+      }
+     ],
+     "logical_operator": "And"
+    },
+    "limit": 100,
+    "order_by": [
+     {
+      "column": {
+       "type": "column",
+       "column_name": "Devices"
+      },
+      "direction": "desc"
+     }
+    ],
+    "x_axis": {
+     "dimension": {
+      "column_name": "detail",
+      "data_type": "String",
+      "dimension_name": "detail",
+      "label": "detail",
+      "value": "detail"
+     }
+    },
+    "y_axis": {
+     "series": [
+      {
+       "type": "bar",
+       "measure": {
+        "aggregation": "sum",
+        "column_name": "total",
+        "data_type": "Decimal",
+        "label": "Devices",
+        "measure_name": "Devices",
+        "value": "Devices"
+       }
+      }
+     ],
+     "show_data_labels": true
+    },
+    "split_by": {}
+   }
+  },
+  "notes-app-used": {
+   "name": "notes-app-used",
+   "title": "Used at least once",
+   "query": "notes-app-parts",
+   "folder": null,
+   "sort_order": 7,
+   "chart_type": "Row",
+   "config": {
+    "filters": {
+     "filters": [
+      {
+       "column": {
+        "type": "column",
+        "column_name": "measure"
+       },
+       "operator": "=",
+       "value": "app_used"
+      }
+     ],
+     "logical_operator": "And"
+    },
+    "limit": 100,
+    "order_by": [
+     {
+      "column": {
+       "type": "column",
+       "column_name": "Devices"
+      },
+      "direction": "desc"
+     }
+    ],
+    "x_axis": {
+     "dimension": {
+      "column_name": "detail",
+      "data_type": "String",
+      "dimension_name": "detail",
+      "label": "detail",
+      "value": "detail"
+     }
+    },
+    "y_axis": {
+     "series": [
+      {
+       "type": "bar",
+       "measure": {
+        "aggregation": "sum",
+        "column_name": "total",
+        "data_type": "Decimal",
+        "label": "Devices",
+        "measure_name": "Devices",
+        "value": "Devices"
+       }
+      }
+     ],
+     "show_data_labels": true
+    },
+    "split_by": {}
+   }
   }
  },
  "dashboards": {
@@ -475,7 +744,10 @@
       "notes-path": "`notes-path-steps`.`day`",
       "notes-sources": "`notes-source-days`.`day`",
       "notes-active": "`notes-active-days`.`day`",
-      "notes-links": "`notes-link-days`.`day`"
+      "notes-links": "`notes-link-days`.`day`",
+      "notes-app-weeks": "`notes-app-devices`.`week`",
+      "notes-app-time": "`notes-app-parts`.`week`",
+      "notes-app-used": "`notes-app-parts`.`week`"
      },
      "default_operator": "within",
      "default_value": "Last 29 Days (include current)"
@@ -527,6 +799,54 @@
      },
      "type": "chart",
      "chart": "notes-links"
+    },
+    {
+     "layout": {
+      "i": "app-weeks",
+      "x": 0,
+      "y": 48,
+      "w": 10,
+      "h": 14,
+      "moved": false
+     },
+     "type": "chart",
+     "chart": "notes-app-weeks"
+    },
+    {
+     "layout": {
+      "i": "app-back",
+      "x": 10,
+      "y": 48,
+      "w": 10,
+      "h": 14,
+      "moved": false
+     },
+     "type": "chart",
+     "chart": "notes-app-back"
+    },
+    {
+     "layout": {
+      "i": "app-time",
+      "x": 0,
+      "y": 62,
+      "w": 10,
+      "h": 14,
+      "moved": false
+     },
+     "type": "chart",
+     "chart": "notes-app-time"
+    },
+    {
+     "layout": {
+      "i": "app-used",
+      "x": 10,
+      "y": 62,
+      "w": 10,
+      "h": 14,
+      "moved": false
+     },
+     "type": "chart",
+     "chart": "notes-app-used"
     }
    ]
   }
