@@ -13,7 +13,7 @@
  "is_standard": 1,
  "is_template": 0,
  "meta_description": "What the Notes app and this website collect, in plain language.",
- "modified": "2026-12-25 19:00:00.000000",
+ "modified": "2026-12-25 20:40:00.000000",
  "modified_by": "Administrator",
  "name": "privacy",
  "owner": "Administrator",
@@ -541,6 +541,29 @@
         "margin": "0",
         "maxWidth": "680px"
        },
+       "blockId": "ec47dc2591",
+       "classes": [],
+       "element": "p",
+       "mobileStyles": {
+        "fontSize": "17px"
+       },
+       "tabletStyles": {},
+       "children": [],
+       "innerHTML": "You can ask what I hold about you, or ask me to delete it. Your notes are encrypted, so I can't see or hand over what they say, only that they exist.<br><br><strong>If I'm ever forced to hand over data:</strong> the weekly counts hold nothing about you. Google and Microsoft hold what this website's analytics collected, under their own policies. The sync service does hold your email, sign-in records and encrypted notes, as described above. I can't decrypt them.",
+       "visibilityCondition": {
+        "comesFrom": "dataScript",
+        "key": "analytics_on"
+       }
+      },
+      {
+       "attributes": {},
+       "baseStyles": {
+        "color": "var(--on-muted)",
+        "fontSize": "19px",
+        "lineHeight": "1.6",
+        "margin": "0",
+        "maxWidth": "680px"
+       },
        "blockId": "ec47dc2590",
        "classes": [],
        "element": "p",
@@ -549,7 +572,11 @@
        },
        "tabletStyles": {},
        "children": [],
-       "innerHTML": "You can ask what I hold about you, or ask me to delete it. Your notes are encrypted, so I can't see or hand over what they say, only that they exist.<br><br><strong>If I'm ever forced to hand over data:</strong> the analytics holds nothing about you, and neither do the weekly counts. The sync service does hold your email, sign-in records and encrypted notes, as described above. I can't decrypt them."
+       "innerHTML": "You can ask what I hold about you, or ask me to delete it. Your notes are encrypted, so I can't see or hand over what they say, only that they exist.<br><br><strong>If I'm ever forced to hand over data:</strong> the analytics holds nothing about you, and neither do the weekly counts. The sync service does hold your email, sign-in records and encrypted notes, as described above. I can't decrypt them.",
+       "visibilityCondition": {
+        "comesFrom": "dataScript",
+        "key": "analytics_off"
+       }
       }
      ],
      "blockName": "Your rights"
