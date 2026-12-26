@@ -13,7 +13,7 @@
  "is_standard": 1,
  "is_template": 0,
  "meta_description": "What the Notes app and this website collect, in plain language.",
- "modified": "2026-12-26 15:30:00.000000",
+ "modified": "2026-12-26 21:00:00.000000",
  "modified_by": "Administrator",
  "name": "privacy",
  "owner": "Administrator",
@@ -161,7 +161,7 @@
        },
        "tabletStyles": {},
        "children": [],
-       "innerHTML": "The short version: <strong>The Notes app has no tracking, and it sends nothing about how you use it unless you say yes.</strong> Your notes are encrypted on your device before they go anywhere. <strong>This website does use analytics</strong>, as described below. I'm Adam Dawoodjee, and I run both.",
+       "innerHTML": "The short version: <strong>The Notes app has no tracking, and it sends nothing about how you use it unless you say yes.</strong> Your notes are encrypted on your device before they go anywhere. <strong>This website does count its visitors</strong>, with Google Analytics, Microsoft Clarity and a counter of my own. I use the numbers to see what to improve and what matters less to people. I don't sell them or use them to find out who you are. I'm Adam Dawoodjee, and I run both.",
        "visibilityCondition": {
         "comesFrom": "dataScript",
         "key": "analytics_on"
@@ -320,7 +320,7 @@
        },
        "tabletStyles": {},
        "children": [],
-       "innerHTML": "This website uses <strong>Google Analytics</strong> (which pages people visit and how they got there) and <strong>Microsoft Clarity</strong> (heatmaps and recordings of clicks and scrolling). They collect your IP address, device and browser details, and how you use the pages. The site shows no ads, and Google's advertising features are never turned on.<br><br>I also count visits myself: the day and hour, your country (from your time zone), the kind of device, where you came from, and which pages you open and buttons you press. It's one line per visit, with no name and no ID, and after 13 months only totals are kept. Outside Europe, your browser remembers when you first and last came, so I can tell how many people return.<br><br>Like most websites, the server keeps a record of visits, including IP addresses, for about two weeks to keep things running safely.",
+       "innerHTML": "This website uses <strong>Google Analytics</strong> (which pages people visit and how they got there) and <strong>Microsoft Clarity</strong> (heatmaps and recordings of clicks and scrolling). They collect your IP address, device and browser details, and how you use the pages. The site shows no ads, and Google's advertising features are never turned on.<br><br><strong>I also count visits myself.</strong> For each visit I keep the day and hour, your country (from your time zone) and language, the kind of device, its system, browser and connection speed, and where you came from, including any campaign or ad network. I also keep which pages you open, which buttons you press, how long you stay and how far you scroll.<br><br>It's one line per visit, with no name and no ID, and after 13 months only totals are kept. Outside Europe, your browser remembers when you first and last came, how often, and how you first found the site, so I can tell how many people return. To avoid counting you twice, the server scrambles your IP address into a code that it keeps in memory for at most a day.<br><br>Your analytics choice only covers Google and Microsoft. If your browser asks sites not to track you, I don't count you at all.<br><br>Like most websites, the server keeps a record of visits, including IP addresses, for about two weeks to keep things running safely.",
        "visibilityCondition": {
         "comesFrom": "dataScript",
         "key": "analytics_on"
