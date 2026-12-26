@@ -303,7 +303,7 @@
         "on-labels"
        ],
        "element": "p",
-       "innerHTML": "<a href=\"https://github.com/dawoodjee/notes/releases/latest\" rel=\"noopener\">Beta 0.5.0</a> · Open source · Free forever",
+       "innerHTML": "<a href=\"https://github.com/dawoodjee/notes/releases/latest\" rel=\"noopener\">Beta 0.5.2</a> · Open source · Free forever",
        "mobileStyles": {
         "display": "block",
         "marginTop": "20px",
@@ -1093,7 +1093,7 @@
        "mobileStyles": {},
        "tabletStyles": {},
        "children": [],
-       "innerHTML": "Notes by <a href=\"https://adam.dawoodjee.com\" rel=\"noopener\">Adam Dawoodjee</a> · <span class=\"on-foot-version\"><a href=\"https://github.com/dawoodjee/notes/releases/latest\" rel=\"noopener\">Beta 0.5.0</a> · </span><a href=\"/privacy\">Privacy</a> · <a href=\"/terms\">Terms</a>"
+       "innerHTML": "Notes by <a href=\"https://adam.dawoodjee.com\" rel=\"noopener\">Adam Dawoodjee</a> · <span class=\"on-foot-version\"><a href=\"https://github.com/dawoodjee/notes/releases/latest\" rel=\"noopener\">Beta 0.5.2</a> · </span><a href=\"/privacy\">Privacy</a> · <a href=\"/terms\">Terms</a>"
       }
      ],
      "blockName": "Footer"
@@ -1118,7 +1118,7 @@
  "is_standard": 1,
  "is_template": 0,
  "meta_description": "A minimal, private notes app for iPhone, iPad, Android and the web. Open source, free forever.",
- "modified": "2026-12-26 09:30:00.000000",
+ "modified": "2026-12-26 11:56:04.306275",
  "modified_by": "Administrator",
  "name": "open-notes",
  "owner": "Administrator",
