@@ -3,7 +3,7 @@
 A device sends one short summary a week (`Message` in the notes repo's
 lib/counts/diary.ts). There is no ID in it, and nobody's address reaches this
 file: the web server's `location = /count` takes it off first
-(deploy/web-app.nginx.conf).
+(deploy/nginx/web-app.conf).
 
 The same test as in count.py: if someone forced us to hand over everything we
 hold, would it say anything about one person? So a message is taken apart as it

@@ -70,7 +70,7 @@ reads one table, **Notes Daily Total**: a day, what was counted, how many.
   It is split into separate totals on arrival, dated to that week's Monday, and
   rows carry no real time, so nothing shows which parts came together. The web
   server takes the sender's address off first: `location = /count` in
-  `deploy/web-app.nginx.conf`. Both halves are needed for the promise on
+  `deploy/nginx/web-app.conf`. Both halves are needed for the promise on
   `/privacy`.
 
 To add to the weekly message, change what people are told before what is sent:
@@ -123,9 +123,9 @@ answer. The privacy page describes the same rules, so change them together.
 
 The web app isn't served by Frappe: it's a static folder (the notes repo's
 `npm run build:web` output) on its own subdomain, with a standalone nginx server
-block in `deploy/web-app.nginx.conf`. Fill in its five placeholders and put it
-in `/etc/nginx/conf.d/`. Bench never writes that file, so `bench setup nginx`
-leaves it alone.
+block in `deploy/nginx/web-app.conf`. The top of that file says which settings
+the site needs. Then `bench doorways` (from the audience app) fills it in, shows
+what would change, and prints the `sudo` line that installs it.
 
 ### Editing the page
 
