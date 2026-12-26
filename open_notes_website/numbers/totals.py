@@ -25,12 +25,20 @@ def put(day, measure: str, detail: str = "", count: int = 0):
 	_write(day, measure, detail, count, "VALUES(`total`)", now_datetime())
 
 
-def _write(day, measure, detail, count, on_repeat, at):
+def replace(day, kind: str, found: dict[tuple[str, str], int]):
+	"""Everything of one kind for one day, worked out again. These rows have names of
+	their own, so they stand beside what was added in any other way."""
+	frappe.db.delete(TABLE, {"day": day, "name": ["like", f"{kind} {day}|%"]})
+	for (measure, detail), count in found.items():
+		_write(day, measure, detail, count, "VALUES(`total`)", now_datetime(), f"{kind} {_name(day, measure, detail)}"[:140])
+
+
+def _write(day, measure, detail, count, on_repeat, at, name=None):
 	frappe.db.sql(
 		f"""insert into `tab{TABLE}` (name, creation, modified, owner, modified_by, day, measure, detail, total)
 		values (%s, %s, %s, 'Administrator', 'Administrator', %s, %s, %s, %s)
 		on duplicate key update `total` = {on_repeat}, modified = VALUES(modified)""",
-		(_name(day, measure, detail), at, at, day, measure, detail, int(count)),
+		(name or _name(day, measure, detail), at, at, day, measure, detail, int(count)),
 	)
 
 
@@ -51,6 +59,13 @@ def as_of(measure: str, day) -> dict[str, int] | None:
 		return None
 	rows = frappe.db.sql(f"select detail, total from `tab{TABLE}` where measure = %s and day = %s", (measure, last))
 	return {detail: int(total) for detail, total in rows}
+
+
+def for_audience(since) -> list[tuple]:
+	"""Everything but the visits, which that app has itself. Totals only, as they are here."""
+	return frappe.db.sql(
+		f"select day, measure, detail, total from `tab{TABLE}` where day >= %s and name not like %s order by day", (since, "visits %")
+	)
 
 
 def first_day(measure: str):

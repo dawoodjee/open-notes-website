@@ -265,13 +265,12 @@ required_apps = ["builder"]
 
 
 # ─── The numbers page (/numbers) ───────────────────────────────────────────
-# Counting without watching anyone: open_notes_website/numbers/count.py.
+# Visits are counted by the audience app, when it is on the site too.
 
-# Builder shows its charts only while Website Settings' tracking switch is on.
-# That switch also puts a browser-fingerprinting script on every page. This says
-# "off" to every page, whatever the switch says. The two addresses that script
-# reports to don't look at website_context, so they are closed separately.
-# Builder's charts are then fed by our counter and nothing else.
+# Website Settings has a tracking switch that puts a browser-fingerprinting
+# script on every page. This says "off" to every page, whatever the switch says.
+# The two addresses that script reports to don't look at website_context, so
+# they are closed separately.
 website_context = {"enable_view_tracking": 0}
 
 override_whitelisted_methods = {
@@ -279,11 +278,12 @@ override_whitelisted_methods = {
 	"builder.api.make_click_log": "open_notes_website.numbers.count.ignored",
 }
 
-after_install = "open_notes_website.numbers.setup.turn_on_builder_charts"
+# What the audience app may collect from here, beside the visits it counts itself.
+audience_totals = ["open_notes_website.numbers.totals.for_audience"]
 
 scheduler_events = {
 	"hourly": [
-		"open_notes_website.numbers.count.save_waiting",
+		"open_notes_website.numbers.count.add_up",
 		"open_notes_website.numbers.app.save_waiting",
 	],
 	"cron": {"15 */6 * * *": ["open_notes_website.numbers.fetch.fetch_all"]},

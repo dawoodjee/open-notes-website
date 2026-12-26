@@ -1,14 +1,27 @@
 {#-
-  Website analytics. Included from each page's head HTML.
-
-  Our own anonymous counter (on_count.html) always comes along. Google Analytics,
-  Clarity and their banner load only when an ID is set in Open Notes Website
-  Settings, so a fresh install loads nothing from outside. What loads when, and
-  who is asked first, is explained at the top of public/js/analytics.js.
+  Included from each page's head HTML. Names the buttons, so the audience app can
+  tell which one was pressed: a link's own words change with the design. That app
+  puts the scripts that count on every page by itself. Without it, this website
+  has no analytics at all.
 -#}
-{% include "open_notes_website/templates/includes/on_count.html" %}
-{%- set on_ga_id = frappe.db.get_single_value("Open Notes Website Settings", "ga_measurement_id") or "" -%}
-{%- set on_clarity_id = frappe.db.get_single_value("Open Notes Website Settings", "clarity_project_id") or "" -%}
-{%- if on_ga_id or on_clarity_id %}
-<script defer src="/assets/open_notes_website/js/analytics.js?v=2" data-projects='{{ [["/", on_ga_id, on_clarity_id]]|tojson }}' data-privacy="/privacy" data-note="The Notes app has no tracking."></script>
+{%- if frappe.db.exists("DocType", "Audience Settings") -%}
+{%- set on_web = frappe.db.get_single_value("Open Notes Website Settings", "web_app_url") or "" -%}
+{%- set on_android = frappe.db.get_single_value("Open Notes Website Settings", "android_download_url") or "" %}
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  var WEB = {{ on_web|tojson }}, ANDROID = {{ on_android|tojson }};
+  function name(link) {
+    var href = link.href;
+    if (/^Beta /.test(link.textContent.trim())) return 'Version';
+    if (WEB && href.indexOf(WEB) === 0) return 'Web';
+    if (ANDROID && href === ANDROID) return 'Android';
+    if (link.pathname === '/apple' && link.host === location.host) return 'iOS';
+    if (link.protocol === 'mailto:') return 'Reach out';
+    if (/CONTRIBUTING/.test(href)) return 'Contribute';
+    if (/^https:\/\/github\.com\/[^/]+\/notes\/?$/.test(href)) return 'Source Code';
+  }
+  document.querySelectorAll('a[href]').forEach(function (link) { var known = name(link); if (known) link.dataset.count = known; });
+  document.querySelectorAll('.on-copy').forEach(function (copy) { copy.dataset.count = 'Copy install line'; });
+});
+</script>
 {%- endif %}

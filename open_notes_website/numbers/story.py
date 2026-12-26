@@ -27,7 +27,6 @@ GAPS = (
 	"A leaver's last week. Counts for a week go out the next time Notes is opened.",
 	"Whether two devices belong to one person. Shared counts are about devices.",
 	"Whether a download is a new person, an update or one of our tests.",
-	"Whether a visitor came back on another day. Each day starts from nothing.",
 	"Which visit led to which sign-up. We compare totals, never people.",
 	"Your own accounts are in these numbers. Your visits aren't, while you're signed in here.",
 )

@@ -195,6 +195,8 @@ fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
 <p class="late">{% if counting_since %}Counting visits since {{ counting_since }}.{% else %}No visits counted yet.{% endif %}{% if not can_compare %} Changes show once there is an earlier period to compare with.{% endif %} Visits are saved once an hour. {{ late|join(" ") }}</p>
 </main>
 <script>
+// Whoever can open this page is us, so this device's visits aren't counted, signed in or not.
+try { localStorage.setItem('audience-ours', '1'); } catch (e) { /* then only being signed in keeps us out */ }
 (function () {
 	var card = document.getElementById('share');
 	var where = card.querySelector('#custom'), post = card.querySelector('#campaign input');
